@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pestpredict"
+version = "0.1.0"
+description = "Research UAV weed segmentation and candidate treatment zones"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.6,<3", "numpy>=2,<3", "rasterio>=1.4,<2", "shapely>=2,<3", "pyproj>=3.6,<4", "pillow>=11", "matplotlib>=3.9", "PyYAML>=6", "certifi>=2024"]
+
+[project.optional-dependencies]
+demo = ["streamlit>=1.50,<2"]
+test = ["pytest>=8", "ruff>=0.12,<1"]
+qa = ["playwright>=1.50,<2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+exclude = ["docs/sources", ".private", "data", "results"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

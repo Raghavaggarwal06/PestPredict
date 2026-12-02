@@ -1,0 +1,21 @@
+seed: 42
+device: auto
+num_threads: 4
+in_channels: 3
+base_channels: 16
+num_classes: 3
+class_names: [background, crop, weed]
+weed_class: 2
+patch_size: 256
+batch_size: 4
+epochs: 20
+patience: 5
+learning_rate: 0.001
+weight_decay: 0.0001
+dice_weight: 0.5
+threshold: 0.5
+overlap: 64
+bands: [R, G, B]
+# Divide uint16 by 65535 and uint8 by 255. No per-image stretching for ML.
+normalization: dtype_max
+exclude_black: true
