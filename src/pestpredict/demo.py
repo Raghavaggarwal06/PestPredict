@@ -10,8 +10,10 @@ from rasterio.windows import Window
 from rasterio.enums import Resampling
 
 from .visualization import overlay
+from .hosting import hosted_job
 
 
+@hosted_job
 def rethreshold(prediction_dir, threshold, output):
     if not 0 <= threshold <= 1:
         raise ValueError("Threshold must be in [0,1]")

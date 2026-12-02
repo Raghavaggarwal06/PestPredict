@@ -32,5 +32,7 @@ jobs:
         run: python -m pytest -q
       - name: End-to-end public-only smoke
         run: python scripts/smoke_test.py
+      - name: Hosted UI and resource smoke
+        run: python scripts/hosted_smoke.py
       - name: Public-file privacy check
         run: python scripts/check_public_assets.py

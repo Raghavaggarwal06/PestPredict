@@ -13,6 +13,7 @@ from rasterio.enums import Resampling
 
 from .inference import predict_raster
 from .preprocessing import RasterInput
+from .hosting import hosted_mode, hosted_job, HOSTED_UPLOAD_BYTES, HOSTED_MAX_PIXELS
 
 MAX_UPLOAD_BYTES = 200 * 1024 * 1024
 MAX_UI_PIXELS = 50_000_000
@@ -21,8 +22,11 @@ MAX_UI_PIXELS = 50_000_000
 def validate_upload_name(name, size):
     if Path(name).suffix.lower() not in {".tif", ".tiff", ".png", ".jpg", ".jpeg"}:
         raise ValueError("Choose a TIFF, PNG, or JPEG image.")
-    if not 0 < size <= MAX_UPLOAD_BYTES:
-        raise ValueError("Upload limit is 200 MiB. Use the windowed CLI for larger local rasters.")
+    limit = HOSTED_UPLOAD_BYTES if hosted_mode() else MAX_UPLOAD_BYTES
+    if not 0 < size <= limit:
+        raise ValueError(
+            f"Upload limit is {limit // (1024 * 1024)} MiB. Use the local CLI for larger rasters."
+        )
 
 
 def inspect_input(
@@ -34,9 +38,10 @@ def inspect_input(
             pixels = src.ds.width * src.ds.height
             if len(bands) != channels:
                 raise ValueError("Selected bands must match the trained checkpoint input count.")
-            if pixels > max_pixels:
+            limit = min(max_pixels, HOSTED_MAX_PIXELS) if hosted_mode() else max_pixels
+            if pixels > limit:
                 raise ValueError(
-                    "This image exceeds the 50-million-pixel interactive limit. Use scripts/predict.py for windowed large-field processing."
+                    f"This image exceeds the interactive limit ({limit:,} pixels). Use scripts/predict.py locally for larger imagery."
                 )
             if any(src.ds.dtypes[i - 1] not in ("uint8", "uint16") for i in bands) and scale is None:
                 raise ValueError(
@@ -63,6 +68,7 @@ def inspect_input(
         ) from None
 
 
+@hosted_job
 def run_project(
     source,
     checkpoint,
@@ -89,7 +95,7 @@ def run_project(
         band_names=band_names,
         scale=scale,
         threshold=threshold,
-        device=device,
+        device="cpu" if hosted_mode() else device,
         progress_callback=progress,
     )
 

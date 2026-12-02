@@ -17,6 +17,7 @@ import torch
 from .models import load_checkpoint, select_device
 from .preprocessing import RasterInput, display_rgb, starts
 from .visualization import overlay
+from .hosting import hosted_mode
 
 
 def blend_weights(size):
@@ -77,7 +78,7 @@ def predict_raster(
     invalid_value=None,
     progress_callback=None,
 ):
-    torch.set_num_threads(4)
+    torch.set_num_threads(1 if hosted_mode() else 4)
     device = select_device(device)
     model, ckpt = load_checkpoint(checkpoint, device)
     cfg = ckpt["config"]

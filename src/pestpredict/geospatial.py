@@ -13,6 +13,7 @@ from shapely import make_valid, transform as coordinate_transform
 from shapely.geometry import shape, mapping, Polygon, MultiPolygon, GeometryCollection
 from shapely.geometry.polygon import orient
 from shapely.ops import unary_union
+from .hosting import hosted_mode, hosted_job, HOSTED_MAX_COMPONENTS
 
 
 def project(function, geometry):
@@ -35,7 +36,12 @@ def polygonize(mask, transform, valid=None, dissolve=True):
     if mask.shape != valid.shape:
         raise ValueError("Mask/validity shape mismatch")
     selected = valid & (mask == 1)
-    components = [shape(g) for g, value in shapes(mask, mask=selected, transform=transform) if value == 1]
+    components = []
+    for g, value in shapes(mask, mask=selected, transform=transform):
+        if value == 1:
+            if hosted_mode() and len(components) >= HOSTED_MAX_COMPONENTS:
+                raise ValueError("This mask has too many regions for the free server. Process it locally.")
+            components.append(shape(g))
     # Raster connected components already do not overlap. Keep them separate until
     # area filtering, instead of dissolving thousands of tiny regions first.
     return unary_union(components) if dissolve else GeometryCollection(components)
@@ -166,6 +172,7 @@ def generate_zones(
     return {"type": "FeatureCollection", "features": features}, summary
 
 
+@hosted_job
 def export_zones(
     mask_path,
     output,

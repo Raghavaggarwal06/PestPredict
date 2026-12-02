@@ -26,6 +26,8 @@ The product is on **`feature/competition-ready-mvp`** in [PR #1](https://github.
 
 ## Run the public demo
 
+For a shareable hosted teammate demo, see [free deployment setup](docs/DEPLOYMENT.md). The Render configuration uses a separate public entry, small-image limits, temporary per-session files and no private collaborator dataset. Local commands below run on your own computer.
+
 Native Python 3.13 on Apple Silicon is the recommended local environment; CPU tests also run in CI. The bundled small model and attributed scenes let you demonstrate inference without a dataset download, cloud service or new training run.
 
 ```bash

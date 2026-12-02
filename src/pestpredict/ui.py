@@ -5,7 +5,6 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
-import uuid
 
 import numpy as np
 from PIL import Image
@@ -17,6 +16,7 @@ from .dhyan_ui import render_dhyan_demo
 from .geospatial import export_zones
 from .map_view import map_html
 from .projects import probability_rgb, preview_probability, run_project, validate_upload_name
+from .hosting import hosted_mode, output_directory, clear_session
 
 ROOT = Path(__file__).resolve().parents[2]
 SAMPLES = ROOT / "samples"
@@ -163,9 +163,14 @@ def field_analysis(catalog):
                 navigate("Field Analysis", item)
         else:
             upload = st.file_uploader("RGB GeoTIFF, PNG or JPEG", type=["tif", "tiff", "png", "jpg", "jpeg"])
-            st.caption(
-                "200 MiB upload / 50 million pixels per interactive job. Use the windowed CLI for larger local orthomosaics. No cloud upload is required."
-            )
+            if hosted_mode():
+                st.caption(
+                    "Shared server: 20 MiB and 1,048,576 pixels per image. Upload only public or explicitly authorized imagery; never Dhyan's private files. Download outputs before leaving."
+                )
+            else:
+                st.caption(
+                    "200 MiB upload / 50 million pixels per interactive job. Use the windowed CLI for larger local orthomosaics. No cloud upload is required."
+                )
         checkpoint = SAMPLES / "model/unet_rgb.pt"
         st.selectbox("Trained model", ["U-Net RGB · epoch 19 · frozen baseline"])
         with st.expander("Verified band settings"):
@@ -178,7 +183,7 @@ def field_analysis(catalog):
             type="primary",
             disabled=source_mode == "Upload image" and upload is None,
         ):
-            run = ROOT / "results/demo" / uuid.uuid4().hex
+            run = output_directory(st.session_state, ROOT)
             try:
                 bands = tuple(int(v) for v in indexes.split())
                 scale = float(divisor) if divisor.strip() else None
@@ -247,16 +252,20 @@ def field_analysis(catalog):
         "Changing this review threshold does not change the published benchmark. Never tune a test-set benchmark using these examples."
     )
     if st.button("Apply threshold to saved probabilities"):
-        dest = ROOT / "results/demo" / uuid.uuid4().hex / "prediction"
-        with st.spinner("Updating mask and overlay without running the model"):
-            new = rethreshold(folder, threshold, dest)
-            if new["georeferenced"] and new["valid_pixels"]:
-                export_zones(
-                    dest / new["mask"],
-                    dest / "candidate_zones.geojson",
-                    min_area_m2=0.01,
-                    prediction_metadata=new,
-                )
+        dest = output_directory(st.session_state, ROOT) / "prediction"
+        try:
+            with st.spinner("Updating mask and overlay without running the model"):
+                new = rethreshold(folder, threshold, dest)
+                if new["georeferenced"] and new["valid_pixels"]:
+                    export_zones(
+                        dest / new["mask"],
+                        dest / "candidate_zones.geojson",
+                        min_area_m2=0.01,
+                        prediction_metadata=new,
+                    )
+        except ValueError as error:
+            st.error(str(error))
+            return
         st.session_state["active_project"] = str(dest)
         st.session_state.pop("zones_project", None)
         st.session_state.pop("zones_path", None)
@@ -325,7 +334,7 @@ def treatment_zones():
         "Optional no-treatment zones · WGS84 GeoJSON", type=["geojson", "json"], key="exclusion"
     )
     if st.button("Generate reviewable zones", type="primary"):
-        run = ROOT / "results/demo" / uuid.uuid4().hex
+        run = output_directory(st.session_state, ROOT)
         run.mkdir(parents=True)
         try:
             paths = []
@@ -361,7 +370,9 @@ def treatment_zones():
             st.session_state["zones_path"] = str(destination)
             st.session_state["zones_project"] = str(folder)
             st.success("Candidate zones generated. No spraying mission has been created.")
-        except (ValueError, KeyError, json.JSONDecodeError):
+        except ValueError as error:
+            st.error(str(error))
+        except KeyError:
             st.error(
                 "Check area/buffer values and valid WGS84 polygon GeoJSON. Legacy CRS members and non-geographic coordinates are unsupported."
             )
@@ -482,6 +493,10 @@ def research():
 def main():
     st.set_page_config(page_title="PestPredict.AI · Field review", page_icon="🌱", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
+    if hosted_mode():
+        st.info(
+            "Free shared demo · CPU analysis of small images · temporary session files. Uploads are processed on this hosting server. Use public/authorized data only; no confidential farm imagery. Download results before the server sleeps or restarts."
+        )
     catalog = read_json(SAMPLES / "catalog.json")
     if "active_project" not in st.session_state:
         st.session_state["active_project"] = str(SAMPLES / "predictions" / catalog[0]["id"])
@@ -494,7 +509,7 @@ def main():
         "Model Evaluation",
         "Research / About",
     ]
-    if os.environ.get("PESTPREDICT_PRIVATE_REVIEW") == "1":
+    if os.environ.get("PESTPREDICT_PRIVATE_REVIEW") == "1" and not hosted_mode():
         pages.append("Dhyan Field Demo")
     if "next_page" in st.session_state:
         st.session_state["page"] = st.session_state.pop("next_page")
@@ -508,7 +523,15 @@ def main():
         st.caption(
             "Not validated for autonomous spraying. All treatment polygons require agronomist/operator review."
         )
-        st.caption("Local processing · no per-field training clicks · standard GIS output")
+        st.caption(
+            "Shared CPU server · no per-field training clicks · standard GIS output"
+            if hosted_mode()
+            else "Local processing · no per-field training clicks · standard GIS output"
+        )
+        if hosted_mode() and st.button("Clear my session files"):
+            clear_session(st.session_state)
+            st.session_state["next_page"] = "Dashboard"
+            st.rerun()
     if page == "Dashboard":
         dashboard(catalog)
     elif page == "Field Analysis":
