@@ -8,11 +8,29 @@ A Purdue-affiliated student startup research project exploring local precision-a
 
 *Real screenshot from the running application. Imagery: WeedsGalore / Celikkan et al., CC BY 4.0. No private collaborator imagery is shown.*
 
+More actual screenshots: [live analysis](docs/images/analysis.png) · [evaluation and errors](docs/images/evaluation.png) · [explicitly synthetic GIS exercise](docs/images/gis.png).
+
+## Joining the team
+
+**Aryan: start with [TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md).** It explains the ML/GIS workflow, metrics, annotation protocol and agricultural engineering contributions in plain language, including a glossary.
+
+| Guide | Use it for |
+|---|---|
+| [Team handoff](docs/TEAM_HANDOFF.md) | Understand what works, what outputs mean and how to contribute |
+| [Project progress](docs/PROJECT_PROGRESS.md) | Delivered features, evidence, unfinished work and December 6 priorities |
+| [Architecture](docs/ARCHITECTURE.md) | Module map, data flow, model/geometry contracts and processing limits |
+| [Datasets](docs/DATASETS.md) | Public versus private data, labels, rights, downloads and checkpoint access |
+| [Development guide](docs/DEVELOPMENT_GUIDE.md) | Mac/Linux and Windows setup, CLI, full benchmark reproduction, tests and safe contribution |
+
+The product is on **`feature/competition-ready-mvp`** in [PR #1](https://github.com/Raghavaggarwal06/PestPredict/pull/1). Until that PR is merged, default `main` contains only the initial privacy/licensing policy. Clone the product branch explicitly with the command below.
+
 ## Run the public demo
 
 Native Python 3.13 on Apple Silicon is the recommended local environment; CPU tests also run in CI. The bundled small model and attributed scenes let you demonstrate inference without a dataset download, cloud service or new training run.
 
 ```bash
+git clone --branch feature/competition-ready-mvp --single-branch https://github.com/Raghavaggarwal06/PestPredict.git
+cd PestPredict
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e '.[demo,test]'
@@ -21,7 +39,9 @@ python -m streamlit run app/streamlit_app.py --server.address 127.0.0.1 \
   --server.port 8501 --server.headless true --browser.gatherUsageStats false
 ```
 
-Open **http://127.0.0.1:8501**. If that port is already occupied, use an available port. PyTorch selects MPS when accessible, with CPU fallback. No CUDA setup is required. [Quick start and troubleshooting](docs/QUICK_START.md).
+Open **http://127.0.0.1:8501**. If that port is already occupied, use an available port. Device auto-selection chooses MPS when accessible, otherwise CPU. No CUDA setup is required. [Quick start and troubleshooting](docs/QUICK_START.md).
+
+Linux Python 3.12 CPU is also tested: use `python3.12` in the environment command. [Windows PowerShell instructions](docs/DEVELOPMENT_GUIDE.md) are provided but have not been locally tested. Run `python -m pip check` to verify the installed dependencies.
 
 ## What works
 
@@ -68,6 +88,8 @@ Outputs: weed softmax raster, binary mask, overlay, candidate polygons and prove
 
 Private collaborator data, derived images, coordinates, raw data, uploads, general run outputs and large weights are ignored. Private review requires `PESTPREDICT_PRIVATE_REVIEW=1` in a local session; **do not enable it on a public host**. Permission for external display/redistribution is pending.
 
+**Dhyan integration:** DJI M3M imagery was processed locally as **25 prediction-independently sampled 512×512 RGB regions**, using the original frozen model and threshold 0.5. Exact crop transforms, probability/mask rasters and geographic candidate treatment zones were saved and verified. A separate blinded annotation kit contains originals and blank masks. No verified weed ground truth or measured Indiana accuracy exists; public-sharing and competition-display permissions remain unconfirmed. These private artifacts are absent from a clone. [Dataset/access guide](docs/DATASETS.md) · [Private-demo policy](docs/DHYAN_DEMO.md).
+
 ## Architecture
 
 ```mermaid
@@ -81,6 +103,18 @@ flowchart LR
 ```
 
 Core logic is callable independently of Streamlit. The map uses no external basemap/CDN. [Architecture](docs/ARCHITECTURE.md) · [Requirements](docs/PRODUCT_REQUIREMENTS.md).
+
+### Model and learning pipeline
+
+The baseline is a **488,739-parameter RGB U-Net trained from scratch**: three encoder levels (16/32/64 channels), bridge 128, GroupNorm and bilinear decoding with skip connections. It learns background, maize and merged weed classes. The app exports the weed softmax channel and a binary threshold mask; it does not identify weed species or choose herbicide rates.
+
+Preparation preserves official scene splits before making padded 256×256 patches (936/234/234). Original species labels 2–5 merge into weed=2; ignore=255 excludes padding/nodata. uint16/65,535 and uint8/255 scaling enter ML; percentile display stretches do not. Paired rotations/flips and input intensity gain augment training. AdamW optimizes weighted cross entropy plus 0.5×weed Dice, seed 42, batch 4, up to 20 epochs; validation loss selected epoch 19. Test evaluation reconstructs every original held-out scene with 64-pixel overlapping tiles and counts each valid source pixel once. A new training run may vary across devices/library versions. [Model card](docs/MODEL_CARD.md).
+
+### Candidate prescription-map generation
+
+The current implementation generates **candidate treatment maps** for review. It traces connected flagged pixels using the source affine, projects them into a local equal-area CRS for metre-based area/distance operations, filters small components, optionally buffers/merges them, and clips to valid coverage, a supplied field boundary and no-treatment exclusions. It exports WGS84 longitude/latitude GeoJSON with model/threshold provenance and `operator_approved=false`. Filtering occurs before clipping, so smaller final fragments may remain.
+
+This preserves raster coordinates but does not establish surveyed positioning, agronomic approval or machinery compatibility. A generic polygon export is not an executable prescription; machine swath, dose, drift, aircraft control and approved application plans remain unfinished. [Implementation and limits](docs/ARCHITECTURE.md).
 
 ## CLI, training and evaluation
 
@@ -96,6 +130,14 @@ Optional reproduction using the public labeled archive, about 321 MiB:
 python scripts/download_data.py
 python scripts/prepare_dataset.py --input data/raw/weedsgalore-dataset \
   --output data/processed/rgb256 --patch-size 256 --bands R G B
+python scripts/evaluate.py --data data/processed/rgb256 \
+  --checkpoint samples/model/unet_rgb.pt --output results/a_baseline_check \
+  --split test --threshold 0.5 --device cpu
+```
+
+This reevaluates the bundled original checkpoint without training. To reproduce the training procedure in a new run, using the prepared dataset above:
+
+```bash
 python scripts/train.py --data data/processed/rgb256 --config configs/baseline.yaml \
   --output results/a_new_run --device auto
 python scripts/evaluate.py --data data/processed/rgb256 \
