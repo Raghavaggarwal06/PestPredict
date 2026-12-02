@@ -31,6 +31,10 @@ On December 2, the existing development environment passed dependency consistenc
 
 The bundled checkpoint was also reevaluated on **all 26 original held-out scenes**, using existing local public data and the documented evaluator at threshold 0.5 on CPU, with results written into a separate temporary directory. Model identity, 9,360,000 valid pixels and every pooled confusion count matched the original report **exactly**. This reproduces the existing one-field result; it is not a new independent-field benchmark. No raw dataset was downloaded again and no model was retrained.
 
+The pushed handoff revision `a25d3fb` was then cloned **from GitHub** into a fresh temporary checkout with neither `.private/` nor `data/raw/`. A newly created Python 3.13 virtual environment installed `.[demo,test]` successfully and passed `pip check`, Ruff lint/format, compilation, **38 tests**, the public inference/GIS smoke, the 132-file publication audit and the documented public-scene prediction command. Streamlit started on loopback and its health endpoint returned `ok`. Real Chrome completed inference, threshold review, map interaction and a validated synthetic-reference GeoJSON download, with external browser requests blocked and no JavaScript errors. Temporary QA screenshots remained in that separate checkout; private imagery was not used.
+
+Both hosted Linux CPU checks for that handoff revision passed: [pull-request CI](https://github.com/Raghavaggarwal06/PestPredict/actions/runs/46953347651) and [push CI](https://github.com/Raghavaggarwal06/PestPredict/actions/runs/46953328580). This final verification paragraph changes documentation only. Windows setup and a new training run were not executed; the existing training procedure and actual original run are documented rather than presented as new experiments. The official WeedsGalore repository, paper and GFZ data-rights links were also reopened successfully; relative documentation links were checked against tracked files.
+
 ## Priorities before December 6
 
 1. Aryan clones the product branch, runs the public smoke/app, and rehearses the [3–5 minute script](DEMO_SCRIPT.md) on the presentation computer.
