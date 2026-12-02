@@ -1,6 +1,8 @@
 from concurrent.futures import ThreadPoolExecutor
+import base64
 import json
 from pathlib import Path
+import re
 
 import numpy as np
 import pytest
@@ -11,6 +13,8 @@ import yaml
 from pestpredict.hosting import analysis_slot, hosted_job, output_directory, clear_session
 from pestpredict.projects import inspect_input, run_project, validate_upload_name
 from pestpredict.geospatial import polygonize
+from pestpredict.map_view import map_html
+from pestpredict.projects import preview_probability
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -41,7 +45,7 @@ def test_hosted_limits_reject_before_pixel_decoding(hosted, tmp_path, monkeypatc
         raise AssertionError("Rejected cloud jobs must not decode pixels")
 
     monkeypatch.setattr("pestpredict.preprocessing.RasterInput.read", forbidden)
-    with pytest.raises(ValueError, match="1,048,576"):
+    with pytest.raises(ValueError, match="360,000"):
         inspect_input(path, tmp_path, max_pixels=50_000_000)
 
 
@@ -88,6 +92,17 @@ def test_hosted_fragmented_geometry_has_a_work_budget(hosted):
     mask = ((xx + yy) % 2).astype("uint8")
     with pytest.raises(ValueError, match="too many regions"):
         polygonize(mask, from_origin(0, 10, 1, 1))
+
+
+def test_hosted_map_payload_preserves_probability_values_and_scales_preview(hosted):
+    folder = ROOT / "samples/predictions/synthetic-field"
+    html = map_html(folder, ROOT / "samples/synthetic/reference_zones.geojson")
+    payload = json.loads(re.search(r"const D=(.*),C=document", html).group(1))
+    assert payload["width"] == payload["height"] == 320
+    values = np.frombuffer(base64.b64decode(payload["probabilities"]), dtype="<f4").reshape(320, 320)
+    expected = preview_probability(folder, (320, 320))
+    assert np.array_equal(values, np.where(np.isfinite(expected), expected, -1))
+    assert all(0 <= x <= 320 and 0 <= y <= 320 for g in payload["zones"] for r in g["rings"] for x, y in r)
 
 
 def test_hosted_cpu_prediction_preserves_frozen_sample(hosted, tmp_path):

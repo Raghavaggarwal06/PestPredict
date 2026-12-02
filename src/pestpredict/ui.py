@@ -165,7 +165,7 @@ def field_analysis(catalog):
             upload = st.file_uploader("RGB GeoTIFF, PNG or JPEG", type=["tif", "tiff", "png", "jpg", "jpeg"])
             if hosted_mode():
                 st.caption(
-                    "Shared server: 20 MiB and 1,048,576 pixels per image. Upload only public or explicitly authorized imagery; never Dhyan's private files. Download outputs before leaving."
+                    "Shared server: 20 MiB and 360,000 pixels per image (for example 600×600). Upload only public or explicitly authorized imagery; never Dhyan's private files. Download outputs before leaving."
                 )
             else:
                 st.caption(

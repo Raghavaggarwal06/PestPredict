@@ -22,9 +22,10 @@ For a strict $0 deployment, use the free Hobby workspace without a payment metho
 ## Public hosting behavior
 
 - The public entry forces hosted mode and disables Dhyan/private review even if the private-review environment flag was set. No private files are bundled or fetched.
-- The free server accepts images up to **20 MiB and 1,048,576 pixels**. Oversized inputs are rejected from headers before decoding. Use the local windowed CLI for larger imagery.
+- The free server accepts images up to **20 MiB and 360,000 pixels** (for example 600×600). Oversized inputs are rejected from headers before decoding. Use the local windowed CLI for larger imagery.
 - CPU inference uses one Torch thread. Inference, rethresholding and polygon export share a nonblocking job slot, so another visitor gets a retry message rather than a simultaneous model/GIS memory peak.
 - Highly fragmented masks are limited to 5,000 connected regions before geometry assembly. The limit bounds the small hosted GIS job; it does not alter the local pipeline's normal component policy or the benchmark.
+- The hosted interactive map uses a maximum 320-pixel-side preview. Hover softmax values are transferred as binary float32 rather than a large decimal JSON array; source probabilities and full-resolution geographic exports are preserved.
 - Each browser session owns a separate temporary working directory. **Clear my session files** removes that session's generated files; there is no shared project browser. Python cleans up temporary-directory objects when released, and Render restart/sleep discards generated files. No durable retention or immediate automatic deletion-on-tab-close guarantee is offered. Download results before leaving.
 - The app states that uploads are processed on the hosting server. Use only public/explicitly authorized imagery. Never upload Dhyan's files, private field coordinates or confidential farm imagery. This public demo has no account-based access control and is not a private data platform.
 

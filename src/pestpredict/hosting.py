@@ -9,7 +9,7 @@ from threading import Lock
 import uuid
 
 HOSTED_UPLOAD_BYTES = 20 * 1024 * 1024
-HOSTED_MAX_PIXELS = 1024 * 1024
+HOSTED_MAX_PIXELS = 600 * 600
 HOSTED_MAX_COMPONENTS = 5000
 _JOB_LOCK = Lock()
 

@@ -13,6 +13,7 @@ from shapely.geometry import shape
 
 from .geospatial import project, polygons
 from .projects import preview_probability, probability_rgb
+from .hosting import hosted_mode
 
 
 def image_uri(array):
@@ -24,7 +25,10 @@ def image_uri(array):
 def map_html(folder, zones_path=None):
     folder = Path(folder)
     meta = json.loads((folder / "prediction.json").read_text())
-    rgb = np.asarray(Image.open(folder / "original_preview.png").convert("RGB"))
+    preview = Image.open(folder / "original_preview.png").convert("RGB")
+    if hosted_mode():
+        preview.thumbnail((320, 320), Image.Resampling.NEAREST)
+    rgb = np.asarray(preview)
     p = preview_probability(folder, rgb.shape[:2])
     valid = np.isfinite(p)
     mask = np.zeros((*p.shape, 4), np.uint8)
@@ -62,7 +66,9 @@ def map_html(folder, zones_path=None):
         "heat": image_uri(heat),
         "mask": image_uri(mask),
         "zones": geometries,
-        "probabilities": np.where(valid, np.round(p, 3), -1).ravel().tolist(),
+        # Binary float32 avoids a large Python float list and decimal JSON copy.
+        # Explicit little-endian is decoded with DataView, preserving softmax values.
+        "probabilities": base64.b64encode(np.where(valid, p, -1).astype("<f4").tobytes()).decode(),
         "threshold": meta["threshold"],
     }
     script_data = json.dumps(payload).replace("<", "\\u003c").replace(">", "\\u003e")
@@ -86,6 +92,7 @@ input{accent-color:#b8de76}canvas:focus{outline:2px solid #cee9a0;outline-offset
 <div class="status" id="status" role="status">Unverified predictions. No basemap or external map requests. Keyboard: + / − zoom, arrows pan, 0 fit.</div>
 <script>
 const D=__DATA__,C=document.getElementById('map'),X=C.getContext('2d'),S=document.getElementById('status');
+const PB=Uint8Array.from(atob(D.probabilities),c=>c.charCodeAt(0)),P=new DataView(PB.buffer);
 let zoom=1,ox=0,oy=0,drag=false,oldx=0,oldy=0;
 const imgs={};let ready=0;
 for(const key of ['rgb','heat','mask']){imgs[key]=new Image();imgs[key].onload=()=>{ready++;if(ready===3)fit()};imgs[key].src=D[key]}
@@ -103,7 +110,7 @@ function scaleAt(f,x=C.width/2,y=C.height/2){const z=Math.min(100,Math.max(.05,z
 C.addEventListener('wheel',e=>{e.preventDefault();const [x,y]=point(e);scaleAt(Math.exp(-e.deltaY*.0015),x,y)},{passive:false});
 C.addEventListener('pointerdown',e=>{drag=true;[oldx,oldy]=point(e);C.setPointerCapture(e.pointerId);C.focus()});
 C.addEventListener('pointermove',e=>{const [x,y]=point(e);if(drag){ox+=x-oldx;oy+=y-oldy;oldx=x;oldy=y;draw()}
- const px=Math.floor((x-ox)/zoom),py=Math.floor((y-oy)/zoom);if(px>=0&&py>=0&&px<D.width&&py<D.height){const p=D.probabilities[py*D.width+px];S.textContent=`Preview pixel ${px}, ${py} · ${p<0?'No valid data':'Weed softmax '+p.toFixed(3)+' (uncalibrated)'} · threshold ${D.threshold.toFixed(2)} · model prediction, not confirmed weed`}});
+ const px=Math.floor((x-ox)/zoom),py=Math.floor((y-oy)/zoom);if(px>=0&&py>=0&&px<D.width&&py<D.height){const p=P.getFloat32(4*(py*D.width+px),true);S.textContent=`Preview pixel ${px}, ${py} · ${p<0?'No valid data':'Weed softmax '+p.toFixed(3)+' (uncalibrated)'} · threshold ${D.threshold.toFixed(2)} · model prediction, not confirmed weed`}});
 C.addEventListener('pointerup',e=>{drag=false;const [x,y]=point(e);const px=(x-ox)/zoom,py=(y-oy)/zoom;X.save();X.setTransform(1,0,0,1,0,0);
  const g=D.zones.find(g=>X.isPointInPath(path(g),px,py,'evenodd'));X.restore();if(g)S.textContent=`Candidate zone ${g.id} · ${Number(g.area).toFixed(4)} m² · operator approval NOT established`});
 C.addEventListener('keydown',e=>{if(['+','=','-','0','ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))e.preventDefault();if(e.key==='+'||e.key==='=')scaleAt(1.25);if(e.key==='-')scaleAt(.8);if(e.key==='0')fit();if(e.key==='ArrowLeft')ox+=40;if(e.key==='ArrowRight')ox-=40;if(e.key==='ArrowUp')oy+=40;if(e.key==='ArrowDown')oy-=40;draw()});
