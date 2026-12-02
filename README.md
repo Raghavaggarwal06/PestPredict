@@ -56,7 +56,7 @@ These unchanged results cover **all 26 held-out scenes / 9,360,000 valid pixels*
 3. Open **Synthetic GIS sandbox** for geographic mechanics. Its arbitrary coordinates are not attached to a real field. The actual model produces an empty positive mask at 0.5; that result is retained.
 4. In Treatment Zones, choose **Synthetic reference mask (GIS test only)** to exercise four nonempty geographic regions, refinement and export. These reference polygons are explicitly tagged and are **not model detections or agricultural validation**.
 
-[3–5 minute script](docs/DEMO_SCRIPT.md) · [Judge Q&A](docs/JUDGE_QA.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Real browser QA](docs/BROWSER_QA.json).
+[3–5 minute script](docs/DEMO_SCRIPT.md) · [Judge Q&A](docs/JUDGE_QA.md) · [Demo guide](docs/DEMO_GUIDE.md) · [Executed QA report](docs/QA_REPORT.md) · [Real browser QA](docs/BROWSER_QA.json).
 
 ## Data, inputs and outputs
 
