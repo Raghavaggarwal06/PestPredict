@@ -1,0 +1,45 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.env*
+.aws/
+data/raw/
+data/processed/
+data/fields/
+checkpoints/
+*.pt
+*.pth
+*.tif
+*.tiff
+*.zip
+*.tar.gz
+*.rar
+results/**/scratch/
+results/demo/
+results/**/candidate_zones.geojson
+results/**/weed_probability.npy
+.streamlit/secrets.toml
+# Private farm imagery, coordinates, sampling manifests, predictions, annotations.
+.private/
+# Explicitly curated public samples are small and carry attribution.
+!samples/**/*.tif
+!samples/model/unet_rgb.pt
+# Only baseline numerical evidence and plots are versioned from local runs.
+results/*
+!results/test/
+results/test/*
+!results/test/metrics.json
+!results/test/confusion_matrix.png
+!results/unet_rgb/
+results/unet_rgb/*
+!results/unet_rgb/history.json
+!results/unet_rgb/run.json
+!results/unet_rgb/training_curve.png
+docs/sources/weedsgalore-loader.py
+docs/sources/DRONEWEED-README.txt
+.ruff_cache/
+test-results/
+playwright-report/
