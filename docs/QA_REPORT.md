@@ -35,3 +35,5 @@ The fresh environment resolved Python 3.13.2, PyTorch 2.15.0, Streamlit 1.68.0, 
 - Original code/model licensing remains undecided by owner instruction. Public WeedsGalore imagery retains CC BY 4.0 rights and attribution.
 
 The next highest-value experiment is permissioned, blinded expert annotation and evaluation on reserved independent Indiana fields before any fine-tuning. A pretrained-encoder challenger is shortlisted only; no improvement is asserted.
+
+Subsequent status: the free teammate site is now live; current hosted checks and limits are in [DEPLOYMENT.md](DEPLOYMENT.md). The provider has since reported corn/maize through the project owner. This resolves the crop-identity question at provider-report level, while expert pixel labels, public-display/redistribution permission and independent-field validation remain outstanding. The current tool classifies imagery already captured; it does not forecast future weeds.

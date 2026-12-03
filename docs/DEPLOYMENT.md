@@ -1,6 +1,21 @@
 # Free teammate deployment
 
-The application has a separate public hosting entry point, `app/hosted_app.py`, and a single-service [Render Blueprint](../render.yaml). The local application, original checkpoint and historical benchmark remain available unchanged. A deployed URL is only considered working after Render reports a successful deployment and the public app is checked; this file is deployment configuration, not evidence that publication has completed.
+**Live website: [pestpredict-team-demo.onrender.com](https://pestpredict-team-demo.onrender.com/).** Teammates can use the small-image demo in a browser without installing Python. It identifies potential weeds present in supplied imagery, not future weed growth.
+
+The application has a separate public hosting entry point, `app/hosted_app.py`, and a single-service [Render Blueprint](../render.yaml). Render reported the first successful deployment from commit `24d9c93`; the public app was then exercised directly. The original checkpoint and historical benchmark remain unchanged.
+
+## Executed live checks
+
+The initial live workflow was checked in Safari on December 3, 2026, using the deployed `24d9c93` application.
+
+- Public HTTPS root and `/_stcore/health` returned HTTP 200; health body was `ok`.
+- The public dashboard loaded with private navigation absent. Actual automatic inference on the bundled licensed dense scene completed successfully on the free CPU service.
+- Applying a review threshold of 0.57 updated the saved result and overlay without retraining; this did not change the benchmark's fixed 0.5 threshold.
+- The synthetic map rendered, its probability layer toggled, and its hover softmax values displayed. The actual synthetic model prediction remained empty at 0.5.
+- The explicitly labeled synthetic-reference GIS route generated four candidate polygons. The exact live download was fetched over HTTPS and parsed: all four geometries were valid WGS84 polygons with `source_kind=synthetic_reference` and `operator_approved=false`.
+- Only bundled public/synthetic data were used. No private image or coordinate file was uploaded. Production uploads of other imagery and sustained concurrent use were not load-tested.
+
+The expanded local/Linux suite has 46 passing tests, including hosted limits, job-slot release, session isolation/cleanup, private-view blocking, frozen CPU output agreement and map payload fidelity. This live smoke establishes the demonstrated workflow, not independent-field accuracy or a production reliability guarantee.
 
 ## Render setup
 
@@ -39,7 +54,7 @@ python scripts/smoke_test.py
 python scripts/hosted_smoke.py
 ```
 
-The hosted smoke exercises actual model inference, saved-probability threshold adjustment, four synthetic reference GIS zones, private-view blocking and session cleanup, and reports its process peak memory. AppTest peak memory is not the same as a deployed server measurement; the actual Free service still needs observation for resource failures. CPU CI runs the same hosted smoke on Linux. The free instance's small memory/CPU means this remains a small-image research demo, not a large-orthomosaic or high-concurrency service.
+The hosted smoke exercises actual model inference, saved-probability threshold adjustment, four synthetic reference GIS zones, private-view blocking and session cleanup, and reports its process peak memory. AppTest peak memory is not the same as deployed server memory. CPU CI runs the same smoke on Linux; the live workflow above was also checked. The free instance's small memory/CPU means this remains a small-image research demo, not a large-orthomosaic or high-concurrency service.
 
 To test the public profile locally, use an available port:
 

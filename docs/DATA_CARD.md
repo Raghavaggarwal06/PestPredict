@@ -12,7 +12,7 @@ Original deterministic RGB shapes and semantic reference masks exercise geograph
 
 ## Private data
 
-A separately supplied DJI M3M collection has RGB/multispectral imagery and actual spatial metadata but no verified weed labels or confirmed publication permissions. It is excluded from Git and the default app navigation. The local saved-window view does not establish crop identity, Indiana generalization, or ground truth. Its blank annotation templates are unannotated, not weed-free labels. Private audit records, image identifiers, coordinates and derived imagery remain only in ignored local storage.
+A separately supplied DJI M3M collection has RGB/multispectral imagery and actual spatial metadata but no verified weed labels or confirmed publication permissions. The provider has reported corn/maize through the project owner; the saved-window view does not independently verify plant labels or Indiana generalization. Row pattern is an annotation cue, not ground truth. The data are excluded from Git and default public navigation. Blank templates remain unannotated, not weed-free labels. Private identifiers, coordinates, detailed audit records and imagery remain in ignored local storage.
 
 ## Bias and leakage
 

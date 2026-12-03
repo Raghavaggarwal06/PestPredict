@@ -1,4 +1,4 @@
-# Project progress — December 2, 2026
+# Project progress — December 3, 2026
 
 This inventory records implemented behavior, not planned product claims. The complete product is on `feature/competition-ready-mvp` in [PR #1](https://github.com/Raghavaggarwal06/PestPredict/pull/1). The initial main branch contains policy files pending review/merge. No teammate commits were replaced during the handoff.
 
@@ -14,14 +14,15 @@ This inventory records implemented behavior, not planned product claims. The com
 | Map | Offline canvas, zoom/pan, toggles, pixel softmax and candidate inspection | Bounded preview; up to 1,000 simplified display features; exports retain full geometry |
 | Public demo | Three licensed real UAV examples, baseline checkpoint, predictions, synthetic GIS fixture and actual screenshots | Synthetic reference geometry is never presented as model validation |
 | Dhyan integration | 25 saved 512×512 DJI M3M RGB regions, frozen inference at 0.5, geographic candidates and separate blinded kit | Private, unlabeled, no Indiana accuracy; publication/display rights unconfirmed |
-| Engineering | 38 tests, Ruff, compile checks, real CPU smoke, browser QA, privacy checks and GitHub CPU CI | Windows instructions are documented but not locally executed; no formal type-check gate |
+| Engineering | 46 tests including hosted policy checks, Ruff, compilation, CPU/hosted smoke, browser QA, privacy checks and Linux CI | Windows instructions are documented but not locally executed; no formal type-check gate |
+| Shared website | Live free Render service with small-image CPU analysis, isolated session files and candidate export | Limited capacity; idle wake-up; no confidential farm imagery or durable storage |
 | Handoff | README, architecture, dataset/development guides and plain-language team guide | Private files are intentionally absent from a clone |
 
 ## Existing measured evidence
 
 Weed precision **76.33%**, recall **87.58%**, F1 **81.57%**, IoU **68.87%**, threshold 0.5. The original model was selected at epoch 19 by validation loss. Results cover 104/26/26 source-scene training/validation/test partitions from **ONE German maize field**, with 9,360,000 valid test pixels. They are not independent acquisition-session or Indiana-field results.
 
-The committed checkpoint is the original small project-trained weight file; its hash matches the original benchmark identifier. [Metrics](../results/test/metrics.json), [run record](../results/unet_rgb/run.json), [model card](MODEL_CARD.md) and [evaluation](EVALUATION.md) retain the actual evidence. The earlier report's 18-test count is historical; the expanded public suite has 38 tests. [QA_REPORT.md](QA_REPORT.md) records executed product validation, including a clean installation, browser QA, hosted CPU CI and one-scene MPS numerical agreement. Current PR checks show the newest handoff revision's status; CI status is not assumed from the existence of a workflow file.
+The checkpoint matches the original benchmark identifier. [Metrics](../results/test/metrics.json), [run record](../results/unet_rgb/run.json), [model card](MODEL_CARD.md) and [evaluation](EVALUATION.md) retain the evidence. Earlier 18/38-test counts describe historical milestones; the expanded hosting suite has 46 tests. [QA_REPORT.md](QA_REPORT.md) retains original executed product checks; [DEPLOYMENT.md](DEPLOYMENT.md) records live website verification. Current PR checks show the newest revision's actual status.
 
 The private integration was checked against local selection/demo metadata and saved file presence for this handoff: 25 regions, the same checkpoint hash, fixed threshold 0.5, saved geographic verification flags and 25 blank annotation entries. Only nonidentifying status is recorded here. No private imagery was reopened for a new field-wide run, published or used to calculate accuracy.
 
@@ -37,9 +38,11 @@ Both hosted Linux CPU checks for that handoff revision passed: [pull-request CI]
 
 ## Priorities before December 6
 
+The [live teammate website](https://pestpredict-team-demo.onrender.com/) was verified through HTTPS health checks, actual frozen-model inference, threshold review, probability-map rendering and a four-polygon synthetic-reference GeoJSON download. No private data were uploaded. Provider clarification now identifies the private crop as corn/maize; per-pixel labels and display/redistribution permissions remain outstanding. The tool identifies current-image pixels and does not forecast future weeds.
+
 1. Aryan clones the product branch, runs the public smoke/app, and rehearses the [3–5 minute script](DEMO_SCRIPT.md) on the presentation computer.
 2. Confirm public sample attribution, explain same-field benchmark limits and clearly distinguish synthetic reference GIS from predictions. Keep a downloaded public GeoJSON and screenshots for fallback.
-3. Seek Dr. Dhyan's explicit usage/competition-display reply and crop confirmation. If unanswered, use only the public demo. Even permission alone does not supply ground truth.
+3. Seek Dr. Dhyan's explicit usage/competition-display reply and expert pixel labels. The crop is now provider-reported corn/maize, which does not establish accuracy or sharing rights. Use only the public demo while permission is unconfirmed.
 4. Aryan helps define blinded expert labels, uncertain areas, minimum weed size and acceptable operator error; reserve independent fields before any adaptation.
 5. Review the PR and merge through the team's chosen workflow. Licensing remains undecided; a public push does not choose an open-source license.
 

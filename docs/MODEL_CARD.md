@@ -2,6 +2,8 @@
 
 **Purpose:** research crop/weed segmentation from UAV imagery, followed by operator review. Not validated for autonomous spraying, dosing, crop-damage decisions or broad farm generalization.
 
+**Meaning of prediction:** classification of vegetation/background already visible in the supplied image. No future weed-emergence, spread or growth forecast is produced.
+
 **Model:** from-scratch three-level U-Net, widths 16/32/64 and bridge 128, GroupNorm, bilinear decoder, 488,739 parameters; RGB channels. Classes background=0, crop/maize=1, merged weed=2. The softmax weed channel is uncalibrated. uint16/65,535 and uint8/255 input scaling; no per-image display stretching enters the model.
 
 **Training:** WeedsGalore, 104 source scenes; 26 validation and 26 held-out test scenes. Official spatial groups keep repeat locations together, but the same field and capture dates occur across splits. This is **not independent acquisition-session or field validation**. Weighted cross entropy + 0.5 weed Dice; AdamW lr 0.001, batch 4, seed 42, 20 epochs, early-stop patience 5; epoch 19 selected by lowest validation loss. Actual original MPS epoch processing total: 269.32 seconds.

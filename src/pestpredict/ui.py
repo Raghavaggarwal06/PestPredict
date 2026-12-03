@@ -120,6 +120,9 @@ def dashboard(catalog):
     st.caption(
         "WeedsGalore: spatially held-out locations within ONE German maize field. These results do not establish Indiana performance."
     )
+    st.caption(
+        "This tool identifies potential weeds already visible in an image. It does not forecast future weed emergence or growth."
+    )
     st.markdown('<div class="section-label">START A REVIEW</div>', unsafe_allow_html=True)
     st.subheader("Choose your sample project")
     cols = st.columns(3)
@@ -147,7 +150,9 @@ def dashboard(catalog):
 
 def field_analysis(catalog):
     st.title("Field analysis")
-    st.write("Run automatic inference without per-field positive/negative training clicks.")
+    st.write(
+        "Identify potential weeds already visible in an image, without per-field training clicks. This is image classification at pixel level, not a forecast of future weeds."
+    )
     with st.expander("Choose imagery and run analysis", expanded=True):
         source_mode = st.radio("Input source", ["Public sample", "Upload image"], horizontal=True)
         upload = None
@@ -473,7 +478,7 @@ def research():
     )
     st.subheader("What the system does")
     st.write(
-        "An RGB U-Net predicts background, crop and weed classes. Windowed inference blends overlapping tiles; GIS converts model-positive pixels into geographic candidate zones only when authentic CRS and affine metadata are present."
+        "An RGB U-Net classifies pixels in the supplied image as background, crop or weed. Prediction means current-image classification, not forecasting future weed emergence or growth. Windowed inference blends overlapping tiles; GIS converts model-positive pixels into geographic candidate zones only when authentic CRS and affine metadata are present."
     )
     st.subheader("What remains unvalidated")
     st.write(

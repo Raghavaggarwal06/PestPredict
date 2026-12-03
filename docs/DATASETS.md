@@ -26,13 +26,15 @@ Primary source: [GFZ WeedsGalore](https://github.com/GFZ/weedsgalore), [data rig
 
 ## Dhyan's private imagery
 
-The provider's DJI M3M collection includes RGB/multispectral imagery and georeferenced processed products. Crop identity, radiometric equivalence and band registration require confirmation for the intended use. Extra bands are not automatically interchangeable with RGB, and the current checkpoint cannot accept them as additional inputs.
+The provider's DJI M3M collection includes RGB/multispectral imagery and georeferenced processed products. The crop is provider-reported **corn/maize**, according to the clarification relayed by the project owner. That identity report is separate from pixel labels. Radiometric equivalence and band registration still require checks. Extra bands are not interchangeable with RGB, and the current checkpoint cannot accept them as extra inputs.
 
 The completed local integration sampled **25 RGB regions of 512×512 pixels** from a georeferenced orthomosaic. A seeded 5×5 grid, valid-coverage screening and cycling RGB green-appearance/background-brightness targets were used independently of model predictions. This is an appearance-stratified pilot, not a statistically random estimate of whole-field prevalence. Green appearance is never a weed label.
 
 The frozen original U-Net ran at threshold **0.5**. Saved RGB, probability maps, masks, overlays and geographic candidate polygons exist locally, with exact window CRS/affine and verification metadata. Originals were preserved; full-field imagery was not loaded into RAM. The saved-only private page loads those regions efficiently.
 
 No verified weed/crop/background ground truth exists. Therefore there is **no measured Indiana accuracy**, no new benchmark and no basis for claiming improved performance. No private image, prediction image, metadata manifest or coordinate file is in GitHub. Public-sharing, competition-display and commercialization rights remain unconfirmed. See [audit summary](DHYAN_DATA_AUDIT.md) and [demo access policy](DHYAN_DEMO.md).
+
+Corn row geometry is a useful expert cue, not an automatic labeling rule. Weeds can occur between or within rows; uncertain vegetation and image artifacts require review. Neither a green threshold nor a row/non-row rule has been adopted as verified ground truth or as training labels.
 
 A separate private blinded kit contains 25 originals, validity masks, blank one-channel annotation masks and a review log. Annotation classes: 0 background/soil/residue, 1 crop, 2 weed, 3 uncertain. Reserved values: 254 outside valid imagery and 255 unannotated. Blank templates are not all-background labels. Expert work must be permissioned, remain blind to predictions, preserve pixel alignment and exclude 3/254/255 from future scoring. No completed-label import/evaluation workflow has been implemented yet.
 

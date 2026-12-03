@@ -2,6 +2,8 @@
 
 **Automatic UAV weed segmentation. Geographic candidates. Human review.**
 
+**[Open the free teammate demo](https://pestpredict-team-demo.onrender.com/)** — no local installation required. The current model identifies potential weeds already visible in an image; it does **not** forecast future weed emergence or growth. In ML, “prediction” here means a pixel classification.
+
 A Purdue-affiliated student startup research project exploring local precision-agriculture workflows. Purdue affiliation does not imply formal institutional endorsement. **Research prototype — not validated for autonomous spraying.**
 
 ![Actual working public-safe dashboard](docs/images/dashboard.png)
@@ -26,7 +28,7 @@ The product is on **`feature/competition-ready-mvp`** in [PR #1](https://github.
 
 ## Run the public demo
 
-For a shareable hosted teammate demo, see [free deployment setup](docs/DEPLOYMENT.md). The Render configuration uses a separate public entry, small-image limits, temporary per-session files and no private collaborator dataset. Local commands below run on your own computer.
+The [live teammate app](https://pestpredict-team-demo.onrender.com/) is deployed on Render's free service. Allow time for it to wake after inactivity. It accepts public/authorized small images up to 20 MiB and 360,000 pixels, with temporary session files and no private collaborator dataset. [Deployment and verification](docs/DEPLOYMENT.md). Local commands below run on your own computer.
 
 Native Python 3.13 on Apple Silicon is the recommended local environment; CPU tests also run in CI. The bundled small model and attributed scenes let you demonstrate inference without a dataset download, cloud service or new training run.
 
@@ -91,6 +93,8 @@ Outputs: weed softmax raster, binary mask, overlay, candidate polygons and prove
 Private collaborator data, derived images, coordinates, raw data, uploads, general run outputs and large weights are ignored. Private review requires `PESTPREDICT_PRIVATE_REVIEW=1` in a local session; **do not enable it on a public host**. Permission for external display/redistribution is pending.
 
 **Dhyan integration:** DJI M3M imagery was processed locally as **25 prediction-independently sampled 512×512 RGB regions**, using the original frozen model and threshold 0.5. Exact crop transforms, probability/mask rasters and geographic candidate treatment zones were saved and verified. A separate blinded annotation kit contains originals and blank masks. No verified weed ground truth or measured Indiana accuracy exists; public-sharing and competition-display permissions remain unconfirmed. These private artifacts are absent from a clone. [Dataset/access guide](docs/DATASETS.md) · [Private-demo policy](docs/DHYAN_DEMO.md).
+
+The provider has since identified the crop as **corn/maize**, as relayed by the project owner. Row pattern is an annotation cue, not a substitute for reviewed pixel labels. This clarification establishes neither accuracy nor permission to publish the private imagery.
 
 ## Architecture
 

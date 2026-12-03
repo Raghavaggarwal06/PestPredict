@@ -2,6 +2,8 @@
 
 This guide is written for an agricultural engineering teammate joining PestPredict.AI. Start here, then use the [development guide](DEVELOPMENT_GUIDE.md) for commands. Status was checked on December 2, 2026. The repository is a working research prototype, not a validated spraying system.
 
+For browser-only use, open the [live free teammate app](https://pestpredict-team-demo.onrender.com/). The model identifies potential weeds already visible in an image. “Prediction” means estimating a pixel's class; it does not mean forecasting future weed emergence or growth. See [deployment and live checks](DEPLOYMENT.md).
+
 ## What we have built
 
 PestPredict takes an agricultural image, predicts which pixels may depict weeds, lets a person inspect the result and, when the image has real geographic metadata, converts selected pixels into candidate treatment polygons. The product hypothesis is that a previously trained model can reduce repeated per-field classification setup. We have not measured operator savings, chemical reduction, customer demand or superiority to a commercial product.
@@ -103,7 +105,7 @@ WeedsGalore provides the real labeled data used for the existing model and measu
 
 Dr. Dhyan's separately sourced **DJI M3M** imagery was integrated locally using **25 sampled 512×512 RGB regions**. A seeded 5×5 spatial grid and RGB appearance criteria selected regions before loading model outputs. Green appearance was a sampling proxy, not a weed label. The original frozen model, threshold 0.5 and exact crop transforms were used. Saved probability/mask rasters, overlays and georeferenced candidate treatment zones exist locally. The page reads those small saved artifacts rather than processing the massive orthomosaic again.
 
-There is **no verified weed ground truth, no measured Indiana accuracy and no confirmed public-sharing/competition-display permission**. Crop identity still needs confirmation. A separate blinded annotation kit has 25 original image regions, validity masks and blank templates, without predictions or geographic files. Template values 255 and 254 mean unannotated and outside coverage, respectively—not background.
+There is **no verified weed ground truth, no measured Indiana accuracy and no confirmed public-sharing/competition-display permission**. The provider has now reported corn/maize through the project owner. This helps interpretation, but planting rows are not a substitute for per-pixel expert labels. A separate blinded kit has 25 original image regions, validity masks and blank templates, without predictions or geographic files. Values 255 and 254 mean unannotated and outside coverage—not background.
 
 These private files are absent from a clone. Arrange any authorized access directly with the data owner/project owner; no transfer or upload is automatic. The local page requires `PESTPREDICT_PRIVATE_REVIEW=1` and saved artifacts. Do not enable it on a public host or show it in the competition while permission remains unconfirmed. See [private-demo policy](DHYAN_DEMO.md).
 
@@ -120,7 +122,7 @@ These private files are absent from a clone. Arrange any authorized access direc
 
 For annotation, use 0=background, 1=crop, 2=weed, 3=uncertain; preserve 254=outside coverage and 255=unfinished. Exclude 3/254/255 from future accuracy calculations and require completed expert review. Do not resize masks, use JPEG labels, turn green thresholds into ground truth, fine-tune on model predictions or select test images because the model looks good. A private-label evaluator/importer is still future work.
 
-Before December 6, prioritize rehearsing the public demo, testing Aryan's laptop, seeking the provider's permission/crop clarification and preparing an expert annotation protocol. A full independent-field study or validated aircraft integration is not promised by that date. [Roadmap](ROADMAP.md) lists the longer path.
+Before December 6, prioritize rehearsing the public demo, checking Aryan's browser/laptop, obtaining the provider's permission and preparing an expert annotation protocol for the provider-reported corn crop. A full independent-field study or validated aircraft integration is not promised by that date. [Roadmap](ROADMAP.md) lists the longer path.
 
 ## Glossary
 
