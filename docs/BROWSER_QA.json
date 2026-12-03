@@ -1,0 +1,19 @@
+{
+  "browser": "Chromium/Chrome",
+  "public_assets_only": true,
+  "automatic_inference": "passed",
+  "canvas_zoom_and_layer_toggle": "passed",
+  "synthetic_reference_export": "passed",
+  "private_view_hidden": true,
+  "threshold_adjustment": "passed",
+  "downloaded_geojson_validated": true,
+  "javascript_errors": [],
+  "screenshots": [
+    "dashboard.png",
+    "analysis.png",
+    "evaluation.png",
+    "gis.png",
+    "gis_map.png",
+    "mobile.png"
+  ]
+}

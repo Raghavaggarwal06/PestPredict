@@ -1,0 +1,34 @@
+{
+  "source": "samples/weedsgalore/2023-06-15_0735/rgb.tif",
+  "model_identifier": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+  "checkpoint": "samples/model/unet_rgb.pt",
+  "threshold": 0.5,
+  "bands": [
+    "R",
+    "G",
+    "B"
+  ],
+  "raster_band_indexes": [
+    1,
+    2,
+    3
+  ],
+  "scale": "dtype_max",
+  "exclude_black": true,
+  "invalid_value": null,
+  "patch_size": 256,
+  "overlap": 64,
+  "device": "cpu",
+  "georeferenced": false,
+  "crs": null,
+  "transform": null,
+  "height": 600,
+  "width": 600,
+  "valid_pixels": 360000,
+  "flagged_pixels": 193718,
+  "flagged_pixel_share": 0.5381055555555555,
+  "probability": "weed_probability.npy",
+  "mask": "weed_mask.png",
+  "status": "candidate model predictions for operator review; not confirmed weeds",
+  "synthetic": false
+}
