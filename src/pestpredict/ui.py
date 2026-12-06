@@ -11,6 +11,7 @@ from PIL import Image
 import streamlit as st
 import streamlit.components.v1 as components
 
+from .financial_ui import farmer_page, operator_page
 from .demo import rethreshold
 from .dhyan_ui import render_dhyan_demo
 from .geospatial import export_zones
@@ -511,6 +512,8 @@ def main():
         "Field Analysis",
         "Interactive Map",
         "Treatment Zones",
+        "Farmer Savings",
+        "Operator Economics",
         "Model Evaluation",
         "Research / About",
     ]
@@ -545,6 +548,10 @@ def main():
         interactive_map()
     elif page == "Treatment Zones":
         treatment_zones()
+    elif page == "Farmer Savings":
+        farmer_page(ROOT)
+    elif page == "Operator Economics":
+        operator_page()
     elif page == "Model Evaluation":
         evaluation(catalog)
     elif page == "Research / About":

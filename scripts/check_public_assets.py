@@ -37,7 +37,11 @@ def audit(paths):
         if path.suffix.lower() in TEXT_SUFFIXES or path.name == ".gitignore":
             text = path.read_text(errors="replace")
             # Host paths, original private identifiers and recognizable secret forms.
-            if re.search(r"/(?:Users|home)/[A-Za-z0-9_.-]+/", text):
+            # Web source paths are not local home directories.
+            # Only this host-path check excludes URLs; secret/private-marker
+            # checks below still inspect the complete original text.
+            host_path_text = re.sub(r"https?://[^\s<>\"')]+", "", text)
+            if re.search(r"/(?:Users|home)/[A-Za-z0-9_.-]+/", host_path_text):
                 errors.append(f"{relative}: personal absolute path")
             if any(marker in text for marker in private_markers if len(marker) > 5):
                 errors.append(f"{relative}: private source identifier")

@@ -18,6 +18,7 @@ from .models import load_checkpoint, select_device
 from .preprocessing import RasterInput, display_rgb, starts
 from .visualization import overlay
 from .hosting import hosted_mode
+from .telemetry import measured_inference
 
 
 def blend_weights(size):
@@ -63,6 +64,7 @@ def validate_bands(source, cfg, band_names):
         )
 
 
+@measured_inference
 def predict_raster(
     input_path,
     checkpoint,
