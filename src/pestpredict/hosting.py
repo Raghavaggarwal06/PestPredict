@@ -3,6 +3,7 @@
 from contextlib import contextmanager
 from functools import wraps
 import os
+import re
 from pathlib import Path
 import tempfile
 from threading import Lock
@@ -16,6 +17,12 @@ _JOB_LOCK = Lock()
 
 def hosted_mode():
     return os.environ.get("PESTPREDICT_HOSTED") == "1"
+
+
+def public_build_revision():
+    """Only Render's public Git revision, never environment/configuration contents."""
+    revision = os.environ.get("RENDER_GIT_COMMIT", "")
+    return revision[:12] if hosted_mode() and re.fullmatch(r"[0-9a-f]{40}", revision) else None
 
 
 def output_directory(state, repository):

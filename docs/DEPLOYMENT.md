@@ -1,67 +1,91 @@
-# Free teammate deployment
+# Existing public Render deployment
 
-**Live website: [pestpredict-team-demo.onrender.com](https://pestpredict-team-demo.onrender.com/).** Teammates can use the small-image demo in a browser without installing Python. It identifies potential weeds present in supplied imagery, not future weed growth.
+Production URL: **https://pestpredict-team-demo.onrender.com/**. Teammates need only a browser. This is the existing service; no second website, paid database, worker or storage service is required.
 
-The application has a separate public hosting entry point, `app/hosted_app.py`, and a single-service [Render Blueprint](../render.yaml). Render reported the first successful deployment from commit `24d9c93`; the public app was then exercised directly. The original checkpoint and historical benchmark remain unchanged.
+## Public and private features
 
-## Executed live checks
+The public Streamlit workspace includes Dashboard, Field Analysis, Interactive Map, Treatment Zones, **Farmer Savings**, **Operator Economics**, Model Evaluation and Research / About. Financial pages update when inputs change and provide charts, actual saved candidate-area imports, uploaded area-summary/GeoJSON support, and CSV/JSON exports. Example prices and savings remain illustrative; products/rates are never recommended and label compliance is unverified.
 
-The initial live workflow was checked in Safari on December 3, 2026, using the deployed `24d9c93` application.
+The internal subscription/SaaS/inference-cost/data-acquisition/reinvestment simulator remains **local only** at `app/internal_finance.py`. It is not registered as a public Streamlit page or a second Render entry. There is no `app/pages` directory or URL-driven Python script selector. `?page=internal_finance` and similar query strings cannot dispatch to it.
 
-- Public HTTPS root and `/_stcore/health` returned HTTP 200; health body was `ok`.
-- The public dashboard loaded with private navigation absent. Actual automatic inference on the bundled licensed dense scene completed successfully on the free CPU service.
-- Applying a review threshold of 0.57 updated the saved result and overlay without retraining; this did not change the benchmark's fixed 0.5 threshold.
-- The synthetic map rendered, its probability layer toggled, and its hover softmax values displayed. The actual synthetic model prediction remained empty at 0.5.
-- The explicitly labeled synthetic-reference GIS route generated four candidate polygons. The exact live download was fetched over HTTPS and parsed: all four geometries were valid WGS84 polygons with `source_kind=synthetic_reference` and `operator_approved=false`.
-- Only bundled public/synthetic data were used. No private image or coordinate file was uploaded. Production uploads of other imagery and sustained concurrent use were not load-tested.
+The hosted entry forces `PESTPREDICT_HOSTED=1`, `PESTPREDICT_PRIVATE_REVIEW=0`, `PESTPREDICT_INTERNAL_FINANCE=0` and removes local telemetry configuration. The internal guard rejects hosted mode even if another environment flag asks to enable it. Static file serving is explicitly disabled in configuration and the Render start command; repository Python/JSON files and private runtime directories are not served by a source-file route. Browser route checks must verify that guessed internal URLs do not expose internal controls or private configuration; a generic Streamlit shell at an unknown path does not mean that Python file was executed.
 
-The expanded local/Linux suite has 46 passing tests, including hosted limits, job-slot release, session isolation/cleanup, private-view blocking, frozen CPU output agreement and map payload fidelity. This live smoke establishes the demonstrated workflow, not independent-field accuracy or a production reliability guarantee.
+The Dhyan review module is imported only after the local private-review gate. No private imagery is tracked, fetched or required by public startup or examples. Public reports contain user-entered assumptions and whitelisted scalar area provenance, not field geometries. This public demo is not an authenticated private farm-data service: upload only public/explicitly authorized data.
 
-## Render setup
+## Actual service configuration
 
-Use the GitHub repository `Raghavaggarwal06/PestPredict`, branch `feature/competition-ready-mvp`. Main is policy-only until the existing PR is merged. Create one Python web service from the Blueprint or use these exact settings:
+Inspected in the signed-in Render dashboard on December 6, 2026:
+
+- Existing service: `pestpredict-team-demo`, Free Python web service in Oregon, Blueprint managed.
+- Linked GitHub repository: `Raghavaggarwal06/PestPredict`.
+- Deployment branch: **`feature/competition-ready-mvp`**. The financial branch is integrated into this branch by pull request, retaining its history and any teammate commits.
+- Auto-deploy: **Off**. A GitHub push or passing CI does not by itself publish the change.
+- Prior successful live revision: `24d9c93595034f3d22818ba5a8a525f2e3d7e830`.
+
+Use the existing service and these settings:
 
 | Setting | Value |
 |---|---|
-| Plan | **Free**, never a paid instance |
+| Plan | Free; do not upgrade silently |
 | Python | `PYTHON_VERSION=3.12.12` |
 | Build | `pip install --no-cache-dir -r requirements-hosted.txt` |
-| Start | `python -m streamlit run app/hosted_app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true --browser.gatherUsageStats false --server.maxUploadSize 20` |
+| Start | `python -m streamlit run app/hosted_app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true --browser.gatherUsageStats false --server.maxUploadSize 20 --server.enableStaticServing false --server.fileWatcherType none` |
 | Health check | `/_stcore/health` |
-| Auto-deploy | Off; deploy deliberately after checks, avoiding unnecessary builds |
+| Auto-deploy | Off; deploy deliberately after CI passes |
 
-The Blueprint declares the public-mode, thread/cache and error-display settings. It requests no database, persistent disk, worker or custom domain. CPU-only Linux PyTorch avoids CUDA dependency downloads. No external imagery/model API or dataset download is needed at startup. The bundled checkpoint and licensed public samples supply the demo.
+`render.yaml` is the source configuration. It sets hosted/private flags, one-thread CPU libraries, bounded GDAL cache and non-public error detail. `requirements-hosted.txt` selects Linux CPU-only PyTorch and Streamlit; the financial catalog is included as package data, and pandas is part of the demo dependencies. No build/start command references a developer's home directory or localhost. The service binds to `0.0.0.0` on Render's assigned `PORT`; loopback is only for local testing.
 
-For a strict $0 deployment, use the free Hobby workspace without a payment method; do not enable paid resources or supplementary spending. A preexisting workspace with billing attached needs its included-usage/overage policy reviewed before promising zero cost. Render's free service can suspend at monthly limits, sleeps after idle time and loses generated local files on restart. Do not add keep-alive services to bypass the idle policy. [Official free plan and overage behavior](https://render.com/docs/free), [compute limits](https://render.com/docs/compute-plans), [Python version](https://render.com/docs/python-version), [Blueprint reference](https://render.com/docs/blueprint-spec). Checked December 2, 2026.
+Static serving is off and file watching is disabled to avoid unnecessary runtime scanning. The public footer displays a validated 12-character `RENDER_GIT_COMMIT` revision so a browser can distinguish deployed code from pushed code. The dashboard's deploy record provides the full revision and linked branch. Only the public commit ID is exposed; environment/configuration values are not dumped.
 
-## Public hosting behavior
+## Safe deployment workflow
 
-- The public entry forces hosted mode and disables Dhyan/private review even if the private-review environment flag was set. No private files are bundled or fetched.
-- The free server accepts images up to **20 MiB and 360,000 pixels** (for example 600×600). Oversized inputs are rejected from headers before decoding. Use the local windowed CLI for larger imagery.
-- CPU inference uses one Torch thread. Inference, rethresholding and polygon export share a nonblocking job slot, so another visitor gets a retry message rather than a simultaneous model/GIS memory peak.
-- Highly fragmented masks are limited to 5,000 connected regions before geometry assembly. The limit bounds the small hosted GIS job; it does not alter the local pipeline's normal component policy or the benchmark.
-- The hosted interactive map uses a maximum 320-pixel-side preview. Hover softmax values are transferred as binary float32 rather than a large decimal JSON array; source probabilities and full-resolution geographic exports are preserved.
-- Each browser session owns a separate temporary working directory. **Clear my session files** removes that session's generated files; there is no shared project browser. Python cleans up temporary-directory objects when released, and Render restart/sleep discards generated files. No durable retention or immediate automatic deletion-on-tab-close guarantee is offered. Download results before leaving.
-- The app states that uploads are processed on the hosting server. Use only public/explicitly authorized imagery. Never upload Dhyan's files, private field coordinates or confidential farm imagery. This public demo has no account-based access control and is not a private data platform.
+1. Fetch `origin`, inspect both branch heads, and preserve teammate changes. Work on the feature branch; do not force-push or reset production.
+2. Run the checks below, review the staged diff, and run the publication/privacy checker. Do not stage private imagery, coordinates, credentials, telemetry or actual business assumptions.
+3. Push the feature branch and open a PR targeting `feature/competition-ready-mvp`. Wait for CPU validation on the exact PR head; merge normally with an expected head SHA. Do not merge into policy-only `main` merely to deploy.
+4. In Render, open the **existing** `pestpredict-team-demo` service. Confirm its branch and Free plan. If the Blueprint configuration has pending updates, sync the same Blueprint, or update the existing service's start command to the command above. Keep auto-deploy Off and internal/private controls disabled. Do not create preview instances.
+5. Select **Manual Deploy → Deploy latest commit** after the merge. Alternatively deploy the tested specific production commit. Record the full Git SHA and Render deploy result; wait until Render says Live. Successful build/upload alone is not success.
+6. Open the real HTTPS URL in a fresh browser session. Confirm the public build footer matches the intended deploy revision, not a cached local page. Run the live checklist below.
+7. Record actual checks and remaining limitations. If deployment fails, inspect its build/runtime logs, fix on a feature branch and repeat the reviewed workflow. To recover, redeploy the previous known-good commit on this same service. Do not change the plan or add paid infrastructure as a workaround.
 
-The inference threshold still defaults to 0.5; threshold review does not replace the published benchmark. The map/export demo explicitly distinguishes synthetic reference polygons from model predictions and from approved prescriptions.
+Render's official [deployment documentation](https://render.com/docs/deploys) describes the linked branch, manual deployments and auto-deploy behavior. [Static serving](https://docs.streamlit.io/develop/concepts/configuration/serving-static-files) is an opt-in Streamlit feature; this application leaves it disabled. Reviewed December 6, 2026.
 
-## Verification and troubleshooting
+## Automated checks
 
 ```bash
 python -m pytest -q
+ruff check src scripts app tests
+ruff format --check src scripts app tests
+python -m compileall -q src scripts app
 python scripts/smoke_test.py
 python scripts/hosted_smoke.py
+python scripts/check_public_assets.py
 ```
 
-The hosted smoke exercises actual model inference, saved-probability threshold adjustment, four synthetic reference GIS zones, private-view blocking and session cleanup, and reports its process peak memory. AppTest peak memory is not the same as deployed server memory. CPU CI runs the same smoke on Linux; the live workflow above was also checked. The free instance's small memory/CPU means this remains a small-image research demo, not a large-orthomosaic or high-concurrency service.
+GitHub Actions runs Python 3.12 with CPU PyTorch, unit/UI tests, actual inference and synthetic GIS smoke tests, and privacy checks. `hosted_smoke.py` also verifies the farmer positive/negative examples, operator example and saved GIS-area import. Local AppTest checks are necessary but do not establish deployment success.
 
-To test the public profile locally, use an available port:
+## Live acceptance checklist
 
-```bash
-python -m streamlit run app/hosted_app.py --server.address 127.0.0.1 \
-  --server.port 8506 --server.headless true --browser.gatherUsageStats false \
-  --server.maxUploadSize 20
-```
+Use only bundled licensed public samples and explicitly synthetic GIS output.
 
-If a free instance exhausts memory, inspect logs and reduce the workload or choose another genuinely free host with more available memory; do not silently upgrade to paid compute. A sleeping app may take about a minute to wake. Save outputs locally because server files are temporary. Viewer access is by the actual deployed HTTPS URL; localhost addresses cannot be sent to teammates as a hosted service.
+- HTTPS Dashboard and `/_stcore/health` load. Farmer Savings and Operator Economics appear; private navigation does not.
+- Farmer: 320 acres, 20% proposed treatment, $20 chemical expense/treated acre, $15 conventional/field acre, $18 AI/field acre, one application and no extras → **$11,200 / $7,040 / $4,160 / 37.14% / 85% break-even**. Changing AI fee to $40 gives **−$2,880** savings.
+- Crop/weed/product choices, prices, coverage and charts update. Catalog identity is distinguished from custom/unverified products; missing optional catalog/GIS data gives guidance rather than a crash.
+- Farmer JSON/CSV downloads contain inputs, area provenance, source context, label warnings and results. Downloaded files open successfully.
+- Operator: default 10 equal 320-acre jobs, $15/$18 field-acre billing, $155 variable cost/job and explicit manual $399 subscription expense → **$9,201 incremental monthly contribution**. This $399 is an example expense, not an automatically computed invoice: proposed Professional at 3,200 mapped acres would be $1,059; using that expense gives $8,541. Treated-acre billing at $18 produces a worse result, as it should.
+- Actual bundled-image inference succeeds; saved threshold changes work. Synthetic reference GIS generates four valid unapproved candidate polygons and downloads successfully. Farmer can consume saved candidate area without using weed-pixel share.
+- Guessing private page/source/static URLs and query parameters never exposes internal controls or private JSON. The app remains the public entry; source files are not executed or returned.
+- Narrow/mobile layout remains usable with the sidebar closed. Check for significant application errors, not just an HTTP 200 response.
+
+## Resource limits, temporary files and troubleshooting
+
+The service accepts at most 20 MiB / 360,000-pixel analysis images; reject oversized images from headers before decoding. Larger orthomosaics belong in the local windowed pipeline. Inference/rethreshold/GIS share a nonblocking single-job slot; busy visitors receive a retry message. Hosted GIS caps highly fragmented masks at 5,000 components. The interactive map uses a bounded preview while preserving export geometry.
+
+Each browser session owns a temporary output directory; **Clear my session files** affects only that session. Render's filesystem is ephemeral, so restart/sleep/redeploy discards generated files. Download results before leaving. No durable retention or immediate deletion-on-tab-close guarantee is made. Financial settings/reports are session inputs, not server-side customer storage. No public inference telemetry is collected.
+
+A cold free instance can take time to wake; wait for both health and browser readiness. Do not add keep-alive services. For build failures inspect Python version, CPU wheel/dependency resolution, checked-in sample/package-data availability and the exact deployed SHA. For startup failures inspect `PORT`, start command and memory logs. For calculator absence inspect the **linked deployment branch and live SHA**; a pushed feature branch does not update an off/manual service. For broken uploads/downloads check the session hasn't been cleared or restarted and data is within limits.
+
+For a memory failure, inspect the workload/logs and maintain the small-image limits. Local process peak RSS is not the same as Linux deployed memory. Do not claim a production reliability/load guarantee from a smoke test. [Render Free service behavior](https://render.com/docs/free), [Python version](https://render.com/docs/python-version), [Blueprint reference](https://render.com/docs/blueprint-spec). No paid resources are requested.
+
+## Verification record
+
+The December 3 baseline at `24d9c93` passed live inference, threshold and four-polygon GIS checks. Financial deployment verification is recorded separately after the new deploy is Live; repository preparation and CI alone do not qualify as a live acceptance result.

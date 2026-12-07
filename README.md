@@ -64,7 +64,7 @@ Predicted weed pixels, candidate treatment coverage and operator-approved prescr
 
 **Farmer Savings** and **Operator Economics** are integrated in the existing app. They calculate proposed treatment economics, show negative outcomes and sensitivity, accept saved GIS candidate area or manual coverage, and export assumptions/results. The supplied 320-acre / 20%-coverage example gives **$11,200 conventional vs $7,040 targeted = $4,160 estimated savings (37.14%)**. All prices are illustrative; this is not realized savings, a product/rate recommendation or verified label compliance.
 
-Check out `feature/financial-calculators` to use these additions before merge. The confidential business simulator is a **separate, opt-in local app**, never a public navigation page:
+The calculators use the same public Render application and URL; the deployment procedure and verified live revision are recorded in [DEPLOYMENT.md](docs/DEPLOYMENT.md). The confidential business simulator is a **separate, opt-in local app**, never a public navigation page:
 
 ```bash
 PESTPREDICT_INTERNAL_FINANCE=1 python -m streamlit run app/internal_finance.py \
@@ -84,7 +84,7 @@ It supports editable JSON configurations for proposed plans, active-month billin
 | [Assumptions and sources](docs/FINANCIAL_ASSUMPTIONS.md) | Dated primary sources, illustrative inputs and missing validation |
 | [Financial validation](docs/FINANCIAL_VALIDATION.md) | Automated and browser verification results |
 
-Pure calculation logic lives in `src/pestpredict/finance/`. Run `python -m pytest -q` for financial, UI and existing ML/GIS tests. This feature is developed on `feature/financial-calculators`, based on the existing product branch; deployment requires review/merge.
+Pure calculation logic lives in `src/pestpredict/finance/`. Run `python -m pytest -q` for financial, UI and existing ML/GIS tests. Financial changes are developed on `feature/financial-calculators` and merged through a reviewed PR into Render’s existing `feature/competition-ready-mvp` branch. Auto-deploy is off: a GitHub push is not a deployment. See [deployment and live checks](docs/DEPLOYMENT.md).
 
 ## Measured results, qualified
 

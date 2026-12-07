@@ -13,11 +13,10 @@ import streamlit.components.v1 as components
 
 from .financial_ui import farmer_page, operator_page
 from .demo import rethreshold
-from .dhyan_ui import render_dhyan_demo
 from .geospatial import export_zones
 from .map_view import map_html
 from .projects import probability_rgb, preview_probability, run_project, validate_upload_name
-from .hosting import hosted_mode, output_directory, clear_session
+from .hosting import hosted_mode, output_directory, clear_session, public_build_revision
 
 ROOT = Path(__file__).resolve().parents[2]
 SAMPLES = ROOT / "samples"
@@ -557,8 +556,13 @@ def main():
     elif page == "Research / About":
         research()
     elif page == "Dhyan Field Demo":
+        from .dhyan_ui import render_dhyan_demo
+
         render_dhyan_demo(ROOT / ".private/dhyan_demo")
     st.markdown(
         '<div class="footer">Research prototype — not validated for autonomous spraying. Predictions are unverified; candidate GIS zones are not approved application prescriptions.</div>',
         unsafe_allow_html=True,
     )
+    revision = public_build_revision()
+    if revision:
+        st.caption(f"Public build · {revision}")

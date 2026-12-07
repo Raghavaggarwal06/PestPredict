@@ -225,3 +225,11 @@ def test_export_has_assumptions_and_formula_safe_cells(farmer):
 def test_malformed_geojson_rejected(data):
     with pytest.raises(ValueError):
         geojson_acres(data)
+
+
+def test_catalog_file_missing_is_explicit(monkeypatch):
+    from unittest.mock import patch
+    from pestpredict.finance.catalog import load_catalog
+
+    with patch("pestpredict.finance.catalog.Path.read_text", side_effect=FileNotFoundError):
+        assert load_catalog() == {"products": [], "sources": [], "unavailable": True}

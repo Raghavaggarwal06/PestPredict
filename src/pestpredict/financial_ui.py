@@ -143,11 +143,16 @@ def coverage_inputs(root):
 def chemical_inputs(crop):
     catalog = load_catalog()
     products = catalog["products"]
+    if catalog.get("unavailable"):
+        st.info(
+            "The optional sourced product catalog is unavailable. Use a custom entry and verify its label independently."
+        )
+    choices = {p["name"] + " · source-verified identity only": p for p in products}
     choice = st.selectbox(
         "Herbicide product (search by typing)",
-        ["Custom / unverified"] + [p["name"] + " · source-verified identity only" for p in products],
+        ["Custom / unverified"] + list(choices),
     )
-    product = products[0] if choice != "Custom / unverified" else None
+    product = choices.get(choice)
     custom_name = (
         st.text_input("Custom product / program name", "Illustrative program")
         if not product

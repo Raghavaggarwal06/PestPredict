@@ -102,3 +102,15 @@ def test_admin_configuration_edits_change_calculated_result(monkeypatch):
     next(b for b in app.button if b.label == "Apply edited configuration").click().run()
     assert not app.exception
     assert any(m.label == "Operating profit / loss" and m.value == "$524.48" for m in app.metric)
+
+
+def test_optional_product_catalog_can_be_unavailable(monkeypatch):
+    monkeypatch.setenv("PESTPREDICT_HOSTED", "1")
+    monkeypatch.setattr(
+        "pestpredict.financial_ui.load_catalog", lambda: {"products": [], "sources": [], "unavailable": True}
+    )
+    app = AppTest.from_file(str(ROOT / "app/hosted_app.py")).run()
+    app.sidebar.radio[0].set_value("Farmer Savings").run()
+    assert not app.exception
+    assert any("optional sourced product catalog" in info.value for info in app.info)
+    assert any(m.label == "Estimated savings" and m.value == "$4,160.00" for m in app.metric)

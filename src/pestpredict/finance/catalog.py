@@ -5,7 +5,10 @@ from pathlib import Path
 
 
 def load_catalog():
-    return json.loads(Path(__file__).with_name("herbicides.json").read_text())
+    try:
+        return json.loads(Path(__file__).with_name("herbicides.json").read_text())
+    except (OSError, ValueError):
+        return {"products": [], "sources": [], "unavailable": True}
 
 
 def label_warnings(product, crop):
