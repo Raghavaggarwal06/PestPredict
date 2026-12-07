@@ -51,6 +51,7 @@ def main():
         page.screenshot(path=str(args.artifacts / "farmer_desktop.png"), full_page=True)
         page.get_by_text("$4,160.00", exact=True).scroll_into_view_if_needed()
         page.screenshot(path=str(args.artifacts / "farmer_results.png"), full_page=True)
+        page.get_by_text("Export this estimate · JSON / CSV", exact=True).click()
         with page.expect_download() as download:
             page.get_by_role("button", name="Export assumptions & results (JSON)", exact=True).click()
         exported = json.loads(Path(download.value.path()).read_text())

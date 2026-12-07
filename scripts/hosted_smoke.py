@@ -39,19 +39,19 @@ def main():
     zones = json.loads(Path(app.session_state["zones_path"]).read_text())
     assert len(zones["features"]) == 4
     app.sidebar.radio[0].set_value("Farmer Savings").run(timeout=30)
-    assert any(m.label == "Estimated savings" and m.value == "$4,160.00" for m in app.metric)
+    assert any(m.label == "Your estimated savings" and m.value == "$4,160.00" for m in app.metric)
     fee = next(
         i for i in app.number_input if i.label == "AI-assisted service ($ / billed acre / application)"
     )
     fee.set_value(40).run()
-    assert any(m.label == "Estimated savings" and m.value == "$-2,880.00" for m in app.metric)
+    assert any(m.label == "Your estimated savings" and m.value == "$-2,880.00" for m in app.metric)
     next(r for r in app.radio if r.label == "Treatment area source").set_value(
         "Active PestPredict GIS output"
     ).run()
     next(c for c in app.checkbox if "eligible mapped area" in c.label).check().run()
     assert not app.exception and app.metric
     app.sidebar.radio[0].set_value("Operator Economics").run(timeout=30)
-    assert any(m.label == "More / less than conventional" and m.value == "$9,201.00" for m in app.metric)
+    assert any(m.label == "Additional monthly contribution" and m.value == "$9,201.00" for m in app.metric)
     click(app, "Clear my session files")
     assert not folder.exists()
     peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
