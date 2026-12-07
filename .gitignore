@@ -43,3 +43,6 @@ docs/sources/DRONEWEED-README.txt
 .ruff_cache/
 test-results/
 playwright-report/
+
+# WeedRx SegFormer weights + manifests (scripts/import_weedrx.py); too large for the 5 MiB asset budget.
+models/weedrx/

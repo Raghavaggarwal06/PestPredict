@@ -1,4 +1,5 @@
-"""Small conventional U-Net, trained from scratch for three or five bands."""
+"""Model loading. The frozen baseline is a small U-Net trained from scratch; WeedRx SegFormer models
+(see weedrx.py) load through the same load_checkpoint() call from a .json manifest."""
 
 import torch
 from torch import nn
@@ -42,17 +43,25 @@ class UNet(nn.Module):
 
 def select_device(requested="auto"):
     if requested == "auto":
+        if torch.cuda.is_available():
+            return torch.device("cuda")
         return torch.device("mps" if torch.backends.mps.is_available() else "cpu")
-    if requested not in ("cpu", "mps"):
-        raise ValueError("Use auto, cpu, or mps")
+    if requested not in ("cpu", "mps", "cuda"):
+        raise ValueError("Use auto, cpu, mps or cuda")
     if requested == "mps" and not torch.backends.mps.is_available():
         raise RuntimeError(
             "MPS unavailable in this process. Use --device cpu or run in a GPU-accessible terminal."
         )
+    if requested == "cuda" and not torch.cuda.is_available():
+        raise RuntimeError("CUDA unavailable in this process. Use --device cpu.")
     return torch.device(requested)
 
 
 def load_checkpoint(path, device="cpu"):
+    from .weedrx import is_manifest, load_manifest
+
+    if is_manifest(path):  # WeedRx SegFormer manifest (scripts/import_weedrx.py)
+        return load_manifest(path, device)
     # weights_only limits the deserialization surface. Still use trusted local checkpoints.
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
     cfg = checkpoint["config"]

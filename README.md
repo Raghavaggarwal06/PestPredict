@@ -23,6 +23,7 @@ More actual screenshots: [live analysis](docs/images/analysis.png) · [evaluatio
 | [Architecture](docs/ARCHITECTURE.md) | Module map, data flow, model/geometry contracts and processing limits |
 | [Datasets](docs/DATASETS.md) | Public versus private data, labels, rights, downloads and checkpoint access |
 | [Development guide](docs/DEVELOPMENT_GUIDE.md) | Mac/Linux and Windows setup, CLI, full benchmark reproduction, tests and safe contribution |
+| [WeedRx SegFormer models](docs/WEEDRX.md) | Install the Kaggle-trained SegFormer weights, Safe/Recall/Accurate modes, validation error analysis vs the U-Net |
 
 The product is on **`feature/competition-ready-mvp`** in [PR #1](https://github.com/Raghavaggarwal06/PestPredict/pull/1). Until that PR is merged, default `main` contains only the initial privacy/licensing policy. Clone the product branch explicitly with the command below.
 

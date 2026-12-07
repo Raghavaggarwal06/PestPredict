@@ -17,6 +17,7 @@ from .geospatial import export_zones
 from .map_view import map_html
 from .projects import probability_rgb, preview_probability, run_project, validate_upload_name
 from .hosting import hosted_mode, output_directory, clear_session, public_build_revision
+from . import weedrx
 
 ROOT = Path(__file__).resolve().parents[2]
 SAMPLES = ROOT / "samples"
@@ -148,6 +149,25 @@ def dashboard(catalog):
             navigate("Interactive Map", catalog[-1])
 
 
+MODEL_LABELS = {
+    "safe": "WeedRx SegFormer · Safe (recall + accurate, either flags a weed)",
+    "recall": "WeedRx SegFormer · Recall (fewest missed weeds)",
+    "accurate": "WeedRx SegFormer · Accurate (fewest false alarms)",
+    "unet": "U-Net RGB · epoch 19 · frozen baseline",
+}
+
+
+def model_picker():
+    """WeedRx models in models/weedrx/ come first; the frozen U-Net stays available as a baseline."""
+    options = {**weedrx.available(ROOT), "unet": SAMPLES / "model/unet_rgb.pt"}
+    choice = st.selectbox("Trained model", list(options), format_func=MODEL_LABELS.get)
+    if choice == "unet" and len(options) == 1:
+        st.caption("WeedRx models not installed: run scripts/import_weedrx.py (see docs/WEEDRX.md).")
+    elif choice != "unet":
+        st.caption("Scores are calibrated so 0.5 equals the model's own validated threshold.")
+    return options[choice]
+
+
 def field_analysis(catalog):
     st.title("Field analysis")
     st.write(
@@ -176,8 +196,7 @@ def field_analysis(catalog):
                 st.caption(
                     "200 MiB upload / 50 million pixels per interactive job. Use the windowed CLI for larger local orthomosaics. No cloud upload is required."
                 )
-        checkpoint = SAMPLES / "model/unet_rgb.pt"
-        st.selectbox("Trained model", ["U-Net RGB · epoch 19 · frozen baseline"])
+        checkpoint = model_picker()
         with st.expander("Verified band settings"):
             indexes = st.text_input("Raster band indexes (1-based)", "1 2 3")
             names = st.text_input("Band names, in checkpoint order", "R G B")

@@ -20,7 +20,7 @@ if __name__ == "__main__":
     p.add_argument("--threshold", type=float)
     p.add_argument("--patch-size", type=int)
     p.add_argument("--overlap", type=int)
-    p.add_argument("--device", choices=["auto", "mps", "cpu"], default="auto")
+    p.add_argument("--device", choices=["auto", "mps", "cuda", "cpu"], default="auto")
     p.add_argument(
         "--keep-black", action="store_true", help="Keep valid all-zero pixels; alpha/nodata still excluded"
     )

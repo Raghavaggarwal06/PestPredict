@@ -15,7 +15,7 @@ if __name__ == "__main__":
     p.add_argument("--checkpoint", type=Path, default=REPO / "results/unet_rgb/best.pt")
     p.add_argument("--stage", choices=["select", "predict", "all"], default="all")
     p.add_argument("--seed", type=int, default=20261201)
-    p.add_argument("--device", choices=["auto", "cpu", "mps"], default="auto")
+    p.add_argument("--device", choices=["auto", "cpu", "mps", "cuda"], default="auto")
     a = p.parse_args()
     destination = a.private_dir.resolve()
     if not destination.is_relative_to(REPO / ".private"):
