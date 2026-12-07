@@ -270,6 +270,8 @@ def calculator_header(label, title, subtitle):
     @media(max-width:700px){
       .calculator-heading h1{font-size:1.85rem}
       .st-key-finance_headline,.st-key-finance_headline_loss{padding:20px}
+    }
+    @media(max-width:1100px){
       .st-key-calculator [data-testid="stHorizontalBlock"]{flex-direction:column;gap:.6rem}
       .st-key-calculator [data-testid="stColumn"]{width:100%;flex:1 1 100%;min-width:0}
     }
