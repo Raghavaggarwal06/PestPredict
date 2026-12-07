@@ -1,0 +1,80 @@
+{
+  "verified_on": "2026-12-06",
+  "timezone": "America/Indiana/Indianapolis",
+  "production_url": "https://pestpredict-team-demo.onrender.com/",
+  "runtime_branch": "feature/competition-ready-mvp",
+  "runtime_commit": "89c0217a219b3c6cab213ec2dacdd6f63154d610",
+  "public_footer_revision": "89c0217a219b",
+  "merge_pull_request": "https://github.com/Raghavaggarwal06/PestPredict/pull/2",
+  "render_deploy_id": "dep-dcb06se7bikc73e0k0kg",
+  "render_status": "Deploy succeeded | Live",
+  "deployment_method": "Manual deployment of the merged production commit on the existing Free service",
+  "auto_deploy": "off",
+  "https_health": {"status": 200, "body": "ok"},
+  "browser": "Safari 18.6; actual public HTTPS app",
+  "farmer_example": {
+    "acres": 320,
+    "proposed_coverage": 0.2,
+    "chemical_expense_per_treated_acre": 20,
+    "conventional_fee_per_field_acre": 15,
+    "targeted_fee_per_field_acre": 18,
+    "applications": 1,
+    "extra_costs": 0,
+    "conventional_total": 11200,
+    "targeted_total": 7040,
+    "estimated_savings": 4160,
+    "displayed_savings_percent": 37.14,
+    "break_even_coverage": 0.85,
+    "fee_40_estimated_savings": -2880,
+    "crop_selection": "Soybeans selected successfully",
+    "weed_selection": "Giant ragweed selected successfully",
+    "herbicide_selection": "Roundup PowerMAX 3 source-verified identity selected; current label warning retained",
+    "charts": "Cost and sensitivity chart marks/axes updated with fee changes",
+    "json_download": "Downloaded in Safari and parsed; inputs, results, sources and label warnings verified",
+    "csv_download": "Downloaded in Safari and parsed; actual fee and savings verified"
+  },
+  "operator_example": {
+    "jobs": 10,
+    "mapped_acres": 3200,
+    "billed_acres_basis": "field",
+    "variable_cost_per_job_each_method": 155,
+    "manual_software_expense": 399,
+    "monthly_gross_targeted_revenue": 57600,
+    "monthly_targeted_operating_contribution": 55651,
+    "monthly_incremental_contribution": 9201,
+    "software_expense_1059_incremental_contribution": 8541,
+    "json_csv_downloads": "Both live reports downloaded and parsed successfully"
+  },
+  "ml_gis": {
+    "private_imagery_used": false,
+    "bundled_public_image_cpu_inference": "Completed successfully on Render",
+    "saved_probability_threshold": "Changed from 0.50 to 0.60; displayed saved output confirmed",
+    "map_layers": "Synthetic map rendered; probability layer toggled",
+    "synthetic_reference_export": "Four valid unapproved polygons generated and downloaded; source_kind and operator_approved checked",
+    "gis_summary_download": "Downloaded and parsed",
+    "farmer_gis_area_import": "Explicit denominator confirmation required; imported report acreage/coverage matched downloaded candidate summary",
+    "weed_pixels_used_as_treatment_area": false
+  },
+  "private_protection": {
+    "server_side_internal_guard": "Hosted entry forces internal finance and private review off; internal app rejects hosted mode",
+    "static_serving": "Disabled in config and persisted Render start command",
+    "live_http_routes_checked": 9,
+    "live_http_result": "All guessed private/source/config URLs returned only public Streamlit HTML shells, not source or private JSON",
+    "live_browser_internal_finance_path": "Public Dashboard only, with public build footer; no internal controls",
+    "live_browser_private_page_script_query": "Public Dashboard only; no arbitrary Python entry dispatch"
+  },
+  "mobile": {
+    "method": "Safari Responsive Design Mode on the deployed HTTPS app",
+    "width": 390,
+    "height": 844,
+    "result": "Usable stacked form, readable result cards and cost chart; sidebar closed",
+    "physical_mobile_device_tested": false
+  },
+  "significant_application_errors_observed": false,
+  "automated_tests_after_followup": 109,
+  "limitations": [
+    "Financial values are illustrative estimates, not observed farmer savings or herbicide recommendations.",
+    "Small public/synthetic workflow verification is not a sustained concurrency, large-orthomosaic or reliability guarantee.",
+    "Auto-deploy remains off; later documentation/test-only commits do not change the running revision until manually deployed."
+  ]
+}
