@@ -270,6 +270,8 @@ def calculator_header(label, title, subtitle):
     @media(max-width:700px){
       .calculator-heading h1{font-size:1.85rem}
       .st-key-finance_headline,.st-key-finance_headline_loss{padding:20px}
+    }
+    @media(max-width:1100px){
       .st-key-calculator [data-testid="stHorizontalBlock"]{flex-direction:column;gap:.6rem}
       .st-key-calculator [data-testid="stColumn"]{width:100%;flex:1 1 100%;min-width:0}
     }
@@ -536,7 +538,7 @@ def farmer_page(root):
             st.caption("Includes every calculation input, area provenance, product sources and limitations.")
             downloads(report("farmer", x, result, context), "farmer")
         with st.expander("How this estimate works · sources and limitations"):
-            st.write(LIMITATIONS)
+            st.write(LIMITATIONS.replace("partial budget", "cost estimate"))
             st.write(
                 "Conventional cost = field acres × applications × (chemical expense + conventional service price) + other costs. AI-assisted cost includes coverage-adjusted chemicals, service invoices, mapping, labor and entered risk allowances. Savings = conventional cost − AI-assisted cost."
             )
@@ -707,4 +709,4 @@ def operator_page():
             st.write(
                 "Monthly contribution = job revenue − modeled job costs − software subscription (AI-assisted only). Additional monthly contribution compares the two programs. Default job costs include labor, equipment time, energy and travel; they are editable, not removed."
             )
-            st.write(LIMITATIONS)
+            st.write(LIMITATIONS.replace("partial budget", "cost estimate"))
