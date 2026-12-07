@@ -498,10 +498,6 @@ def research():
 def main():
     st.set_page_config(page_title="PestPredict.AI · Field review", page_icon="🌱", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
-    if hosted_mode():
-        st.info(
-            "Free shared demo · CPU analysis of small images · temporary session files. Uploads are processed on this hosting server. Use public/authorized data only; no confidential farm imagery. Download results before the server sleeps or restarts."
-        )
     catalog = read_json(SAMPLES / "catalog.json")
     if "active_project" not in st.session_state:
         st.session_state["active_project"] = str(SAMPLES / "predictions" / catalog[0]["id"])
@@ -539,6 +535,10 @@ def main():
             clear_session(st.session_state)
             st.session_state["next_page"] = "Dashboard"
             st.rerun()
+    if hosted_mode() and page not in ("Farmer Savings", "Operator Economics"):
+        st.info(
+            "Free shared demo · CPU analysis of small images · temporary session files. Uploads are processed on this hosting server. Use public/authorized data only; no confidential farm imagery. Download results before the server sleeps or restarts."
+        )
     if page == "Dashboard":
         dashboard(catalog)
     elif page == "Field Analysis":
@@ -559,10 +559,11 @@ def main():
         from .dhyan_ui import render_dhyan_demo
 
         render_dhyan_demo(ROOT / ".private/dhyan_demo")
-    st.markdown(
-        '<div class="footer">Research prototype — not validated for autonomous spraying. Predictions are unverified; candidate GIS zones are not approved application prescriptions.</div>',
-        unsafe_allow_html=True,
-    )
+    if page not in ("Farmer Savings", "Operator Economics"):
+        st.markdown(
+            '<div class="footer">Research prototype — not validated for autonomous spraying. Predictions are unverified; candidate GIS zones are not approved application prescriptions.</div>',
+            unsafe_allow_html=True,
+        )
     revision = public_build_revision()
     if revision:
         st.caption(f"Public build · {revision}")

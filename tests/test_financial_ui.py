@@ -18,10 +18,10 @@ def test_public_farmer_and_operator_workflows(monkeypatch):
     assert all("Internal" not in name and "SaaS" not in name for name in app.sidebar.radio[0].options)
     app.sidebar.radio[0].set_value("Farmer Savings").run(timeout=30)
     assert not app.exception, [e.message for e in app.exception]
-    assert any(m.label == "Estimated savings" and m.value == "$4,160.00" for m in app.metric)
+    assert any(m.label == "Your estimated savings" and m.value == "$4,160.00" for m in app.metric)
     input_label(app, "AI-assisted service ($ / billed acre / application)").set_value(40).run(timeout=30)
     assert not app.exception
-    assert any(m.label == "Estimated savings" and m.value == "$-2,880.00" for m in app.metric)
+    assert any(m.label == "Your estimated savings" and m.value == "$-2,880.00" for m in app.metric)
     next(r for r in app.radio if r.label == "Chemical cost entry").set_value(
         "Actual purchase price and product rate"
     ).run()
@@ -33,7 +33,7 @@ def test_public_farmer_and_operator_workflows(monkeypatch):
     assert not app.error
     app.sidebar.radio[0].set_value("Operator Economics").run(timeout=30)
     assert not app.exception
-    assert any(m.label == "More / less than conventional" and m.value == "$9,201.00" for m in app.metric)
+    assert any(m.label == "Additional monthly contribution" and m.value == "$9,201.00" for m in app.metric)
     app.selectbox(key="op_t_method").set_value("treated").run()
     assert not app.exception
     assert any("does not produce greater" in m.value for m in app.markdown)
@@ -113,4 +113,45 @@ def test_optional_product_catalog_can_be_unavailable(monkeypatch):
     app.sidebar.radio[0].set_value("Farmer Savings").run()
     assert not app.exception
     assert any("optional sourced product catalog" in info.value for info in app.info)
-    assert any(m.label == "Estimated savings" and m.value == "$4,160.00" for m in app.metric)
+    assert any(m.label == "Your estimated savings" and m.value == "$4,160.00" for m in app.metric)
+
+
+def test_redesigned_farmer_preserves_whole_field_and_advanced_costs(monkeypatch):
+    monkeypatch.setenv("PESTPREDICT_HOSTED", "0")
+    app = AppTest.from_file(str(ROOT / "app/hosted_app.py")).run()
+    app.sidebar.radio[0].set_value("Farmer Savings").run()
+    values = {m.label: m.value for m in app.metric}
+    assert values["Conventional total"] == "$11,200.00"
+    assert values["AI-assisted total"] == "$7,040.00"
+    assert values["Herbicide expenditure avoided"] == "$5,120.00"
+    assert values["Proposed treatment acres / application"] == "64.00"
+    assert values["Break-even treatment coverage"] == "85.00%"
+    assert any("37.14% savings" in item.value for item in app.markdown)
+    next(c for c in app.checkbox if c.label.startswith("Keep this chemical")).check().run()
+    assert not app.exception
+    values = {m.label: m.value for m in app.metric}
+    assert values["Herbicide expenditure avoided"] == "$0.00"
+    assert values["Your estimated savings"] == "$-960.00"
+    input_label(app, "Mapping ($ / field acre / season)").set_value(2).run()
+    assert not app.exception
+    assert next(m.value for m in app.metric if m.label == "Your estimated savings") == "$-1,600.00"
+
+
+def test_operator_preserves_costs_subscription_and_zero_job_case(monkeypatch):
+    monkeypatch.setenv("PESTPREDICT_HOSTED", "0")
+    app = AppTest.from_file(str(ROOT / "app/hosted_app.py")).run()
+    app.sidebar.radio[0].set_value("Operator Economics").run()
+    values = {m.label: m.value for m in app.metric}
+    assert values["Additional monthly revenue"] == "$9,600.00"
+    assert values["Additional monthly contribution"] == "$9,201.00"
+    assert values["Break-even jobs · first positive monthly gain"] == "1"
+    app.number_input(key="op_tc_travel_per_job").set_value(55).run()
+    assert not app.exception
+    assert next(m.value for m in app.metric if m.label == "Additional monthly contribution") == "$8,951.00"
+    app.number_input(key="op_subscription").set_value(1059).run()
+    assert next(m.value for m in app.metric if m.label == "Additional monthly contribution") == "$8,291.00"
+    input_label(app, "Monthly jobs").set_value(0)
+    app.number_input(key="op_acres").set_value(0).run()
+    assert not app.exception and not app.error
+    assert next(m.value for m in app.metric if m.label == "Additional monthly contribution") == "$-1,059.00"
+    assert next(m.value for m in app.metric if m.label == "Additional monthly revenue") == "$0.00"
