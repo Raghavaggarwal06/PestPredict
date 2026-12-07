@@ -38,12 +38,34 @@ def main():
     click(app, "Generate reviewable zones")
     zones = json.loads(Path(app.session_state["zones_path"]).read_text())
     assert len(zones["features"]) == 4
+    app.sidebar.radio[0].set_value("Farmer Savings").run(timeout=30)
+    assert any(m.label == "Estimated savings" and m.value == "$4,160.00" for m in app.metric)
+    fee = next(
+        i for i in app.number_input if i.label == "AI-assisted service ($ / billed acre / application)"
+    )
+    fee.set_value(40).run()
+    assert any(m.label == "Estimated savings" and m.value == "$-2,880.00" for m in app.metric)
+    next(r for r in app.radio if r.label == "Treatment area source").set_value(
+        "Active PestPredict GIS output"
+    ).run()
+    next(c for c in app.checkbox if "eligible mapped area" in c.label).check().run()
+    assert not app.exception and app.metric
+    app.sidebar.radio[0].set_value("Operator Economics").run(timeout=30)
+    assert any(m.label == "More / less than conventional" and m.value == "$9,201.00" for m in app.metric)
     click(app, "Clear my session files")
     assert not folder.exists()
     peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
     mib = peak / (1024 * 1024 if sys.platform == "darwin" else 1024)
     print(
-        json.dumps({"hosted_ui": "passed", "private_view_blocked": True, "peak_process_mib": round(mib, 1)})
+        json.dumps(
+            {
+                "hosted_ui": "passed",
+                "private_view_blocked": True,
+                "financial_calculators": "passed",
+                "gis_area_import": "passed",
+                "peak_process_mib": round(mib, 1),
+            }
+        )
     )
 
 

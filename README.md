@@ -60,6 +60,32 @@ Linux Python 3.12 CPU is also tested: use `python3.12` in the environment comman
 
 Predicted weed pixels, candidate treatment coverage and operator-approved prescriptions are distinct. **The last is not implemented.** No spraying execution, herbicide dose, or validated DJI/Hylio mission exporter is provided.
 
+## Financial calculators
+
+**Farmer Savings** and **Operator Economics** are integrated in the existing app. They calculate proposed treatment economics, show negative outcomes and sensitivity, accept saved GIS candidate area or manual coverage, and export assumptions/results. The supplied 320-acre / 20%-coverage example gives **$11,200 conventional vs $7,040 targeted = $4,160 estimated savings (37.14%)**. All prices are illustrative; this is not realized savings, a product/rate recommendation or verified label compliance.
+
+The calculators use the same public Render application and URL; the deployment procedure and verified live revision are recorded in [DEPLOYMENT.md](docs/DEPLOYMENT.md). The confidential business simulator is a **separate, opt-in local app**, never a public navigation page:
+
+```bash
+PESTPREDICT_INTERNAL_FINANCE=1 python -m streamlit run app/internal_finance.py \
+  --server.address 127.0.0.1 --server.port 8503 --server.headless true \
+  --browser.gatherUsageStats false
+```
+
+It supports editable JSON configurations for proposed plans, active-month billing, overages, inference/support/overhead costs, data collection versus licensing and cash reserves. Public hosted mode always disables it. Keep actual private assumptions/measurements in `.private/`; the checked-in seed is illustrative. Remote access requires separate authentication.
+
+| Documentation | Contents |
+|---|---|
+| [Farmer savings](docs/FARMER_SAVINGS_CALCULATOR.md) | Exact formulas, treatment area, units, risk, complete example |
+| [Operator economics](docs/OPERATOR_ECONOMICS.md) | Billing methods, contribution and break-even jobs |
+| [SaaS pricing](docs/SAAS_PRICING_MODEL.md) | Proposed plans, seasonal billing and configuration |
+| [Inference costs](docs/INFERENCE_COST_MODEL.md) | Margins, local opt-in measurements and calibration |
+| [Data acquisition](docs/DATA_ACQUISITION_BUDGET.md) | Collection/licensing, rights prerequisites, reserves and funding |
+| [Assumptions and sources](docs/FINANCIAL_ASSUMPTIONS.md) | Dated primary sources, illustrative inputs and missing validation |
+| [Financial validation](docs/FINANCIAL_VALIDATION.md) | Automated and browser verification results |
+
+Pure calculation logic lives in `src/pestpredict/finance/`. Run `python -m pytest -q` for financial, UI and existing ML/GIS tests. Financial changes are developed on `feature/financial-calculators` and merged through a reviewed PR into Render’s existing `feature/competition-ready-mvp` branch. Auto-deploy is off: a GitHub push is not a deployment. See [deployment and live checks](docs/DEPLOYMENT.md).
+
 ## Measured results, qualified
 
 | Weed metric | Original baseline result |

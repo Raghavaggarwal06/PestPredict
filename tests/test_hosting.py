@@ -144,3 +144,54 @@ def test_blueprint_only_requests_free_public_safe_service():
     assert env["PESTPREDICT_HOSTED"] == "1" and env["PESTPREDICT_PRIVATE_REVIEW"] == "0"
     meta = json.loads((ROOT / "results/test/metrics.json").read_text())
     assert meta["threshold"] == 0.5  # Hosting does not replace the published benchmark.
+
+
+def test_public_entry_disables_internal_controls_and_telemetry(monkeypatch):
+    from streamlit.testing.v1 import AppTest
+    from pestpredict.financial_admin import internal_enabled
+
+    monkeypatch.setenv("PESTPREDICT_HOSTED", "0")
+    monkeypatch.setenv("PESTPREDICT_INTERNAL_FINANCE", "1")
+    monkeypatch.setenv("PESTPREDICT_PRIVATE_REVIEW", "1")
+    monkeypatch.setenv("PESTPREDICT_TELEMETRY_DIR", "must-not-be-used")
+    monkeypatch.setenv("RENDER_GIT_COMMIT", "a" * 40)
+    app = AppTest.from_file(str(ROOT / "app/hosted_app.py")).run(timeout=30)
+    assert not app.exception and not internal_enabled()
+    import os
+
+    assert "PESTPREDICT_TELEMETRY_DIR" not in os.environ
+    assert any(c.value == "Public build · " + "a" * 12 for c in app.caption)
+    # URL query values cannot choose an arbitrary Python file or private page.
+    app.query_params["page"] = "internal_finance"
+    app.query_params["script"] = "app/internal_finance.py"
+    app.run()
+    assert not app.exception
+    assert app.sidebar.radio[0].value == "Dashboard"
+    assert not app.get("download_button")
+    assert not (ROOT / "app/pages").exists()
+
+
+def test_deployment_static_serving_is_explicitly_disabled():
+    import tomllib
+
+    config = tomllib.loads((ROOT / ".streamlit/config.toml").read_text())
+    assert config["server"]["enableStaticServing"] is False
+    service = yaml.safe_load((ROOT / "render.yaml").read_text())["services"][0]
+    assert service["branch"] == "feature/competition-ready-mvp"
+    assert service["autoDeployTrigger"] == "off"
+    assert "--server.enableStaticServing false" in service["startCommand"]
+    assert "--server.fileWatcherType none" in service["startCommand"]
+    env = {entry["key"]: str(entry["value"]) for entry in service["envVars"]}
+    assert env["PESTPREDICT_INTERNAL_FINANCE"] == "0"
+
+
+def test_public_revision_never_dumps_environment(monkeypatch):
+    from pestpredict.hosting import public_build_revision
+
+    monkeypatch.setenv("PESTPREDICT_HOSTED", "1")
+    monkeypatch.setenv("RENDER_GIT_COMMIT", "not-a-public-git-revision")
+    assert public_build_revision() is None
+    monkeypatch.setenv("RENDER_GIT_COMMIT", "1" * 40)
+    assert public_build_revision() == "1" * 12
+    monkeypatch.setenv("PESTPREDICT_HOSTED", "0")
+    assert public_build_revision() is None
