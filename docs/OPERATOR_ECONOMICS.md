@@ -2,6 +2,8 @@
 
 Open **Operator Economics** in the public app. This is a monthly service contribution comparison, with user-entered costs. Gross revenue is not profit. Fixed ownership costs, tax, financing, insurance and overhead are excluded unless entered under other costs. All default values are illustrative, not observed operator economics.
 
+The main form has six controls: monthly jobs, mapped acres, treated share, standard price, AI price and subscription. Pricing methods, customer count and all variable costs remain editable in **Advanced assumptions**. The default $155/job costs remain included and are summarized beside the form. Results emphasize additional revenue and additional contribution after modeled costs/software. Detailed results and JSON/CSV exports are expandable. See [UX research and screenshots](CALCULATOR_UX_RESEARCH.md).
+
 ## Pricing and workload
 
 Inputs track monthly mapped field acres, job count, informational customer farm count, and actual treated share independently. The model assumes equally sized jobs. Let J be jobs, a=mapped_acres/J average field acreage per job, and t actual treated share. A repeat job on a farm is a separate job; customer count does not enter revenue arithmetic. Zero jobs require zero mapped acres but still incur the subscription expense.
