@@ -39,7 +39,7 @@ Separate disclosures retain detailed cost breakdown/fee headroom/physical quanti
 
 Operator has six primary controls: jobs, monthly mapped acres, treated share, standard price, AI price and software expense. Pricing methods, package/minimum/mobilization charges, customer count and both complete variable-cost models are advanced. The visible summary reports the active billing methods and modeled cost per job. The default **$155/job remains included in both programs**. Main results distinguish additional revenue from additional contribution after costs/software, show the subscription, and identify the first job count producing a positive monthly gain. Detailed results and exports remain available, including zero-job scenarios.
 
-Styles are scoped to the public calculator containers. White space, muted greens, one prominent result panel and directly labeled horizontal bars match the existing application. On narrow screens all calculator columns stack. The upload/privacy notice remains on imagery/GIS pages and next to the financial file uploader; the calculator has a concise results disclaimer. Local internal finance, public entry guards, model inference and GIS functions remain intact.
+Styles are scoped to the public calculator containers. White space, muted greens, one prominent result panel and directly labeled horizontal bars match the existing application. On screens narrower than 1100px all calculator columns stack; wider desktops retain the two-column form/results layout. A follow-up actual Chrome check at a 1045px window caught truncated two-column totals and verified the corrected stacked layout. The upload/privacy notice remains on imagery/GIS pages and next to the financial file uploader; the calculator has a concise results disclaimer. Local internal finance, public entry guards, model inference and GIS functions remain intact.
 
 ## Screenshots
 
@@ -50,6 +50,8 @@ Actual Safari captures, using illustrative public scenarios only. Browser chrome
 | Farmer | [Original](images/calculator-farmer-before.png) | [Redesigned](images/calculator-farmer-after.png) | [Inputs](images/calculator-farmer-mobile-inputs.png) | [Savings](images/calculator-farmer-mobile-results.png) |
 | Operator | [Original](images/calculator-operator-before.png) | [Redesigned](images/calculator-operator-after.png) | [Inputs](images/calculator-operator-mobile-inputs.png) | [Contribution](images/calculator-operator-mobile-results.png) |
 
+[Narrow-window result check](images/calculator-farmer-narrow-results.png) shows the full cost totals after that correction.
+
 Before captures are the previous live revision `89c0217`; after captures are the local hosted-entry preview of this redesign. Live deployment evidence is recorded separately after verification.
 
 ## Validation
@@ -57,3 +59,7 @@ Before captures are the previous live revision `89c0217`; after captures are the
 The requested example remains **$11,200 conventional / $7,040 AI-assisted / $4,160 savings / 37.14% / 85% break-even**, with $5,120 herbicide expense avoided and 64 treated acres. $40 AI service gives **−$2,880**. The whole-field expense variant gives −$960; adding $2/field acre mapping gives −$1,600. Default operator additional revenue is $9,600 and additional contribution after $399 software is $9,201. Increasing AI travel from $30 to $55/job reduces contribution by $250/month; subscription and zero-job cases remain tested.
 
 Automated regression coverage includes missing actual price/rate, product catalog failure, saved GIS-area confirmation, public/private entry boundaries, advanced costs, pricing methods, negative results, reporting and existing ML/GIS tests. Safari desktop and mobile checks confirmed native input updates, result labels, readable totals, chart marks and disclosures. Both calculators' JSON and CSV downloads were opened and parsed; farmer exports preserved provenance/label warnings, and operator exports preserved full cost inputs. Physical-device behavior and real farm economics are not established by this QA.
+
+## Final live release
+
+The redesign and narrow-window correction were merged through [PR #4](https://github.com/Raghavaggarwal06/PestPredict/pull/4) and [PR #5](https://github.com/Raghavaggarwal06/PestPredict/pull/5). The existing [Render website](https://pestpredict-team-demo.onrender.com/) is verified at `dc450db6a2907d2565cd9c811aa0c87c15fca8ef`, with matching public footer and Render **Deploy succeeded | Live** status. Both calculators, the negative farmer case, the operator subscription variant, and downloaded JSON/CSV reports passed actual live Chrome checks. [Structured evidence](CALCULATOR_UX_QA.json) records the exact commits, CI runs, deploy ID, results and private/source-route audit. No deployment step remains.
