@@ -1,0 +1,41 @@
+{
+  "source": "samples/synthetic/field.tif",
+  "model_identifier": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+  "checkpoint": "samples/model/unet_rgb.pt",
+  "threshold": 0.5,
+  "bands": [
+    "R",
+    "G",
+    "B"
+  ],
+  "raster_band_indexes": [
+    1,
+    2,
+    3
+  ],
+  "scale": "dtype_max",
+  "exclude_black": true,
+  "invalid_value": null,
+  "patch_size": 256,
+  "overlap": 64,
+  "device": "cpu",
+  "georeferenced": true,
+  "crs": "EPSG:32616",
+  "transform": [
+    0.1,
+    0.0,
+    500000.0,
+    0.0,
+    -0.1,
+    4400000.0
+  ],
+  "height": 512,
+  "width": 512,
+  "valid_pixels": 262144,
+  "flagged_pixels": 0,
+  "flagged_pixel_share": 0.0,
+  "probability": "weed_probability.tif",
+  "mask": "weed_mask.tif",
+  "status": "candidate model predictions for operator review; not confirmed weeds",
+  "synthetic": true
+}

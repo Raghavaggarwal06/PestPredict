@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-06",
+  "feature_branch": "feature/calculator-ux",
+  "implementation_commit": "655c32c0bef73e845e42c2cfe8d0afd769f65570",
+  "tested_feature_commit": "9f2d1bcb4b1999d47ea5e5827014b1a64398bdca",
+  "production_branch": "feature/competition-ready-mvp",
+  "production_merge_commit": "dc450db6a2907d2565cd9c811aa0c87c15fca8ef",
+  "pull_request": "https://github.com/Raghavaggarwal06/PestPredict/pull/4",
+  "validation": {
+    "local_tests_passed": 111,
+    "ruff_lint": "passed",
+    "ruff_format": "passed",
+    "compile": "passed",
+    "cpu_inference_and_synthetic_gis_smoke": "passed",
+    "hosted_entry_smoke": "passed",
+    "publication_audit": "passed",
+    "github_ci_feature_push": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/47736360332",
+    "github_ci_pull_request": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/47736395025",
+    "github_ci_production_merge": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/47736632064",
+    "github_ci_status": "all six exact-head feature, PR and production merge checks passed",
+    "finance_engines_report_schema_and_public_entry_guards": "unchanged",
+    "github_ci_final_feature_push": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/47737701456",
+    "github_ci_final_pull_request": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/47737704587",
+    "github_ci_final_production_merge": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/47737910743"
+  },
+  "browser_preview": {
+    "browser": "Safari",
+    "desktop": "passed",
+    "mobile_configured_viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "mobile": "stacked controls, readable results, sidebar closed; fee input updated negative savings",
+    "physical_phone_tested": false,
+    "farmer_default": {
+      "conventional": 11200,
+      "ai_assisted": 7040,
+      "savings": 4160,
+      "savings_percent_display": "37.14%",
+      "break_even_display": "85.00%",
+      "chemical_expenditure_avoided": 5120,
+      "treated_acres": 64
+    },
+    "farmer_ai_fee_40": {
+      "savings": -2880,
+      "savings_percent_display": "-25.71%"
+    },
+    "operator_default": {
+      "additional_revenue": 9600,
+      "additional_contribution": 9201,
+      "subscription": 399,
+      "first_positive_jobs": 1
+    },
+    "downloaded_and_parsed": [
+      "farmer JSON",
+      "farmer CSV",
+      "operator JSON",
+      "operator CSV"
+    ],
+    "farmer_export_preserved": [
+      "inputs",
+      "results",
+      "area provenance",
+      "label warnings",
+      "sources",
+      "limitations"
+    ],
+    "operator_export_preserved": [
+      "pricing methods",
+      "all variable cost inputs",
+      "subscription",
+      "results",
+      "limitations"
+    ],
+    "narrow_desktop": {
+      "browser": "Chrome",
+      "window_width": 1045,
+      "result": "stacked layout with full readable cost totals; screenshot recorded"
+    }
+  },
+  "reference": {
+    "url": "https://www.deere.com/en-us/products-solutions/sprayers-and-applicators/see-spray-premium-calculator",
+    "browser": "Safari",
+    "scenarios": [
+      {
+        "crop": "Corn",
+        "acres": 320,
+        "expense_per_acre": 20,
+        "slider": 60,
+        "displayed_dollars": 2240
+      },
+      {
+        "crop": "Corn",
+        "acres": 640,
+        "expense_per_acre": 20,
+        "slider": 59,
+        "displayed_dollars": 4352
+      }
+    ],
+    "source_assets_or_formula_copied": false
+  },
+  "render": {
+    "url": "https://pestpredict-team-demo.onrender.com/",
+    "service_id": "srv-dc8e3h6i0phs73ccch1g",
+    "deploy_id": "dep-dcb1si2vcj2c73bnrjo0",
+    "selected_commit": "dc450db6a2907d2565cd9c811aa0c87c15fca8ef",
+    "method": "manual specific commit",
+    "status": "Live and verified",
+    "initial_redesign_deploy_id": "dep-dcb1p47lk1mc73c0clc0",
+    "initial_live_revision": "eaea693b7262daf78874bd134ed825df74c5449a",
+    "initial_live_farmer_acceptance": "default and negative fee cases verified; health 200 ok",
+    "public_footer": "dc450db6a290",
+    "live_browser": "Chrome",
+    "live_checks": [
+      "farmer full default example, 37.14%, 85% break-even, 64 treatment acres, $5120 herbicide expenditure avoided",
+      "AI fee $40: savings -$2880 (-25.71%); reset $18: $4160",
+      "operator default additional revenue $9600, additional contribution $9201, software $399, first positive job count 1",
+      "operator software $1059: contribution $8541; reset $399: $9201",
+      "farmer and operator JSON/CSV downloaded from final live build and parsed",
+      "expanded public limitations use cost estimate wording"
+    ],
+    "https_health": "200 ok",
+    "private_source_route_audit": [
+      {
+        "path": "internal_finance",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": "app/internal_finance.py",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": "internal_finance.py",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": "app/static/internal_finance.py",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": "app/static/business_example.json",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": "src/pestpredict/finance/business_example.json",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": ".streamlit/secrets.toml",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": ".private/business_assumptions.json",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      },
+      {
+        "path": "?page=internal_finance&script=app/internal_finance.py",
+        "status": 200,
+        "result": "public Streamlit HTML shell; no source/config returned"
+      }
+    ]
+  },
+  "private_data_used": false,
+  "model_changed": false,
+  "full_training_run": false,
+  "screenshots": "See CALCULATOR_UX_RESEARCH.md for before/after and narrow-viewport evidence.",
+  "tested_final_feature_commit": "759679b4c0e2158725e12cec057618aad930fbbd",
+  "final_layout_pull_request": "https://github.com/Raghavaggarwal06/PestPredict/pull/5",
+  "verified_utc": "2026-12-07T02:53:40.904268+00:00"
+}

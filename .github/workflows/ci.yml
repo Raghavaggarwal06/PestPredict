@@ -1,0 +1,38 @@
+name: CPU validation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      MPLBACKEND: Agg
+      OMP_NUM_THREADS: '2'
+      PESTPREDICT_PRIVATE_REVIEW: '0'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -e '.[demo,test]'
+      - name: Lint and formatting
+        run: |
+          ruff check src scripts app tests
+          ruff format --check src scripts app tests
+          python -m compileall -q src scripts app
+      - name: Unit and UI service tests
+        run: python -m pytest -q
+      - name: End-to-end public-only smoke
+        run: python scripts/smoke_test.py
+      - name: Hosted UI and resource smoke
+        run: python scripts/hosted_smoke.py
+      - name: Public-file privacy check
+        run: python scripts/check_public_assets.py

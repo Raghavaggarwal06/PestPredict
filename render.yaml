@@ -1,0 +1,33 @@
+# Exactly one free web service; no paid databases, disks or workers.
+services:
+  - type: web
+    name: pestpredict-team-demo
+    runtime: python
+    plan: free
+    repo: https://github.com/Raghavaggarwal06/PestPredict
+    branch: feature/competition-ready-mvp
+    autoDeployTrigger: "off"
+    buildCommand: pip install --no-cache-dir -r requirements-hosted.txt
+    startCommand: python -m streamlit run app/hosted_app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true --browser.gatherUsageStats false --server.maxUploadSize 20 --server.enableStaticServing false --server.fileWatcherType none
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.12
+      - key: PESTPREDICT_HOSTED
+        value: "1"
+      - key: PESTPREDICT_PRIVATE_REVIEW
+        value: "0"
+      - key: PESTPREDICT_INTERNAL_FINANCE
+        value: "0"
+      - key: STREAMLIT_CLIENT_SHOW_ERROR_DETAILS
+        value: none
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: GDAL_CACHEMAX
+        value: "16"
+      - key: MPLBACKEND
+        value: Agg
