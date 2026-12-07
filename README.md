@@ -62,7 +62,7 @@ Predicted weed pixels, candidate treatment coverage and operator-approved prescr
 
 ## Financial calculators
 
-**Live and verified December 6, 2026:** open [the existing Render website](https://pestpredict-team-demo.onrender.com/) and choose **Farmer Savings** or **Operator Economics**. The deployed runtime is `89c0217` from `feature/competition-ready-mvp`; [live verification details](docs/DEPLOYMENT.md#verification-record).
+**Redesigned, live and verified December 6, 2026:** open [the existing Render website](https://pestpredict-team-demo.onrender.com/) and choose **Farmer Savings** or **Operator Economics**. The deployed runtime is `dc450db` from `feature/competition-ready-mvp`, integrated through PRs #4 and #5; [live verification details](docs/DEPLOYMENT.md#verification-record).
 
 **Farmer Savings** and **Operator Economics** are integrated in the existing app. The redesigned forms use seven farmer inputs / six operator inputs, prominent live estimates and expandable advanced assumptions; [UX research and before/after screenshots](docs/CALCULATOR_UX_RESEARCH.md). They calculate proposed treatment economics, show negative outcomes and sensitivity, accept saved GIS candidate area or manual coverage, and export assumptions/results. The supplied 320-acre / 20%-coverage example gives **$11,200 conventional vs $7,040 targeted = $4,160 estimated savings (37.14%)**. All prices are illustrative; this is not realized savings, a product/rate recommendation or verified label compliance.
 
