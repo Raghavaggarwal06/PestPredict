@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-09",
+  "prepared_manifest_sha256": "fa1bb4db19ab1f3ef8f934717567ed17d53e5dfd4ce37699cd60c9c77be0b0d9",
+  "scene_counts": {
+    "weedsgalore": {
+      "train": 104,
+      "val": 26,
+      "test": 26
+    },
+    "weedmap": {
+      "train": 557,
+      "val": 0,
+      "test": 0
+    }
+  },
+  "training_tile_counts": {
+    "weedsgalore": 936,
+    "weedmap": 1963
+  },
+  "weedmap_maps": {
+    "000": 117,
+    "001": 97,
+    "002": 159,
+    "003": 102,
+    "004": 82
+  },
+  "weedsgalore_split_sha256": {
+    "train": "573d14cdd18e605212e4679308f732c0fb96b86706d12cff2714a8c9aeb852f3",
+    "val": "b2c90a3d8f39840bbf91ac9807530b6bf1010b38b3da781ad6603cec7e0d275c",
+    "test": "2a51f9d01cd44c51c745b22191f6059128a9728aae88909becdddace27d91ee5"
+  },
+  "sources": {
+    "weedsgalore": {
+      "url": "https://github.com/GFZ/weedsgalore",
+      "data_rights": "CC BY 4.0",
+      "crop": "maize",
+      "shape_hw": [
+        600,
+        600
+      ],
+      "rgb_dtype": "uint16",
+      "gsd_m": 0.0025
+    },
+    "weedmap": {
+      "url": "https://doi.org/10.3929/ethz-c-000788571",
+      "data_rights_record": "In Copyright - Non-Commercial Use Permitted",
+      "included_license": "BSD 2-Clause text refers to software; data-rights scope unresolved",
+      "decision": "Local noncommercial research; no combined-checkpoint redistribution or deployment",
+      "crop": "sugar beet",
+      "shape_hw": [
+        360,
+        480
+      ],
+      "rgb_dtype": "uint8",
+      "downloaded": "RedEdge only; R/G/B/NIR/RE plus display composites",
+      "not_used": "Sequoia lacks genuine blue and is not an RGB source",
+      "mask_issues": [
+        "All green crop color annotations use index 10000, not documented crop index 1.",
+        "Actual masks use 0 valid / 255 invalid, inverted from archived README.",
+        "Strict documented color-label palette used; no vegetation heuristic."
+      ],
+      "acquisition": {
+        "official_member_crc32": "7fed28d8",
+        "bytes": 637901163,
+        "sha256": "fea9c4f736398fab2635e7497d56c6cf5941b12739ae0b0ff0c73e1cb088e2e6",
+        "source": "weedmap",
+        "seconds": 207.62437329208478
+      }
+    },
+    "cofly": {
+      "url": "https://zenodo.org/records/6697343",
+      "data_rights": "CC BY 4.0",
+      "crop": "cotton",
+      "shape_hw": [
+        720,
+        1280
+      ],
+      "rgb_dtype": "uint8",
+      "gsd_m": null,
+      "decision": "Entire 201-labeled-image field reserved for binary external evaluation only",
+      "acquisition": {
+        "official_md5": "006db24a62311a9bdf5636b92a8c0da3",
+        "bytes": 1198780322,
+        "sha256": "8dd88a7405613a7c592c998de1d91146acfe879be1d177e0bbd78628650e815b",
+        "source": "cofly",
+        "seconds": 164.32508562505245
+      },
+      "raw_rgb_images": 366,
+      "expert_masks": 201,
+      "unmasked_images": 165,
+      "label_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_class_pixels": [
+        175957614,
+        1446672,
+        274554,
+        7562760
+      ],
+      "classes": [
+        "nonweed (cotton and soil)",
+        "Johnson grass",
+        "purslane",
+        "field bindweed"
+      ],
+      "dimensions": {
+        "(1280, 720)": 201
+      }
+    },
+    "supporting_paper": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11719326/",
+      "identity": "DRONEWEED maize/tomato classification crops, not CoFly",
+      "decision": "Not pixel segmentation ground truth; not downloaded for training"
+    }
+  },
+  "weedmap_coverage_audit": {
+    "tiles": 970,
+    "mask0_tiles": 557,
+    "channel_nonzero_tiles": 557,
+    "both_tiles": 557,
+    "mask0_rgb0_pixels": 0,
+    "mask_positive_rgb_nonzero_pixels": 0,
+    "gt_vegetation_mask0": 5807844,
+    "gt_vegetation_mask_positive": 946
+  }
+}

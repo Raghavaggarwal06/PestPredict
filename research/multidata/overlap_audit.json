@@ -1,0 +1,88 @@
+{
+  "method": "SIFT on half-resolution row-major RGB map overviews; ratio 0.65; RANSAC 3px",
+  "opencv_version": "4.14.0",
+  "seed": 42,
+  "pairs": [
+    {
+      "map_a": "000",
+      "map_b": "001",
+      "ratio_test_matches": 1780,
+      "ransac_inliers": 1769,
+      "inlier_source_span_px2": 5742102.0,
+      "repeated_content_warning": true
+    },
+    {
+      "map_a": "000",
+      "map_b": "002",
+      "ratio_test_matches": 346,
+      "ransac_inliers": 332,
+      "inlier_source_span_px2": 5418640.5,
+      "repeated_content_warning": true
+    },
+    {
+      "map_a": "000",
+      "map_b": "003",
+      "ratio_test_matches": 645,
+      "ransac_inliers": 639,
+      "inlier_source_span_px2": 6245539.0,
+      "repeated_content_warning": true
+    },
+    {
+      "map_a": "000",
+      "map_b": "004",
+      "ratio_test_matches": 77,
+      "ransac_inliers": 54,
+      "inlier_source_span_px2": 257189.78125,
+      "repeated_content_warning": true
+    },
+    {
+      "map_a": "001",
+      "map_b": "002",
+      "ratio_test_matches": 8,
+      "ransac_inliers": 4,
+      "inlier_source_span_px2": 5123932.0,
+      "repeated_content_warning": false
+    },
+    {
+      "map_a": "001",
+      "map_b": "003",
+      "ratio_test_matches": 8,
+      "ransac_inliers": 4,
+      "inlier_source_span_px2": 778809.125,
+      "repeated_content_warning": false
+    },
+    {
+      "map_a": "001",
+      "map_b": "004",
+      "ratio_test_matches": 17,
+      "ransac_inliers": 5,
+      "inlier_source_span_px2": 1831512.5,
+      "repeated_content_warning": false
+    },
+    {
+      "map_a": "002",
+      "map_b": "003",
+      "ratio_test_matches": 3914,
+      "ransac_inliers": 3906,
+      "inlier_source_span_px2": 7381854.5,
+      "repeated_content_warning": true
+    },
+    {
+      "map_a": "002",
+      "map_b": "004",
+      "ratio_test_matches": 1708,
+      "ransac_inliers": 1691,
+      "inlier_source_span_px2": 3384163.25,
+      "repeated_content_warning": true
+    },
+    {
+      "map_a": "003",
+      "map_b": "004",
+      "ratio_test_matches": 1074,
+      "ransac_inliers": 1056,
+      "inlier_source_span_px2": 2438801.25,
+      "repeated_content_warning": true
+    }
+  ],
+  "limitation": "Negative feature matches cannot prove non-overlap or establish physical-field independence."
+}

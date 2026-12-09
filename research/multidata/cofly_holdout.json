@@ -1,0 +1,2816 @@
+[
+  {
+    "id": "ID_00048",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "7ba11545439aa7fff3d476558f6d3702c1c7e2e9358e7eaca0e4ad82537e9189",
+    "labels_sha256": "882bc161fadf2917667d68eae5c4d83a4c67f7acc128489f25bc7b8db5472c06",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00049",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d7326645cfd2301a17652ec8efacad0cb9b247b1c18b0dca4e5c4d6e2a3707a8",
+    "labels_sha256": "87c74321c1f17ead1021dee6f218193b9e0048003dec86dfd5d3f01495646111",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00050",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d01a57b03e87b103f24bf6111b02b1a5488f3c55bff3c71c9e72339d6b8abf68",
+    "labels_sha256": "1280a5fbaf8d68e0d0dd05159b0023cac62384d3f69842ef775e759a4c59f4ff",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00051",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5eed9ed65a8fdf2a9a764acb8e4839101fc6177b46324e70690a34cc71cd59a3",
+    "labels_sha256": "a0b6a66a25e875d8809630d292b7f5d61e3108376d5060017d05a16d2594bb01",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00052",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "46047635e119e94d6f0100bece3bf5ed99a55c0bf72958fe4aea5db4a1972cf6",
+    "labels_sha256": "73339e13d0d0f1e1132e5b4d2db13bee3738098bb67a169bf7196e7ae56b39a9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00053",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2ed718ab203dfe2e93adff94daac417e651ee396ed2dd408864759c4765151cd",
+    "labels_sha256": "64caced0a9892c0981ee8eee7f959313a5d7201c0667f61b89892a733d118ae3",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00054",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "293c697343950c287279cea66741383eb69c68efb5cfa4c09853db6f1ba2036c",
+    "labels_sha256": "8f413f4198366afbd8b86f650b8b85a4c417bb30a68dd53805c21ff12fde879b",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00055",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "073ad0738893b1c666119b8f3f5ca5e45062e8386f449f006ab757310fa59b51",
+    "labels_sha256": "cd9e461cb3fb7fcecc015763a7906309df422553158b71458d80194582902120",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00056",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "329fa96d9c2cae7c898ecc6b9e5a38643be29da208a75f7f9866aec9e022d40f",
+    "labels_sha256": "66356f2227e264da37964761ea503aa6175fe78a4ed9347a5c64b9e6439f6608",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00057",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "55b788bda903191f94d2cdb4cb794837faad69585f7d8819558b986475de8d05",
+    "labels_sha256": "3439c2ea6e28a08253852200600202e14456a4ab97e86d99e047f799bb695d84",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00058",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2e20a7d1c23a4e1a0f8115a7590f553469414b97e7f840117dd0a21d9aed46d9",
+    "labels_sha256": "c12c50c33ca6fa2aaa939f3ddf9d39ee3f210c97d605cb75c40c2935258ba518",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00061",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "92258ef5377a2c5c1066614112bc4b6a7f902688762edda2e3f3b9350edac197",
+    "labels_sha256": "aa5ed0628b54520d24409c3ffee33d0b0f227e51598d103a5755c184274e2f64",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00062",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "368f9649a52f5940880b6082b2c3e9052cda4cab04ba771a494e3c6e983208b3",
+    "labels_sha256": "f160c033fe6423d5541c37e1056a4fe6b19ecaafba50c240e530e26bd481ab79",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00063",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "136721354a38780ae9cffac6fc949904326c7659febc3801ed20ca1dcbfc19e7",
+    "labels_sha256": "53ec65dace24a710e4f703276ad4dd024bd3d240f5d37c4cd61ee831b5a09519",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00065",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "dae552ddf2e43e76a1ab1ffa565d820148b8f3057b29af0a12bb662c83ff13c5",
+    "labels_sha256": "cdad31b972b07a2a5d1ddce6772fa5eeb55d57b585cf42c006aa3888472f8288",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00068",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "56b1aa9d7f0a3ab46c75ef6a93350236fad16871c7612817ec08b2f9af951562",
+    "labels_sha256": "f747234ee87a1fae26afb18f0300cffc1aa8dff82c0d5fb62b4aacf9116ecbae",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00070",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e699c06c776e324856b01fa1e9e7eb023417d0db0818c1834a02d566f589441a",
+    "labels_sha256": "7341cc7743cef370aff6d007bcd19a0f7a87f210edce3d7842f2770ed7fe94ce",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00073",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "1937ba2464a8cd5ee625af01832a05fac2a00237df13650fdcd3ac24e1faf948",
+    "labels_sha256": "72d4f8c609e2b1d82c7626c1831c88f76d1bf2e2165b7d3df6f512daf7c4d824",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00074",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e30b89df07ccb621622b70b1a8cb76f0453f06257c69b18d2127671e87752ae1",
+    "labels_sha256": "704c05538f8e3f999e86f6209b0d5c7919c2dd383778f4f401e42c61686632a9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00079",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "49d0c07cca95529cf296eb13af0d768bd3e96e6b9bbd57f25d54a27b53d54c45",
+    "labels_sha256": "cb7afc73e6a9a38a08280219e02ef494bede1f87d4a939346bb5c09c763c2a52",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00080",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "38a8bb219505eec8c7edddde09653362c2a7dccdccd36611b6075b927653967c",
+    "labels_sha256": "51b261a74512636fd01fd53f7fe59770c280d0ff477aa0b196d51763ab5b49d4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00081",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "f74a0ca7338cbd127e6d24a575e5526a9b44baa0b5d68350b755bccac2ce11b9",
+    "labels_sha256": "6728915052c13cd6c28a27f3557aca61be17b5964cce6d41475e8e90067bc264",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00082",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9afca5859a0e2966196a0b2eba5467c5a83497c96c12421a6ae0f70cc0f67b73",
+    "labels_sha256": "a4f8711db9d4ce49859f466559ede6e217a9b1b85bd879666a4f1d4f9781ccbb",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00083",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a0ac76adbbb21f8267bcbe1f475bafcd5b36b4e0578fb39a4da41cbc9a32eed4",
+    "labels_sha256": "891f542c0220b9d95178cb439dbe5664b054ace0505a7086785a4bd46f48c110",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00084",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "85ccf545402ca89cf6bfab67701d36f819115f36e699028521ee33dfdc22fa3b",
+    "labels_sha256": "ba54301476a6db61bdb0d0fd792e11a1c4c92205679c110c069c7d72ad0def17",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00085",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "95b5f0cab1c9f55dfbef0a2f1d417dbccf7be9e423284dc8668ad0d0c2913568",
+    "labels_sha256": "ad7feac4a536919dcae823032a4a00e83c22506af3174a650d491e40fc05eddd",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00086",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "86454b037448ae4a1be05ab973a3f461a11834fdb411a2ed46401c3551dc41f3",
+    "labels_sha256": "6069c31fa1c57fa23aedaad46155903744fb433b0187540f10ad5b5d390691a6",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00087",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "f6699fdb86a60bd54b24097658075e2d5c768a0b2b41e32908f7f2b1c9816bf6",
+    "labels_sha256": "a8745eb3e43078ca25bcc0265f51657ede52127c6d7e85723a45f19099cabeee",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00088",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4b6294eb53c47e3e95066b0a4d17980bb7051785f31ea288804cc2ad0722bf6e",
+    "labels_sha256": "ea9859eb7b099dd8d78e944aee593d8cd7bd5cc1ed56bb989fc7cf75482fef89",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00091",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0f7a0f192a59dfbdfe9ecac7e5de62d7825260bce0531dadc6f317f2ba1d5a65",
+    "labels_sha256": "0bd0da825057cdd9ad14c6b23adfc1bf90b7452097a101b4df85f4557c9ce3ea",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00092",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "02b5497afd1a89eb338cf8ff72f4424f6c1cf063020534a272b950c61a305d7f",
+    "labels_sha256": "1844ac75eeb0819cf37144ff56ad59496bb56120a66c1958d486889c17bdbd3c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00093",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "006374515a20430b78f7cecd86f32f7007082ddeeffd8556970cdb977ddf4345",
+    "labels_sha256": "0d3594ea7260774e04ffa35abb77162dcfb4230bd827b5a3a9a296ad1a8c2e1f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00094",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "388d155ed28c0c5458cf44416daad7d319f29734aeb589965325408ea262f33f",
+    "labels_sha256": "6dd6389a8d738dce3b93eac7246b424f7996918a8aec4529b8fa8aaf41d69c70",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00096",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0cd1b9820cabcd2bef3f411300d596d50a7551c58dd4f8d27c91dc15df0f29a2",
+    "labels_sha256": "b0c56e25820389ee8aed8e94388eb66cc84bc62acfb5479cddf40bde916c1ddd",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00097",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a1386e29e6a7a357ecfed063eb1ebbecf47b24ea7cdc0d1f0d215faa9f0a9577",
+    "labels_sha256": "96c3cfcad9099fcaee0e6899e9dd64ea70cee2268dd4ebdbb6bc6d74091a520b",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00098",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0469c60c3cec61f1fc16aa29cd96d9fad88895a7abbfbd3e5ca0286b83f0425a",
+    "labels_sha256": "1bf9c17d7ae14adcab12b530207b686c3ac3b440d9563d75adceb2d11608026d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00099",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "635f9315009f2a1921c93b2d71b5250f802cade8efb1f005c11f242a73cfc66e",
+    "labels_sha256": "6b4e0cd53555af69950182099303cc2c68a56264b7bd57e93ddfe0b27ba1a30e",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00100",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a0223992ad6639e4590fd624c2ff61b4ede9d1980968912040a7d391e9f1ab45",
+    "labels_sha256": "06e7028db6e1a5beeded2b4c5d255795bcd55ead5cca23644acbe7f98e307311",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00102",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "947d8868907c91491b0d5d429e989de4771403d4fa895eae84d9d2f45e73eb7c",
+    "labels_sha256": "8c8c8004e11c88b5e58b086b1020476534ed0153d8f24bd98da0fe265fbc6971",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00103",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2483058bad4d1fefa5d4e3051f9f8a645206c235d63777ceff0bba3a47711571",
+    "labels_sha256": "8275fe0f88ce8acc23501c8952e3aec65ea841ec98cd452b71d9cbbf6df53aa4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00106",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b5ecffd2ea1af37970fc400c75d2e0a3bd619efe08d41371c6ec53fc1c9dc0cd",
+    "labels_sha256": "7b1c4207187c3712ad22cd03c0f4b2bd48c32fbd268968befd1158082ecb72cb",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00109",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6742b5a6f837b5cd6d0be1bc3b9c4fe4a38e66ded3b902dacce968fdedb93c69",
+    "labels_sha256": "2067c8e788b7161518265f58a27974252d976d7e48a9f2e7e135fb44b7e63c58",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00110",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b4fc18dc08681e0d8256011a18a78e905554d70d3cbfeb32cc7f9542c5474b28",
+    "labels_sha256": "e4a67c34b0d6a1347c4b82b2385ef629915bb5200bdd24364fb63c58a4c0c78d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00111",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "14b8a390f6152c4c565cdc5d79e55a9c08e1713b52523a9f80b367743a37e096",
+    "labels_sha256": "e311924bf75971145f6bafd6e7f59e974449113d86b248cc3a617d912a9fd25f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00112",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d673fc405161a6971a01e151751f5d2c4b59e3706bdb042a4976b86ee93bc502",
+    "labels_sha256": "13588288b3d528c2b801e87d6a7f198fb335673f150bfea424d1ec569ecd66aa",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00114",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "60ebb4518c1ea6a5cc8a4a8e8e545509ebc2d71fee1796f4a21185c85b8fcd0f",
+    "labels_sha256": "fdf21c13f47f0f278ebf9f751c96636dcec51b5956b457f359ae13c16fed37ce",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00115",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "f9f9e86309cf64a7b629d7e4fd2abdfff2ce5ae81c647b0fda751b6f1a6abe1c",
+    "labels_sha256": "8c29fccaae0ff564028f5103908a41e655914a94e70d4d6aa23d66b0c9960abd",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00116",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4e4e9236ab2180e510c4fdd6b7e724295c3d29bd48adaf3d36b6d25f18390ee2",
+    "labels_sha256": "9aefafa7b8c5c99401dfc763e0db819743098c3ec7d4de643ff7b966f536d4fa",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00118",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "97e1a5c7b5dd654c1456b60fdfe22b5e7687d104d481fe091dc1f23652018211",
+    "labels_sha256": "f3e15f3317a95366914f83c126abc5b0e86cc72d540148f0f8989d16386dbe6f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00119",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5461e41f48432ddeb522a3ff425be5ed1559db60446186737112d409415221c0",
+    "labels_sha256": "7917c2ff5615d6c7595ed3ff8bb1260d00994bf940af2e2bf0df3a7205838b95",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00120",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0e7104ba80b6dc966f202043b45e1ab0270e57762c188d1ef9296b67fedd09bd",
+    "labels_sha256": "ab906321fe4e8b04adced6b397bd0c851128087422227319a0c1a587ba8e8c75",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00122",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a0c6e052482290396111f8ab154d2f4a94c0231537904ce188753ed5ade76d4e",
+    "labels_sha256": "6e623c256bf659d5d8c20824c9428441a8100b922317920222cc429381bcc7bc",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00123",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "1a54e7718e23ae3ccb93b54cdaebf2bc6307c2628f71495a22f830a395c5979b",
+    "labels_sha256": "919e28d9b7d8f5c782803fd6e283d40edc10a1ea77985858161491411ef000f5",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00124",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "961f8620b0d8d61a2707099ad35612ecd72f4f2dbcdc8068a1ea4b51e04cf903",
+    "labels_sha256": "212f0b4acd7667012f2625b344a1c555b63927b2d4606bb218687fa1b47784d0",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00126",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4066d2376d209f4bc058d9d830990e6d4832fdc1850557894d39c8653dd9a436",
+    "labels_sha256": "1e7f5ba127ee74f37c9d8b2dadf020c8ba1d71457aa9ae9d019f6102a8fe8963",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00128",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b9b672819b4a5f5acfe385ee5c9b5e26e86ae97891f1927453a231762ea636ee",
+    "labels_sha256": "2084abe6f9085d95cc0e24d65c27bc0dbbabe0449f0a98c1a14d8082be15edbd",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00129",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "7bdb92fbdb15be7459ec7f6520d8521a005344199513e3cf6b3840c8a9eaa157",
+    "labels_sha256": "8ff5cae058432111dd072f82d56c8ac11ef63add928b5bbdd9a40bc518753855",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00130",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "8ebd2f142e6afe289c5394a9ad73cabeb30a10b77ee583914e862e169e5aaf31",
+    "labels_sha256": "f5ab8f26d8a21671e0816dc9a661a6fdcc63911e97ab4792f017473a1becc095",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00131",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2731dc090d9b09e2de0256cc6ac15b96a746d6f3ae5bce361cbf26cfa856c980",
+    "labels_sha256": "10d8f2e5413bb16c38da700373b69fbc63c84e526c2fb1c71d034976c7907c2f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00135",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "67d2445ab6437de6bbd6c30c35b07f99e730b86899fcd60c59bd9ccef7bab6ae",
+    "labels_sha256": "99307f2700ee93517011bb3a7e3b5b5d77ddcfe018e095f187ed90b306360e62",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00136",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "309e007846268a087ddf41306b6a6396ed8e504e96c1763f9675240491d134d5",
+    "labels_sha256": "2e8a353a9cd342188d18125c2740e7c9e3a304bfee0e055f8acf456563da24c5",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00137",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2b5b4c904ef7c2eed6ddfc73a6403b0e2efca1b0c05533e72451037c9a83f284",
+    "labels_sha256": "6c3031ddc51555ef0224e77ddf9bf8c2b02219c94a6bad5864d5d8f464c5ebc2",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00138",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "8ec26a115c7e1ebcf4ffebb67f092c127764060d6869bd7fe6d28ec07a7a8a3f",
+    "labels_sha256": "d8313df150f3213f761a9644c3e1ea803d98992587625586f0b01117a661e8a9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00141",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "7f47e72843468ba7840b89c99d8088c0ca90a566a872ba264a83403699e041c7",
+    "labels_sha256": "831fad75548762effcc8f7779ef655b4ceac9f1613995bae2ecf56c8f21c0dbc",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00142",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e2f44e488cf5806acd6347321363492d933b06024b22963b32408e0487b732f6",
+    "labels_sha256": "9b85fbbbf0248b951109a3dd2d751edd42ff549fbfa571f377718d3225566e9c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00144",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5a7b6ed0d692d6196947e6bbd8e32a168e9d630586b5ab8f61b3cfa2b381dd0b",
+    "labels_sha256": "067932ce67d0f8fa4c435947fd896c1aa44db079372e6e081298ddb7329931c6",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00145",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "54c78b5fee25f2df127f096314eb82c6506c273abb61f3c60b66cccd01631f82",
+    "labels_sha256": "727d3e1bc248ed09f96a57530c82de835c5fa002e826605421144e7b96c7e1b1",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00146",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4301de37037f663a988715f1215272faf5a0c8bcff3aa2e371cba18342e8a6ef",
+    "labels_sha256": "d478d5d9f4776975f3b0de26692705a869a92b31647fa88c0ced232b3a095f42",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00147",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "fd6ef9c79b1aadb85ed0685a7e93c66f2bbc0668699e23a9fa6f8c1ba14d47d7",
+    "labels_sha256": "aa86b75a2c43cd9d823393dedebd9b74af062bdcd95530f6ceb549752df551a2",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00148",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c2a675fcf0f0ea6fc3b64bda28b508f3ed427c596ce7d53897b24f15e9a116fd",
+    "labels_sha256": "38bc0ccde1b84607b01d992eeb898ef0599666eb209fac81e161742cb400c9b4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00150",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "8c47eb335d79a559fc98f7f4bd094e74fd4380ae2bad6669edb03a66729e7859",
+    "labels_sha256": "27ae6621b8552b45eb7729ab53786657e9c34a551d148d02d25c0d72caf2900a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00151",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c7476f0dd2a656038c45500bd57527f7245fede22d43d7fb08dda0521b5b30f9",
+    "labels_sha256": "3cef52a98632ae5a70a50173c646366eacc53fea6b34c4a7fc5e2fe59b0067d6",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00152",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e2498c7278fcd16a4ca752b04f1e0720d640ef9ff49781e89ea16406507d75e6",
+    "labels_sha256": "bf5c96d26594d99f20310804dc44635e82f1add501f64d9b85a3d06f43727339",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00153",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "bb4fe48c575a1c1bf7827971cb88adf575dc33243c4e29898b9679811a927feb",
+    "labels_sha256": "d9f3cf692f023f09e1d95972e273d377dfe7218f13c0b7e0dc684edb413a11f4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00154",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "97a3bf3620debc8aa9a92d9c246627e7731e6dc499da35b63242510bbf467298",
+    "labels_sha256": "3a0b4f7ffd0271a7c2d04cb5b73a1ea68be76d52f1d630a4219e15125589e275",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00156",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d13c126a3abcdc52d2a675341e78572371d19fadba9584809a2cd69c7ad8c7e2",
+    "labels_sha256": "5a6062a44fa3f437a6c24c71164cca895d3456b2be888d28a91fed6174fd9244",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00157",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "dc8e35c8d725dca00159d793c2d2ebdb5b5cffee7c4d90ee38ee5b869931dc04",
+    "labels_sha256": "a1ddfce40db19744ebd359a3031ab41acf586c404cc0d7336fd750260d8cf158",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00159",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "cbea5dd354dabf75c06ed8c4186b2e8eff6e01536d0a0e8495e9da8bf88ce47e",
+    "labels_sha256": "ec8b14c939054e5b7a8bb825954ce5b5f6e8ac28680a3e65249b33ff1bd1be9b",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00160",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "3e0420eef5263d25f5c01a009c3cdbb96dc641798b81a9f677fb09fb5b8753a7",
+    "labels_sha256": "693c292094c203aa7556888fc51aa86b9cc577df80b1b76d6c50ff1443679eab",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00162",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "ff74615838f9acd315f67abd73bb2a7f6408f7702e78d2f5c0532cfdd6acd334",
+    "labels_sha256": "88e727b7ef01c00854f2a106a603002cfd4cfd2f413d42f8c4a0f56eee1905c5",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00163",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a45bdf030b59f117a508dd9ad1af86f340fc8615c492cc710578b5aab2100814",
+    "labels_sha256": "a1ed012eea8dcd5c0bdb3a64b628cf08a6a1b17dd595b429f81e1e73e48e0b56",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00164",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c56c7f5825a375056920cadacf900524f08123e4bfa0649b309ba47f71a7b90d",
+    "labels_sha256": "181cbd26876085cc7fbffe17acb84a543fdec55f6ae34e961395a59dc7d8a83f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00165",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "8c16c4832066e7a60d524f481bce09b5dde4f521fb2be0dc43ad81021b73bcc1",
+    "labels_sha256": "c696d8242fe81d36b1d9ef8c645bf1efec7a66ff8e6f023fd4c5d1d7c13a771e",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00166",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6321d565141c2e84eb0e31a3933d0354455937327c730e79d2f59747b731b085",
+    "labels_sha256": "2917e25edc0c682edfa71c895adf0e8c54a65488ec8cfb228c1523d3e6ca310c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00167",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "dd5df203317eec9bebc29941f30faf1f58141db7bfac5e2eb46d8c9cfdead7e5",
+    "labels_sha256": "bae462d287c896230ffeef4758e5e5492945d71d47307cfddb141cfed582a0e5",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00168",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "7e1ad45264d5915de5f83348c3ebcd316c738fc9cf7c0b8cb85e8d622fa04882",
+    "labels_sha256": "ba95730d5c9cecbfcb11137fa68cce9ba1b384712d4e59c8aa01d8ce8c25cab4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00170",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c872b1f34b484da9bd1e99b757d6cc0e500ea438a1731a93ee2b065ed759c057",
+    "labels_sha256": "055aff9a32c64e8955174f825782854cd6c0712b7a379b3424ba2adf5dea2aba",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00173",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "cb944b31a0b0569946343bd7bd8944359d65e8e9d0403455fba7009552ea385c",
+    "labels_sha256": "3f24a1ad6a543c766d5a4c0bbf2f2a7d04d49675fffae33b1a556f9cf4542f33",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00174",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "78ea024bbe4e548e426a1bb20a555150f6539cbedcdc3c7ef75eed84bc90df14",
+    "labels_sha256": "346f79050bdbb5a8d2c0fa13241fe09421cd3e2cb68fb5d44678fc6b6a6ed325",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00175",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "de27e7760a8b61fef82bc04f2fef2b3d65d65e7af466a90451f903579edb2c20",
+    "labels_sha256": "6b20332af1e771ddf1455608ee28d52dc08bc7133fb7499b59c5c110c5185b11",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00176",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c92a0d6cb6a4a0603626a3827703842ff27a7fdee9e4d8a8a5244662302a112c",
+    "labels_sha256": "f2ccb38a4a20d794d5d077f3dfdf7f5fdde156c0af54326803a5e8c99b8fc1c4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00177",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "087ba51229f837c26b1e5f991b281ce9d346b354cacc4c3a00f72599df7120a6",
+    "labels_sha256": "0a10bfbb8f33e61c0e3288e670c141bac64b0dd702982adf98da3967ea064a9e",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00178",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a869f98578a35861b555850d39b65a9f76aa18df1762bc0610460d8394cf1a1a",
+    "labels_sha256": "71adb76531b0329378b095a71932def77bc4f55f386a18a04f62249871f456f4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00179",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "78a05d16f4ea75a0d546734cb8b0ee8fabe652b0e0d253e40673d662decb10d9",
+    "labels_sha256": "a2b9fe5dcf282e0043d476ee8ffd790306a83f4a38f5672d10b2912ea30a827b",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00180",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "726aea8777e215f83bc9e6cb3bf9686e8b4abd354f916b1fbbb09b430d13711c",
+    "labels_sha256": "b6654fbde6151906db08c9687f5393acf788df10468c297991280c2754b6380f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00181",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "635bc40e60faa43e26844c1e20cbdd9eab09b81cd2ad1418051c08d616715025",
+    "labels_sha256": "701b88ffd42b90cca82a44db9f674d8eb7c4b3632a06da2c306837292dca597a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00182",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c060eb83adfb4b9e864c63828c7ddaffbe839828cbf91c7e78acc60fb91a930a",
+    "labels_sha256": "9fc87ff280f3ed7e40fe81404b8746560640c00c37233d4d4e111aeb0cf32209",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00183",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2a7062c32a35a11b476348f5a2cfe0817a3c3430f3dc8e0203f997ad116cd409",
+    "labels_sha256": "9164b1eb573e5de945f8742e5494db7ff86e98e3829c4a3bd3327c12fc3d73e9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00185",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "034244e5b040264e77228ef7a5de62a03d318c256a2aa155a7eb14ed833cdb21",
+    "labels_sha256": "214190d11b7e1469ac8290da47d3fd60c0e22e975993ed1a8b055ad30a79c934",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00186",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "db89ad4f65592e765392d8c6dfe937326549a84977dd0c8f2d99b637cc8d4db4",
+    "labels_sha256": "77b594a5c8714034819657d5d4036e7ec45a02d3ab5e380d0275a9da13295e18",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00187",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2c2f95a55d0f7c89ebd42bc04f275b3cdb3fdf36c7d249676c733dc6877f208f",
+    "labels_sha256": "7c89daef6a59328ad6d923ce694d38cddbdb7e97f37e2c3ae725b7dd5484cfd6",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00189",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "65e474e8cdaf673fa021798aa63f7fc5a516860271b0a8a36eea9a43b3ca83e2",
+    "labels_sha256": "aac0278da6ecfa74b79f7fdaf27df1e67d34ca84705786fb82edae3a2e940a0f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00190",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9aef757550403fc3fba659960ce3437e749adb185eb4d4addf1c7633848a7890",
+    "labels_sha256": "7a93689c3a4933ed50ed714490dd08ca8daa18c61715d952c4d76dd65108c4c9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00191",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e193171b8ebdc84fa0d9c589f2bfe9d546663b5bb078283a92fd6f3eb12a2d23",
+    "labels_sha256": "5587eeba7a5ee2692c5a654d474422fb98a13bc430e839668f55f409019a24a9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00192",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "064205dea89dbf7e989e8e771660aca82726742c8d232690cd3990f0bbe568aa",
+    "labels_sha256": "de20990de97585142b9108b1d710919b5465acb4315b69cd891bef7f30258212",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00193",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "1a0e0bd509f065d5ce71751c5945c83ac41df808e81883334a4b9e208e9ae184",
+    "labels_sha256": "e52fbe48d09030e3fa4f198bb555376917ddf2703389a7f0e7b7d1f6f067f735",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00194",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4e66e5c6b71aad8c745fc8979fc80522eaca7dc877c91091ab398bbb46c808bb",
+    "labels_sha256": "0a7c75ca3eb8eb3bbd412ad36bfa9176eab0e829829de299bf96df199c957958",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00195",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4d9ed5aa841129de097c4fbc7a3018386fc8e60764d5e09dc08dc29993716cc0",
+    "labels_sha256": "23e4105fdb9ff808b5be16731ad79d7715fa56232d35acc8c26c7a075d107d2a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00196",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "3cc8d572eafbee069d012b2aaba33dcc362b225ea9f8af0481c8cc044c74c65a",
+    "labels_sha256": "d6524bf7f326f7c7d3d3dc2fc903358e731f82e8cf6ebb060163cd4a00b74dc4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00197",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a63b1098e04447041f7e67c3186a4138cc5d0b09983e4b37e91b990b653214a3",
+    "labels_sha256": "052762f8d35ccded026f48b232165c3291745d5022352812a6ddc306be400b01",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00202",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0d771406e3f9afebda6173e1a8a4cf190d7803715a64f399ef82bb16e0d95b3f",
+    "labels_sha256": "cc4e1613f3ca35ed0385944aff7f22525e9134b3fffbe5c9afd66777e6580f2b",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00205",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5e06acfba1c77be22c328b135fe596a02700395f71307f9c8f1c00fee4abc4f0",
+    "labels_sha256": "6c1bc91c5d5f8acd13eb2a081b463c984fbe00fc7dfe751805115deca496f6ae",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00206",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "bd3a4ccb431b154319e5be1653662e85d37de3c3b9023f0c051d659702d37776",
+    "labels_sha256": "5865b57b464b0d877a2f04b4680b9f8b1138fb6c70229878ee9a4a4a6ed3c6f8",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00210",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e765e6e2f6898e934c401325266db26cb132ee85198bbe15c474d3e6bf8f5342",
+    "labels_sha256": "6a6588af2a8350f96e798e7073f6218a9644523a4caa137ea831e0f52cc3c34d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00219",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "747a797235d12171d469109c116a0228ef4386d00134f856fa84c9d0de5b05fe",
+    "labels_sha256": "9a5c3f3decdf965836caf45ae8cf8d506769e575a98eec269834d61cec33eaf5",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00223",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "fefe2a7628b673b40749619e0c65e2a527c8df46cbdbf08bcb2758ca0e7d5ba2",
+    "labels_sha256": "30bdface7fccd6ab8fbecd1250566783ea5f61a989e96ce4f4ae63280185388d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00224",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "130aa06c5167e89378b5859da67dbe1a60376fe393af93e37288eb544e162cde",
+    "labels_sha256": "c63e88d4e5d86330bb8088f343f41798ac4e340693693c26bfc121aa60dbe1e7",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00225",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4882fbf709db84fe97d1ecb0148afa44b7a60630f143262f727eb463ccbd1983",
+    "labels_sha256": "dec35d3fc20ef194d08ba9070e9663faa0f3c7a787b808ad53c6d421d497d12d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00226",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9bb34327864852487049d1840c29429bd94f059facf9e92a5ad5ba23fad6ad2e",
+    "labels_sha256": "9ca973a6532a6d7d6ccbe3d5c71591c4636b4fc61e21748932370d1d5096ec38",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00228",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "346be362cdb662b3df556e6dee3f019ec70e32b5eda8af7fa293d60ec4fed86a",
+    "labels_sha256": "845bd46a6abed54788456f910f2428235dd7230fa71e8ce408768da8d47937ad",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00229",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "895e6ad1d609021d056931b0baaf1fa254ca13576733e0595243a2ed651d3fef",
+    "labels_sha256": "267f599cf290ea2915ade6ff44a99227cbdcc8e4bef3997a3ef8ee531338c359",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00230",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "bf7c02dd052047879fc50114c1c133f296d219b707f45a1450885ca05d214609",
+    "labels_sha256": "6fef8fb374559e7a0269a588cbfd4dc5bcde0f43e56ac11d97949ed6320d1ca1",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00231",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "c6ef249cafd4a64959e62d156a50df9d663b2c9299b3212dc2eb6b85ee57096f",
+    "labels_sha256": "e8e8239232b25fe987d47408163b89fe7186b34c6220ac781e60ff970b6e0a62",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00232",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "eb47c4b5953b76fcdd4850404d8f9fcb445f974071d42d0f154fad96bbcec168",
+    "labels_sha256": "654efb25f0840f70beb9a67be2a833e7c925f21ba8c0f1c94e5cb56b9281bde0",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00233",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "3a629cacde54008d411e6bf684403ff68577e68f0244520c2284397657719fca",
+    "labels_sha256": "5c56ee7f52483ce77bd4de824146dc81a5817013ed1e2c1a67776fd34770bf5f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00234",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "ee6faa8db683b97336dc5ed82823fef3b08ee88879c83361e58650d25545adf7",
+    "labels_sha256": "277e093634003a9970b4cbc4a3d50312c2b01e4ec9bd917f073196bdbd450d48",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00235",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "aa7a7f3b210c5b5cc6b57bd68f951f4bd0ad6cb42c5296a914eb34f37cef0351",
+    "labels_sha256": "3ff7e0d2712d5d0580fc83d419cedea3f8a2aab3f9a890a3c630b08505ed9a10",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00237",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "1b0c1be1ee92f6334637bd713401587ee2438504542527b5d6cc023b174a6834",
+    "labels_sha256": "5c0a46fe74fc6fe1c6a66fe35dced0fe2142a65d928f1d04bf653f6deccaf92c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00238",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5cfe54ff115d6174fc52980bf62409f90826ef245bba9876e47e6876d0c7f1ac",
+    "labels_sha256": "82c190991ea68d1f5efff1701747da796b78847b5556b34189b35f4a79f274cf",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00241",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "946ce8e2e76c06b285466fe87c471e0250203ebec59dd1dab65269cab8a7dde2",
+    "labels_sha256": "3e20f71b27bfaf79e389827eebcbd5d763612d59f2077a086315bde6aa7d4415",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00254",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9fc3fc2ec60854c9de57f4b75df323fff56fef80871dfb55e084ec0cdb900358",
+    "labels_sha256": "a6433dd1c2247f230561faeabb018e6937f372bcd5c60151884d30f092373598",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00261",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6d7e7529a4fc04431c8e61d3395227ff47d20f98ba690af417d89bc8c1a9eb0c",
+    "labels_sha256": "d2cfaa9c78132bea9a48c2e095a0838e1037da45e018d471d030417e00e2b092",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00262",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "42804e16049bf8a3e0fee1ad7942c17e9b0a8044a3ddfe636dfca48fb95bc05e",
+    "labels_sha256": "c0f2adb549db7472ff184cfe4bb2b7f751a92267ab705139c4c709599d3fd212",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00263",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e2a993f947e7519719d0010bf3564ac419c7e6eb536e687ec877369301f5d963",
+    "labels_sha256": "a659abd9d25fe9fe1155ea93f84438db2e9f38c167a9f5d70f664d3a9132f46c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00264",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d9212a9624c701567823af8797f25d2078b376d2e37df958f4e2a231c0d05dd9",
+    "labels_sha256": "200b0bebc75425e5ca59dcc24ec5cf0954c5c297b3a6feb920622892b3e9a997",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00265",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "627fdfcc0924c60217516808df31e3149318c89758b8fc9cccc21716f3cb900b",
+    "labels_sha256": "618b5811c073689e5e89b4665725b7d9fc8599940ed8c1f81e428d227193be3d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00266",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5e2bbcc347fff347b926c2033dcb8154986d3206a2bd8a491e877a48720e972a",
+    "labels_sha256": "0d5a138b9f13651995aacf8577fb14a3ec6c78610520a7a9a044cda85b4f72ad",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00267",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "32712861e5842769420330b5089d5f72755b2ce2f699a14009ce7474c84a2341",
+    "labels_sha256": "46d1b00d27fee589c0046fbef0fcb1df334eb3d070341a8e2a3f8d3d56585a1a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00268",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "095756cf8ed1711e5f15bfa82378ce6c6ddf76b7c6d7c3d4d38e36091073bdf8",
+    "labels_sha256": "0ccb00b377a64d51f6b0d9d0e3355f9bc95b0cf7ab10156f516e9ebc86000708",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00269",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "3f0c9898a0b1acb7277e88cbca46b6984cfbb6b28d3b73805cbe1e26f82defba",
+    "labels_sha256": "9cdcf5006e3d2e7ad057131f34a7913e7e37fac2dbaa1e5179d0a3f79afde9dd",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00270",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "f6b32152a74b806be6d42ef05cf11a783f3583c44a2707837519bb3f0ffeca2b",
+    "labels_sha256": "ee7903471df3849b783e2dd956d95364c4db039378750d56366b002f11b7cb1a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00273",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "acd4043c82bd67743498d9d4e3bad0d80211cd837ff2dcba938479fa9b1ac536",
+    "labels_sha256": "fffd527d7d5baf12463262cc3e3816964b023a8fe16aa57bcb5718b8d915e55f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00274",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a52926ba8b506741abe7841b73817e1ca088b396fe4b1fa87c4cf2f3a3b52ddf",
+    "labels_sha256": "1e3584356606aae1adada4e44c6c954d719ed8756a535745c635fbeff2ec7c3c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00275",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9fe4ba29b516e693f18d632f4b711d288ead3c9193b7a1a09030cea079687586",
+    "labels_sha256": "cda747bf33e968e07112196750d1b0c24c12d6bd33ccd68fa0c0c4b07a05e764",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00276",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b7da708b3e762685bb63cdb753b5e3b2a97dacfe08e032695bd5c9e6b96bb04e",
+    "labels_sha256": "20c0bedaab787758687311f15d85a69b9eed51f570475f38124f6b26650f4b8d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00277",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "fb3ab1c283bf436958f7b201efb6b6f07f5028877a857ced0ea478c43de6cdf1",
+    "labels_sha256": "79cbc9bf4a3b1cf3d958438091647a1fc9005861f4fcd5cb336133f5d086d491",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00280",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0fe17dcd498239cd18f59abfec4ad21292b730ea4be5e051c7bafe6ad60ee7a8",
+    "labels_sha256": "c4572fded5ee0f09b2445462a3ace62faa6ae2ada4784efcbec34c6a440cca6d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00281",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0f081e6514f06eadf8032f5881a206694ab4e40dba6c966d4f46b59d9f737e4f",
+    "labels_sha256": "184ccfe559f0de9ff086ff6aa20314587ac0401c63c54743266f989c3cf1375d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00282",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "39b51a1976d1bb9d2870ffd064a631a13f709201348a09a5d68968cc1dcb7f06",
+    "labels_sha256": "c8a0a66e88937fbb21cb04567a861b62a8d338c0c59ddfe42cfd288039398ec4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00285",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "e5525aca44d1c5559aaca3e5045e5552f594f91ca368cbdce6f7c16ef593c03d",
+    "labels_sha256": "9e89c4bdff1c9352f95cde23b3d6ad4a623b86cede79c890414ad8ff152d84fd",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00286",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "144362876517604edec65f18068a3505bb4f8cafba546a707bab63d7e9608b7d",
+    "labels_sha256": "549608f401b889e6e3d54fb713787ed64fb9e108d38d758c4aa16c19db52d75c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00287",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d722ed89fd064bf09d8c2c06984cb20ee05db48caf4e61e6fe595d22320b5952",
+    "labels_sha256": "f8309b528f104369a446efa64fa2d4812584f4c9e0b1e0f229d6d547086dbcb4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00289",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2c15444ae47029d27bde6162dcf723c944b5028ec8bd04cfaa02bfdff8e6ec08",
+    "labels_sha256": "fdfce85b8290a1c396e4efc22b29498c545bf6f40a1f8a8263eb3897a944fbf2",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00290",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "ea66a8774728581add7c8df5536c3556164ad326002e2e77ea7ab3a1ae7eceb4",
+    "labels_sha256": "277d37abfdb465037119454ccbd6e3a08f55a9e9b9fe737bbb96199aa846ebed",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00291",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "0b51ff494f188df27c66024b714a6b0deebdf892ac11bed7ec39e17a3ab54e93",
+    "labels_sha256": "1b7bdca138dd84fa189c04fff5e6247490e4f993f1187167227e6df2ab6e7445",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00293",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "30a78bafde20b0894963ad1f1bed4707103f440b502c4f4b6498819c9571e310",
+    "labels_sha256": "de7651072682c61c4882683eec40ae012c9ff2301a16e8b6ef4abea10f4af1bc",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00294",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "f57aadaf52ce9e6fa8ace3864d0ad14350f0030e8afc014d6206cd18bdec10db",
+    "labels_sha256": "5f4c338f1bb2446b66059a834353b4046f9f1e922f3eacdedc5f8d88687b1919",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00296",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2d4475a4cb0d98681e09a2b22b713c36f30e370510ba9939590aa20fa8271216",
+    "labels_sha256": "e2c182fc51430217fe383c824b51dc5e785253949911e41d08b206d97db9ee53",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00300",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "33c5b528f07cb178aa9363dc070475aa1101aef583bb5a23c7a23cf2d972cdbf",
+    "labels_sha256": "d900a5ecfe66ba81f69a6a13989c6ab74f3b07daf2aafd57c628672061b802c7",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00303",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b3117cb4519ddb952eb90f6ad3f4f4e90e6134fcb546af279a3f8a5642821a7e",
+    "labels_sha256": "d50c7b2866a48db93c3cb66a47fac86d92c2b90a733a0cd1bcccfd647f55f154",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00304",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5e0846d1805dafc9dd2e6b3b10b0504766abf2956a5c1b2aec271d30c39c8a3a",
+    "labels_sha256": "8c229a5e197fb749888f05455368abe0a80b9953fb3c1a30ec3d37712adb7c83",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00305",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "11f0fca2ac59c5107bd34846dade7ddb06329066a8d169372299837edbe45205",
+    "labels_sha256": "36f46faf4e4d12a1a2002f3c9d2b6d885312dd05c0fb458c2bae5bb199ac3c3e",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00307",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5042704eabb41f8e677183c81f26158af7c84da6e26e74853c6e9f4b758d49d5",
+    "labels_sha256": "1ce57540aa658877703433e3d011b6ca91fcb9fe763305498dc57a5022fa4cf6",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00311",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "fa9e8ea007aea5c10646a4314358c953977187a299d6c9aeda4d2dd1bdd3252b",
+    "labels_sha256": "8fb46cb389d3685f66605ad200e8d73d357aa5ff23f815719aac255fb78fee43",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00312",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "a3b9684d39c4134090b7722a6d9929ea013ba4239355696b0d980eab9de4f2fe",
+    "labels_sha256": "1415f746e61b767f4217062034e93714a93dee4f3df086906cff10b155f999f5",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00313",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "856e535865e6691ee0fb3739b1a41c3eaf13cf2a5c69196f9133ad4c5fa8d48d",
+    "labels_sha256": "cf035cabaceb537603e3f61077282ad36994868cfafaa20c01606ae65e0f38b0",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00324",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4fb4b7ac0146bd9bff93a43a75e1c94bc0cdc0074d36c7de0fb5d6b0dd1407ac",
+    "labels_sha256": "67543a1d26ce27042d3c9032342b76316d7a18f9b79c754dedf6a7003228232d",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00325",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "8ed762b4ed1535d5dd6bcea1b49478bcabf41f7abf391ddefa6d9112048fb5ff",
+    "labels_sha256": "f2e7c9970e44c4c2ab11a9ea9b84f7753939729fc6b207e31fc203bba39f7ff1",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00326",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "30d28d08b8dfc9af2821b0232540769b3c958394ea5442d6c145cdba9d8bb6cb",
+    "labels_sha256": "673509df02bc267052ad51d3d07b1995a5254df04008567b54185ee07ca785a8",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00330",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "1f4a2dd602f8f769d39e852500fef034386a753fbd5f99bdc6aae052bb9420cd",
+    "labels_sha256": "614e306b4d47b16de8a177ecdb2ba35542cfdc1b2272a2414b95545b3977a178",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00331",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "f111d8f06ebabb56ca462a823421f85ec94bfef0a1ad7ba52096d7c1af563b63",
+    "labels_sha256": "9e4b985786823bb97a1b7e7ffe85fa5667cfe8ef5ee695837c92c3fbcf0f7556",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00336",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "af8b188e468bb35184f1e39cbdb1a7fe0a3415ea23f5e0ece216c519f53718c5",
+    "labels_sha256": "ad3aa34970da32c505e758032ed940cd41a2deb6d610094f3dabb0d1748196b4",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00337",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6a8b83d7d2821c154606caa8c1278a013c103aa690435892f21b86b09358b83f",
+    "labels_sha256": "39e7d23cae5366f9c3b895e19819d4aeafb7abaedd0ee91ab9b08b51d49f8a34",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00339",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "5b6af3a2d645c495774515001b29f4fcaeca5bd773b1e42048de7a0be79a2432",
+    "labels_sha256": "822b89fcbfcd78bf68cceb1adecd5cae6165b9ee1d695e07f5b395e82af977eb",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00340",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "228b91cd327a3c54f98d2a6e2524ee6684378f45e52ac363ab3e9245998f9a16",
+    "labels_sha256": "3f3150a5e1a0d7b9b2a470faf625d6a009c04c048a9c9d68e8eb7dafb2a0f406",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00341",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "db17f419b4281198d0ca5b9bd70e1f7f1b407e9b3313756ff965438e126f6ca1",
+    "labels_sha256": "634a98690cb0da7b902ca892137b6e09fc1351cd6ceee9ef130217af6ded2958",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00342",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4be5590e4decf8a1b62a43b373246e28930c3db24a58f04a9ab45b9eead523f8",
+    "labels_sha256": "673a6083fcd58fc00f27ecc4a81e02a701dba89b746da0bb32d6339de3793427",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00344",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2ab140515f50294d89298d002817a90d4e2942006822b0ac373bfb5b9b511b24",
+    "labels_sha256": "e1735a7f18339e5dcac0e7a11eda1992568c35a6e6c1e0a70e5105e489cef1d9",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00345",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "883fa7cd0afc3df68c715ef328317dea2c9e0a531549c03e6a9f00d2652e534e",
+    "labels_sha256": "4c2a2d0e35b1a460b1f962b5f084ee21f40a5cffe478d31ee9e353a00e7bb195",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00346",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b5c314cd009601592be7c43eb0ef36d10f5c1a7128579e4f47fdad7bc582a2e1",
+    "labels_sha256": "5175cbc0e447297e4af34a74b19550233938a87638a9bbc80c026a10b27b4c4f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00347",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6a23913a004d351634c2db7dec8dda013ff509ef83d972b405f18e4864df8320",
+    "labels_sha256": "cb9960613a5f5f8c00ad63191a39f11fb01d85f812c54f7e5c809e6aa13c9c6a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00348",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "09f63f21b864b7fa1f2009d620b583e2b7efb607682624afca682a589c68a2bb",
+    "labels_sha256": "46d51e39c684f703afb1d13a2074a4c76fa632c5f8fdc9d4eb99fcdf1a55dd5f",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00351",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "3501c9f0e48168e03b1c299ed86118dfd10c5210ece37abfdc50aae3465f8e21",
+    "labels_sha256": "86438b9c4c5df23c6588fcb15641fe633f6f355bd42877dcba99a98a8d3d3f37",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00353",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6fd145836d3cbba03f150447f413142ab93b92251e38b1f7c88afdd71ccfc761",
+    "labels_sha256": "2d0bc348454c17f8321533b6b47e8f07b4afee3d36cf8d505fe3cf38a33efe36",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00354",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9c6f913fc162b01e9eee056bbb9284c8f1aff000fa7fb3abcde8abc070ba1a27",
+    "labels_sha256": "9ee269c26ee5b7f3e32b6b72969f994ea3cb2a673bb50fc818e67d8f713a3cc8",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00355",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "abd9c2c8b15a8e8efb1115110cf9b0899b3f7e2cc4c7a8e52624846dc04b6c66",
+    "labels_sha256": "63b5625500b0642416daf48cddb5c7c37d5c45da409f6c15f4b3809a97a13d54",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00358",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "2f2e457ce5509240ec18b6f758ad5b25f2a4545df626f61660df6611ee392a9b",
+    "labels_sha256": "809d8ae3f9dd9502afb548c69742a7a064b18c9ae6e10835a9a5ce1abf369af2",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00359",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "9e8919f3a301123b5c633221b5ced97c0b8c1e3e69ac0623443c0056864bef2b",
+    "labels_sha256": "2a8c12dfd282e131869f927e8a28c2f7ba948525ace2917a1406e2bdf1b7ae2c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00362",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "92c04b5b49fcc5f0c0e6fbd6a1f25f0dfd8290a251c43610231c092743c169fa",
+    "labels_sha256": "b6c2aec98d95ea9fdb89aaea4933e8edfbe7134cb4ebe8ad73d91329b521e1f0",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00363",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "6cc83704a3c161463da0687bae24db6e002549b4d8b889a8d43d8c9e08ae61be",
+    "labels_sha256": "ba94693e2df11b43af2f4762543dda2741a398bc53b14477effcf560e69ad46c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00365",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "cd440e38332a8a8c233f1788936afe10db098e2e39ea4d8c6c8f8bfcd6348bbb",
+    "labels_sha256": "cc1ac126b088234e0e90a9ee3874f3b5b63605cde643de104261a4fcb9b11716",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00367",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "39f30993f67af64973302e5b47b10f7fe4a9a734f3dc96006da036c2178e8937",
+    "labels_sha256": "ea24dedeb056a4a4c937d95ce3b640a16b408aac84e4ef80aeb9d0b858130f3a",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00369",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "80daa7e48e38cca0bdc66db47c05fdefdb071af3b7f4c2902594d5a2ba9fd439",
+    "labels_sha256": "d1cb17ff87049828ffe6cb2534617429cc19412dd4fc3c769df9d5bce8924d94",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00372",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "4ad2d16566345d211ae5f065496934f8701d0cd33c88db261decd66fe5078d87",
+    "labels_sha256": "7ace39c9bf9ba0e982746a6b2a4b0eb54db55c88b9c30069f2646d5580cc5dbc",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00378",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "b607b66fc8e0de69b10a24c5347e838f56d594acdde53ea9ecf75f11684e073c",
+    "labels_sha256": "8d3c00caf2b8404a96ff9443d0796111167ec2659d2f2bc5f2744026792e4c6c",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00379",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "cc3459048473050ce5276dc75e3e0994ed6c8adfc912a8d8462058c0937221e1",
+    "labels_sha256": "1dacf03d35103fd526ecfba43666e98d5f64ee176a6f5380624e75ffb09b93b8",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00380",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "08a3e58485d284bce7384de6417e86a1bcb90a0533edf6df1536d0fd34441709",
+    "labels_sha256": "86055e05d9e87f0fd6c3ad44fa151c8213f646b38dda9e73427dc2479d53ca88",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00385",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "684469a473ca3f3e963a057e91e33b9b95e9c424380736d47f2cc912559151d7",
+    "labels_sha256": "08f10683da46a89e8cf52cf21d140e3bcea700153f74afa85bdc75fc0ce726fb",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00404",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "41cf468086bf775123b9860f74cf2338c2769377cd917c3151d2054b8a0fea9a",
+    "labels_sha256": "b512c00a2d7ed5ad5366641aebafc5f4572a40a0f397a2df6201f7230e91a320",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00405",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "863cfd24b04c9da57df2ea109868190b105941cab95bd10c2453f8817f8c8271",
+    "labels_sha256": "56a869851c6c0ce3b597047164b1d0cc4c25bc7479624d4b7d47e55f1f472c47",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  },
+  {
+    "id": "ID_00407",
+    "source": "cofly",
+    "split": "test",
+    "group": "cofly-entire-cotton-field-flight",
+    "bands": [
+      "R",
+      "G",
+      "B"
+    ],
+    "content_sha256": "d922d6be3b9b123e243c97b2aa15c81050f07cf9b3cebefef3a27c0cbaf78a83",
+    "labels_sha256": "9986ff99e089ff78097f9e314245a4f056908f0bf7ebe1d3621438d3f82d0003",
+    "task": "weed-versus-nonweed; crop/soil not separable"
+  }
+]
