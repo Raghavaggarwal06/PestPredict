@@ -1,0 +1,1605 @@
+{
+  "by_source": {
+    "weedsgalore": {
+      "binary": {
+        "precision": 0.8122090203465507,
+        "recall": 0.899230948684327,
+        "f1": 0.8535075738704095,
+        "iou": 0.744451122762093,
+        "weed_prevalence": 0.05312350427350428,
+        "predicted_coverage": 0.05881527777777778,
+        "valid_pixels": 9360000,
+        "confusion_matrix": [
+          [
+            8759383,
+            103381
+          ],
+          [
+            50106,
+            447130
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            8531660,
+            53602,
+            90917
+          ],
+          [
+            5178,
+            166562,
+            14845
+          ],
+          [
+            34567,
+            13983,
+            448686
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9788589253417079,
+          "crop": 0.6553173073140024,
+          "weed": 0.7440920202057055
+        },
+        "mean_iou": 0.7927560842871385,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      },
+      "scenes": 26
+    }
+  },
+  "pooled_pixel_weighted": {
+    "binary": {
+      "precision": 0.8122090203465507,
+      "recall": 0.899230948684327,
+      "f1": 0.8535075738704095,
+      "iou": 0.744451122762093,
+      "weed_prevalence": 0.05312350427350428,
+      "predicted_coverage": 0.05881527777777778,
+      "valid_pixels": 9360000,
+      "confusion_matrix": [
+        [
+          8759383,
+          103381
+        ],
+        [
+          50106,
+          447130
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    "semantic": {
+      "confusion_matrix": [
+        [
+          8531660,
+          53602,
+          90917
+        ],
+        [
+          5178,
+          166562,
+          14845
+        ],
+        [
+          34567,
+          13983,
+          448686
+        ]
+      ],
+      "order": [
+        "background",
+        "crop",
+        "weed"
+      ],
+      "per_class_iou": {
+        "background": 0.9788589253417079,
+        "crop": 0.6553173073140024,
+        "weed": 0.7440920202057055
+      },
+      "mean_iou": 0.7927560842871385,
+      "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+    }
+  },
+  "scenes": [
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-15_0735",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.8578243675852112,
+        "recall": 0.9633724379798739,
+        "f1": 0.9075398659099776,
+        "iou": 0.8307304198939247,
+        "weed_prevalence": 0.4728527777777778,
+        "predicted_coverage": 0.5310333333333334,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            162593,
+            27180
+          ],
+          [
+            6235,
+            163992
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            137082,
+            2752,
+            17817
+          ],
+          [
+            699,
+            21197,
+            10226
+          ],
+          [
+            3067,
+            2733,
+            164427
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8492414057998847,
+          "crop": 0.5636450660781237,
+          "weed": 0.8293085186866395
+        },
+        "mean_iou": 0.747398330188216,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0736",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.8700091002161301,
+        "recall": 0.9124612264376044,
+        "f1": 0.8907296337273627,
+        "iou": 0.80298695503819,
+        "weed_prevalence": 0.09313333333333333,
+        "predicted_coverage": 0.09767777777777778,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            321901,
+            4571
+          ],
+          [
+            2935,
+            30593
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            301526,
+            4322,
+            4273
+          ],
+          [
+            258,
+            15729,
+            364
+          ],
+          [
+            1078,
+            1795,
+            30655
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9681143785498479,
+          "crop": 0.7000623108420865,
+          "weed": 0.8032228481593082
+        },
+        "mean_iou": 0.8237998458504142,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0720",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7254448398576513,
+        "recall": 0.8525721455457967,
+        "f1": 0.7838877139011728,
+        "iou": 0.6445849802371542,
+        "weed_prevalence": 0.013283333333333333,
+        "predicted_coverage": 0.01561111111111111,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            353675,
+            1543
+          ],
+          [
+            705,
+            4077
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            344787,
+            3206,
+            1483
+          ],
+          [
+            334,
+            5324,
+            84
+          ],
+          [
+            695,
+            0,
+            4087
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.983686395343861,
+          "crop": 0.5949932945909701,
+          "weed": 0.6437234210111829
+        },
+        "mean_iou": 0.7408010369820047,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0750",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7043478260869566,
+        "recall": 0.21990950226244343,
+        "f1": 0.3351724137931035,
+        "iou": 0.20132560066280034,
+        "weed_prevalence": 0.006138888888888889,
+        "predicted_coverage": 0.0019166666666666666,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            357586,
+            204
+          ],
+          [
+            1724,
+            486
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            354349,
+            900,
+            206
+          ],
+          [
+            139,
+            2196,
+            0
+          ],
+          [
+            1619,
+            94,
+            497
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9919823746616164,
+          "crop": 0.6596575548212676,
+          "weed": 0.20571192052980133
+        },
+        "mean_iou": 0.6191172833375618,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0770",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.8501274472585281,
+        "recall": 0.9373617173952042,
+        "f1": 0.891615949035891,
+        "iou": 0.8044287070536013,
+        "weed_prevalence": 0.09290555555555556,
+        "predicted_coverage": 0.10243888888888888,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            321027,
+            5527
+          ],
+          [
+            2095,
+            31351
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            304486,
+            3619,
+            5139
+          ],
+          [
+            328,
+            12539,
+            443
+          ],
+          [
+            1126,
+            934,
+            31386
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9675498414352808,
+          "crop": 0.7019537591669932,
+          "weed": 0.8041918622527416
+        },
+        "mean_iou": 0.8245651542850051,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0750",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7937340728526457,
+        "recall": 0.7859581416060561,
+        "f1": 0.789826968973747,
+        "iou": 0.6526562307407864,
+        "weed_prevalence": 0.018713888888888888,
+        "predicted_coverage": 0.018530555555555557,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            351887,
+            1376
+          ],
+          [
+            1442,
+            5295
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            341244,
+            3246,
+            1216
+          ],
+          [
+            633,
+            6711,
+            213
+          ],
+          [
+            1120,
+            282,
+            5335
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9821129975047416,
+          "crop": 0.6054127198917456,
+          "weed": 0.6533186382561842
+        },
+        "mean_iou": 0.7469481185508905,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0786",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7484939759036144,
+        "recall": 0.21961997348652232,
+        "f1": 0.33959685685001706,
+        "iou": 0.2045267489711934,
+        "weed_prevalence": 0.006286111111111111,
+        "predicted_coverage": 0.0018444444444444443,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            357570,
+            167
+          ],
+          [
+            1766,
+            497
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            351937,
+            1582,
+            155
+          ],
+          [
+            411,
+            3625,
+            27
+          ],
+          [
+            1555,
+            190,
+            518
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9895877854009673,
+          "crop": 0.6212510711225364,
+          "weed": 0.2118609406952965
+        },
+        "mean_iou": 0.6075665990729334,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0670",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.8494981603383976,
+        "recall": 0.9483625796356321,
+        "f1": 0.8962120912055558,
+        "iou": 0.8119422980311476,
+        "weed_prevalence": 0.09941111111111112,
+        "predicted_coverage": 0.11098055555555555,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            318199,
+            6013
+          ],
+          [
+            1848,
+            33940
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            298621,
+            3907,
+            5451
+          ],
+          [
+            413,
+            15175,
+            645
+          ],
+          [
+            1049,
+            735,
+            34004
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9650337220988815,
+          "crop": 0.7269461077844311,
+          "weed": 0.8118613312959603
+        },
+        "mean_iou": 0.834613720393091,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0649",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7370786516853932,
+        "recall": 0.820328131252501,
+        "f1": 0.776478386440036,
+        "iou": 0.6346258029564276,
+        "weed_prevalence": 0.027766666666666665,
+        "predicted_coverage": 0.03090277777777778,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            347079,
+            2925
+          ],
+          [
+            1796,
+            8200
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            341304,
+            1641,
+            2926
+          ],
+          [
+            218,
+            3880,
+            35
+          ],
+          [
+            1685,
+            91,
+            8220
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9813959640456158,
+          "crop": 0.6615515771526002,
+          "weed": 0.6344061125260477
+        },
+        "mean_iou": 0.7591178845747546,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0685",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.6940850277264325,
+        "recall": 0.3276614310645724,
+        "f1": 0.4451689389448725,
+        "iou": 0.28631338162409453,
+        "weed_prevalence": 0.006366666666666666,
+        "predicted_coverage": 0.0030055555555555556,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            357377,
+            331
+          ],
+          [
+            1541,
+            751
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            352869,
+            1798,
+            348
+          ],
+          [
+            53,
+            2640,
+            0
+          ],
+          [
+            1434,
+            82,
+            776
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9898093138327415,
+          "crop": 0.5773015525912968,
+          "weed": 0.29393939393939394
+        },
+        "mean_iou": 0.6203500867878108,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0667",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.809168618748202,
+        "recall": 0.9550823409570469,
+        "f1": 0.8760915269697542,
+        "iou": 0.7795043350884833,
+        "weed_prevalence": 0.11453055555555555,
+        "predicted_coverage": 0.13518333333333332,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            309482,
+            9287
+          ],
+          [
+            1852,
+            39379
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            285446,
+            4823,
+            8501
+          ],
+          [
+            234,
+            18825,
+            940
+          ],
+          [
+            909,
+            857,
+            39465
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9517626778432412,
+          "crop": 0.7330892947544686,
+          "weed": 0.7788324913167035
+        },
+        "mean_iou": 0.8212281546381378,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0652",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7408341416100873,
+        "recall": 0.8375,
+        "f1": 0.7862068965517242,
+        "iou": 0.6477272727272727,
+        "weed_prevalence": 0.012666666666666666,
+        "predicted_coverage": 0.014319444444444444,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            354104,
+            1336
+          ],
+          [
+            741,
+            3819
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            350466,
+            1024,
+            1262
+          ],
+          [
+            167,
+            2430,
+            91
+          ],
+          [
+            713,
+            17,
+            3830
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9910471902995204,
+          "crop": 0.6516492357200322,
+          "weed": 0.6477253509216979
+        },
+        "mean_iou": 0.7634739256470834,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0681",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.7058823529411765,
+        "recall": 0.26990881458966565,
+        "f1": 0.39050131926121373,
+        "iou": 0.24262295081967214,
+        "weed_prevalence": 0.0045694444444444446,
+        "predicted_coverage": 0.0017472222222222223,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            358170,
+            185
+          ],
+          [
+            1201,
+            444
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            352985,
+            1864,
+            190
+          ],
+          [
+            143,
+            3173,
+            0
+          ],
+          [
+            1066,
+            123,
+            456
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9908406503334756,
+          "crop": 0.5983405619460682,
+          "weed": 0.24850136239782017
+        },
+        "mean_iou": 0.612560858225788,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-15_0169",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.8095583828884894,
+        "recall": 0.8667760722570456,
+        "f1": 0.8371907327072508,
+        "iou": 0.7199725322592216,
+        "weed_prevalence": 0.22512222222222222,
+        "predicted_coverage": 0.24103333333333332,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            262431,
+            16525
+          ],
+          [
+            10797,
+            70247
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            236643,
+            5636,
+            16067
+          ],
+          [
+            86,
+            19553,
+            971
+          ],
+          [
+            6145,
+            4219,
+            70680
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8944201498996511,
+          "crop": 0.641818480223207,
+          "weed": 0.7206215207683367
+        },
+        "mean_iou": 0.7522867169637316,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0176",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.6865353457832353,
+        "recall": 0.8517323459402274,
+        "f1": 0.7602634623102529,
+        "iou": 0.6132459915451118,
+        "weed_prevalence": 0.05251388888888889,
+        "predicted_coverage": 0.06515,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            333743,
+            7352
+          ],
+          [
+            2803,
+            16102
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            327255,
+            1668,
+            6933
+          ],
+          [
+            109,
+            4633,
+            497
+          ],
+          [
+            2550,
+            196,
+            16159
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9667370722124573,
+          "crop": 0.6522596086160777,
+          "weed": 0.6135940763242833
+        },
+        "mean_iou": 0.7441969190509394,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0099",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.5396622313203685,
+        "recall": 0.6063829787234043,
+        "f1": 0.5710804224207962,
+        "iou": 0.39965889710062535,
+        "weed_prevalence": 0.009661111111111112,
+        "predicted_coverage": 0.010855555555555556,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            354723,
+            1799
+          ],
+          [
+            1369,
+            2109
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            354449,
+            114,
+            1843
+          ],
+          [
+            0,
+            106,
+            10
+          ],
+          [
+            1342,
+            7,
+            2129
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.990778425036618,
+          "crop": 0.4472573839662447,
+          "weed": 0.3993622209716751
+        },
+        "mean_iou": 0.6124660099915126,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0170",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.14261168384879724,
+        "recall": 0.24057971014492754,
+        "f1": 0.1790722761596548,
+        "iou": 0.09834123222748815,
+        "weed_prevalence": 0.0009583333333333333,
+        "predicted_coverage": 0.0016166666666666666,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            359156,
+            499
+          ],
+          [
+            262,
+            83
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            356984,
+            794,
+            489
+          ],
+          [
+            101,
+            1258,
+            29
+          ],
+          [
+            260,
+            0,
+            85
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9954158626766454,
+          "crop": 0.5765352887259395,
+          "weed": 0.0984936268829664
+        },
+        "mean_iou": 0.5568149260951838,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0161",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.81525332051205,
+        "recall": 0.841657876776075,
+        "f1": 0.8282452069849798,
+        "iou": 0.7068417487363868,
+        "weed_prevalence": 0.044769444444444445,
+        "predicted_coverage": 0.046219444444444445,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            340809,
+            3074
+          ],
+          [
+            2552,
+            13565
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            329017,
+            2793,
+            3117
+          ],
+          [
+            173,
+            8760,
+            23
+          ],
+          [
+            2082,
+            389,
+            13646
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.975784591111032,
+          "crop": 0.7217004448838359,
+          "weed": 0.7086254349067871
+        },
+        "mean_iou": 0.802036823633885,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0044",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.6670560747663551,
+        "recall": 0.6456841311722579,
+        "f1": 0.6561961310093852,
+        "iou": 0.48831242873432157,
+        "weed_prevalence": 0.007369444444444444,
+        "predicted_coverage": 0.0071333333333333335,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            356492,
+            855
+          ],
+          [
+            940,
+            1713
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            351534,
+            1546,
+            870
+          ],
+          [
+            115,
+            3264,
+            18
+          ],
+          [
+            788,
+            120,
+            1745
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9906468312230698,
+          "crop": 0.6446770689314636,
+          "weed": 0.49279864445072014
+        },
+        "mean_iou": 0.7093741815350846,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0114",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.38609112709832133,
+        "recall": 0.23538011695906433,
+        "f1": 0.2924613987284287,
+        "iou": 0.17127659574468085,
+        "weed_prevalence": 0.0019,
+        "predicted_coverage": 0.0011583333333333333,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            359060,
+            256
+          ],
+          [
+            523,
+            161
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            356567,
+            652,
+            267
+          ],
+          [
+            193,
+            1637,
+            0
+          ],
+          [
+            408,
+            114,
+            162
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.995755221496452,
+          "crop": 0.6305855161787365,
+          "weed": 0.17034700315457413
+        },
+        "mean_iou": 0.5988959136099209,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0231",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.680162530837324,
+        "recall": 0.8850075528700906,
+        "f1": 0.7691802740625256,
+        "iou": 0.6249333333333333,
+        "weed_prevalence": 0.02942222222222222,
+        "predicted_coverage": 0.038283333333333336,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            345000,
+            4408
+          ],
+          [
+            1218,
+            9374
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            330953,
+            3345,
+            4295
+          ],
+          [
+            107,
+            10543,
+            165
+          ],
+          [
+            750,
+            450,
+            9392
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9749683311238768,
+          "crop": 0.7216290212183436,
+          "weed": 0.6239702365134201
+        },
+        "mean_iou": 0.7735225296185467,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0114",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.5381165919282511,
+        "recall": 0.5545286506469501,
+        "f1": 0.5461993627674101,
+        "iou": 0.37570444583594237,
+        "weed_prevalence": 0.006011111111111111,
+        "predicted_coverage": 0.006194444444444444,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            356806,
+            1030
+          ],
+          [
+            964,
+            1200
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            354044,
+            1010,
+            1050
+          ],
+          [
+            35,
+            1697,
+            0
+          ],
+          [
+            878,
+            65,
+            1221
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9916726654473036,
+          "crop": 0.6045600285001781,
+          "weed": 0.37990043559427505
+        },
+        "mean_iou": 0.6587110431805856,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0183",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.2350230414746544,
+        "recall": 0.25,
+        "f1": 0.24228028503562946,
+        "iou": 0.13783783783783785,
+        "weed_prevalence": 0.0005666666666666667,
+        "predicted_coverage": 0.0006027777777777778,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            359630,
+            166
+          ],
+          [
+            153,
+            51
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            357287,
+            841,
+            176
+          ],
+          [
+            109,
+            1383,
+            0
+          ],
+          [
+            153,
+            0,
+            51
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9964330137269011,
+          "crop": 0.5927989712816116,
+          "weed": 0.13421052631578947
+        },
+        "mean_iou": 0.5744808371081008,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-06-06_0166",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.6160939413586918,
+        "recall": 0.8842018196856907,
+        "f1": 0.7261919925274912,
+        "iou": 0.5700953269782014,
+        "weed_prevalence": 0.026866666666666667,
+        "predicted_coverage": 0.03855833333333333,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            344999,
+            5329
+          ],
+          [
+            1120,
+            8552
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            344690,
+            234,
+            5404
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            738,
+            340,
+            8594
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9818381728791737,
+          "crop": 0.0,
+          "weed": 0.5700451048023348
+        },
+        "mean_iou": 0.5172944258938362,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-30_0039",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.5062439961575408,
+        "recall": 0.4866112650046168,
+        "f1": 0.4962335216572505,
+        "iou": 0.32999373825923606,
+        "weed_prevalence": 0.006016666666666667,
+        "predicted_coverage": 0.005783333333333333,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            356806,
+            1028
+          ],
+          [
+            1112,
+            1054
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            356721,
+            61,
+            1052
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            982,
+            117,
+            1067
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9941613528939623,
+          "crop": 0.0,
+          "weed": 0.3315724052206339
+        },
+        "mean_iou": 0.4419112527048654,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "weedsgalore",
+      "id": "2023-05-25_0109",
+      "group": "official-spatial-test",
+      "binary": {
+        "precision": 0.18627450980392157,
+        "recall": 0.1873767258382643,
+        "f1": 0.18682399213372664,
+        "iou": 0.10303687635574837,
+        "weed_prevalence": 0.0014083333333333333,
+        "predicted_coverage": 0.0014166666666666668,
+        "valid_pixels": 360000,
+        "confusion_matrix": [
+          [
+            359078,
+            415
+          ],
+          [
+            412,
+            95
+          ]
+        ],
+        "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+        "undefined_metrics": "null when denominator is zero"
+      },
+      "semantic": {
+        "confusion_matrix": [
+          [
+            358414,
+            224,
+            387
+          ],
+          [
+            120,
+            284,
+            64
+          ],
+          [
+            375,
+            33,
+            99
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.996923676012461,
+          "crop": 0.3917241379310345,
+          "weed": 0.10334029227557412
+        },
+        "mean_iou": 0.49732936873968986,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    }
+  ],
+  "macro_source_weed_f1": 0.8535075738704095,
+  "seconds": 21.280107875354588,
+  "checkpoint_sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38",
+  "checkpoint_epoch": 43,
+  "threshold": 0.5,
+  "split": "test",
+  "device": "cpu",
+  "protocol": "Native-resolution 256px windows / 64px overlap / Hanning blend / RGB dtype scaling / threshold 0.5 / every valid pixel counted once."
+}

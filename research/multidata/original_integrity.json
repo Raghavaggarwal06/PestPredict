@@ -1,0 +1,10 @@
+{
+  "unchanged": true,
+  "sha256": {
+    "samples/model/unet_rgb.pt": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+    "results/unet_rgb/best.pt": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+    "results/test/metrics.json": "8581636568c1b5fb5f9ef13f6cf968ce64a5fe0f888a9cd81420a51f41363de5",
+    "configs/baseline.yaml": "575143f55d2dce4ddf04583b38fc5ca86467dea580f01aa0cf021a0ef3840e93",
+    "data/processed/rgb256/manifest.json": "de68e7390520d7909d64731317856742abb0bd2346238240feee5b9f695a7269"
+  }
+}

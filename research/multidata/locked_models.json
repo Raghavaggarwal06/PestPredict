@@ -1,0 +1,18 @@
+{
+  "A": {
+    "path": "samples/model/unet_rgb.pt",
+    "sha256": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd"
+  },
+  "B": {
+    "path": "results/multidata_B_v1/best.pt",
+    "sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38"
+  },
+  "C": {
+    "path": "results/multidata_C_v1/best.pt",
+    "sha256": "50bfee68c8401a9af7dc058325f17c88aa0bfbe7df1a0bc3eb316f6c3d6e2a38"
+  },
+  "C2": {
+    "path": "results/multidata_C2_v1/best.pt",
+    "sha256": "1d0ab0aa2dfd2d0ebaa95e96113c1c3329b6ed602e4bfe23d1131606f6b13249"
+  }
+}

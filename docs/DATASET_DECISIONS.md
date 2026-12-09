@@ -1,4 +1,14 @@
-# Dataset decisions — competition preparation
+# Dataset decisions — current research and historical preparation
+
+## December 9 update — supersedes the historical decisions below
+
+WeedMap RedEdge and CoFly were downloaded, verified and integrated into the research workflow. WeedMap contributes **557 valid RGB training tiles**; all five maps form one repeated-content component and are never split between train/test. CoFly contributes **201 fully held-out expert masks** for binary evaluation, with no separate crop/soil supervision; its 165 unmasked images are unused. WeedsGalore's original **104/26/26** split remains unchanged. DRONEWEED remains classification data rather than verified segmentation ground truth.
+
+The completed B/C/C2 runs improved the original-field benchmark but did not demonstrate useful independent-field generalization: every model's CoFly weed F1 is below 2%. No new model passed promotion. Rights and use remain separate: combined weights stay local under unresolved WeedMap redistribution/commercial scope; no raw data or private imagery were published.
+
+[Actual integration, class mappings and rights](DATASET_INTEGRATION.md) · [Measured results](MODEL_COMPARISON.md) · [Executed training commands](MULTI_DATASET_TRAINING.md).
+
+## Historical December 1 preparation decisions
 
 Rechecked December 1, 2026, using the [original audit](DATASET_AUDIT.md), official sources and fresh Zenodo API manifests. No additional large dataset was downloaded.
 

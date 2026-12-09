@@ -1,0 +1,9 @@
+{
+  "combined_candidate_preferred_before_test": "C2",
+  "criterion": "Same WeedsGalore validation F1 at 0.5; no external test selection",
+  "validation_f1": {
+    "B": 0.8286799400583379,
+    "C": 0.7773684720741182,
+    "C2": 0.8303404883209443
+  }
+}

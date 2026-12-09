@@ -17,6 +17,7 @@ from .geospatial import export_zones
 from .map_view import map_html
 from .projects import probability_rgb, preview_probability, run_project, validate_upload_name
 from .hosting import hosted_mode, output_directory, clear_session, public_build_revision
+from .research_models import model_options, BASELINE_LABEL
 
 ROOT = Path(__file__).resolve().parents[2]
 SAMPLES = ROOT / "samples"
@@ -176,8 +177,15 @@ def field_analysis(catalog):
                 st.caption(
                     "200 MiB upload / 50 million pixels per interactive job. Use the windowed CLI for larger local orthomosaics. No cloud upload is required."
                 )
-        checkpoint = SAMPLES / "model/unet_rgb.pt"
-        st.selectbox("Trained model", ["U-Net RGB · epoch 19 · frozen baseline"])
+        choices = model_options(ROOT)
+        selected_model = st.selectbox("Trained model", list(choices), index=0)
+        checkpoint = choices[selected_model]
+        if selected_model != BASELINE_LABEL:
+            st.warning(
+                "Local research candidate, explicitly selected. Historical benchmark cards still describe the original U-Net. "
+                "One cotton-field test does not validate Indiana use. Combined-data model rights remain unresolved; "
+                "do not upload or deploy these local weights."
+            )
         with st.expander("Verified band settings"):
             indexes = st.text_input("Raster band indexes (1-based)", "1 2 3")
             names = st.text_input("Band names, in checkpoint order", "R G B")
@@ -238,6 +246,11 @@ def field_analysis(catalog):
                 )
     folder, meta = active()
     project_badge()
+    st.caption(
+        f"Saved model: {meta.get('model_version', 'version not recorded; see fingerprint')} · "
+        f"fingerprint {meta['model_identifier'][:12]} · saved sources: "
+        f"{', '.join(meta.get('model_training_sources', [])) or 'not recorded'}"
+    )
     summary_cards(folder, meta)
     with st.container():
         a, b = st.columns(2)

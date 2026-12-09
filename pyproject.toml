@@ -13,6 +13,7 @@ dependencies = ["torch>=2.6,<3", "numpy>=2,<3", "rasterio>=1.4,<2", "shapely>=2,
 demo = ["streamlit>=1.50,<2", "pandas>=2,<4"]
 test = ["pytest>=8", "ruff>=0.12,<1"]
 qa = ["playwright>=1.50,<2"]
+training-audit = ["opencv-python-headless>=4.10,<5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

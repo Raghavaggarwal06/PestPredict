@@ -1,0 +1,56 @@
+{
+  "version": "rgb-recipe-v1",
+  "date": "2026-12-09",
+  "seed": 42,
+  "baseline_checkpoint_sha256": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+  "config_sha256": "af0399fd24c079788619a0a97a87e7d8bbaa46963f2f2cb118b74175efc5641d",
+  "experiments": {
+    "A": "Frozen original U-Net, no training",
+    "B": "New 24-base-channel U-Net; WeedsGalore only",
+    "C": "Identical RGB recipe; WeedsGalore plus WeedMap RedEdge"
+  },
+  "weedsgalore_splits": "Official 104 train / 26 validation / 26 test source scenes unchanged",
+  "weedmap_splits": {
+    "train": [
+      "000",
+      "001",
+      "002",
+      "003",
+      "004"
+    ],
+    "val": [],
+    "test": []
+  },
+  "weedmap_field_limit": "All five maps connect through repeated visual content; one training overlap component. No suitable independent WeedMap RGB holdout; no claimed WeedMap test score.",
+  "cofly_splits": {
+    "train": 0,
+    "val": 0,
+    "test": 201,
+    "unmasked_unused": 165
+  },
+  "cofly_task": "Independent cotton-field binary weed vs nonweed evaluation only. No separate crop/soil labels; no three-class training or crop IoU.",
+  "selection": "Maximum weed F1 on the identical 26 full WeedsGalore validation scenes for both B and C, fixed 0.5; patience 12, min delta 0.0001, maximum 50 epochs.",
+  "budget": "936 replacement-sampled training tiles / epoch, batch 8, 117 updates; source-balanced mixture, weed-positive tile boost 1.5.",
+  "evaluation": "CPU, batch 1, 256px windows, 64px overlap, native dimensions, baseline Hanning blend, threshold 0.5; semantic IoU uses 3-class argmax.",
+  "test_policy": "No test metrics used to tune hyperparameters, thresholds or checkpoint. No post-test retraining planned in this ablation.",
+  "default_gate": "No automatic default promotion. Require original-field weed F1 +0.5pp, recall no worse than -1pp, crop IoU no worse than -1pp, external CoFly F1 +0.5pp, regression checks, resource check and cleared rights before considering a new default.",
+  "rights": "WeedMap record says noncommercial use; LICENSE.txt is BSD-2-Clause wording about software. Conflict unresolved; combined weights remain local research-only, no redistribution/deployment.",
+  "teammate_commit": "8c623f3f8ef08eae2b575ecb9b6a827c870bf2b2",
+  "teammate_status": "Integration code and validation-only summary, no weights/notebook/test export available. No comparable verified score. Adopt augmentation/sampling ideas as recorded new ablation, no asserted inherited improvement.",
+  "compute": "Local Apple M3 Pro MPS, float32; no paid resources or cloud credentials.",
+  "plan_amendment": "Before C training or any new test evaluation: image-only overlap audit rejected proposed WeedMap map holdout. B recipe and official WeedsGalore splits unchanged.",
+  "no_new_test_metrics_seen_at_amendment": true,
+  "C2_followup": {
+    "reason": "C1 original-field validation regression relative to B; no new test scores inspected.",
+    "config": "configs/multi_dataset_replay.yaml",
+    "config_sha256": "e1ea8772eb2863337bd2bf9bb63f22f625429771ec143f1fa6c03450b2e6c067",
+    "changes": [
+      "B weight initialization; inherited training IDs checked against allowed train set",
+      "LR 0.0002",
+      "3:1 WG/WM source mass",
+      "20 additional epochs maximum, patience 8"
+    ],
+    "comparison_limit": "Not a single-factor data ablation: warm start, learning rate, replay ratio and additional compute change. C1 remains the controlled source ablation.",
+    "selection": "Both C1 and C2 retained and evaluated after freezing; no external test-driven retraining or threshold changes."
+  }
+}

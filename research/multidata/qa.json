@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "unit_tests": {
+    "command": "python -m pytest -q",
+    "passed": 121,
+    "warning": "Expected nongeoreferenced public PNG/GeoTIFF scene fixture"
+  },
+  "lint": "ruff check src scripts app tests passed",
+  "format": "ruff format --check src scripts app tests passed",
+  "compilation": "python -m compileall -q src scripts app passed",
+  "baseline_end_to_end_smoke": "Actual CPU public-image inference and four synthetic-reference GIS regions passed",
+  "hosted_AppTest_smoke": {
+    "passed": true,
+    "private_view_blocked": true,
+    "financial_calculators": true,
+    "gis_area_import": true,
+    "local_mac_peak_mib": 729.3
+  },
+  "original_artifacts": "Frozen hashes unchanged; separate original_integrity.json",
+  "new_model_engineering": {
+    "B": {
+      "checkpoint_sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38",
+      "cpu_inference": "passed",
+      "probability_mask_threshold_agreement": "passed",
+      "crs_affine_preserved": "passed",
+      "geographic_export": "passed",
+      "candidate_polygons": 43,
+      "overlay": "passed",
+      "seconds": 1.1709125419147313,
+      "process_peak_mib": 720.59375,
+      "resource_limit": "Local process measurement, not a Render Linux memory or concurrency guarantee",
+      "synthetic_fixture": true,
+      "private_data_used": false
+    },
+    "C": {
+      "checkpoint_sha256": "50bfee68c8401a9af7dc058325f17c88aa0bfbe7df1a0bc3eb316f6c3d6e2a38",
+      "cpu_inference": "passed",
+      "probability_mask_threshold_agreement": "passed",
+      "crs_affine_preserved": "passed",
+      "geographic_export": "passed",
+      "candidate_polygons": 45,
+      "overlay": "passed",
+      "seconds": 1.0070779169909656,
+      "process_peak_mib": 713.65625,
+      "resource_limit": "Local process measurement, not a Render Linux memory or concurrency guarantee",
+      "synthetic_fixture": true,
+      "private_data_used": false
+    },
+    "C2": {
+      "checkpoint_sha256": "1d0ab0aa2dfd2d0ebaa95e96113c1c3329b6ed602e4bfe23d1131606f6b13249",
+      "cpu_inference": "passed",
+      "probability_mask_threshold_agreement": "passed",
+      "crs_affine_preserved": "passed",
+      "geographic_export": "passed",
+      "candidate_polygons": 44,
+      "overlay": "passed",
+      "seconds": 0.9040589169599116,
+      "process_peak_mib": 697.1875,
+      "resource_limit": "Local process measurement, not a Render Linux memory or concurrency guarantee",
+      "synthetic_fixture": true,
+      "private_data_used": false
+    }
+  },
+  "browser_or_live_deployment_modified": false,
+  "private_Dhyan_data_used": false,
+  "limits": "Local AppTest/process memory is not a Linux Render memory or sustained-concurrency validation. No new default or live deployment authorized by these checks.",
+  "candidate_Streamlit_AppTest": {
+    "checkpoint_sha256": "1d0ab0aa2dfd2d0ebaa95e96113c1c3329b6ed602e4bfe23d1131606f6b13249",
+    "Streamlit_actual_inference": "passed",
+    "baseline_initial_default": "passed",
+    "version_fingerprint_display": "passed",
+    "probability_rethreshold_overlay": "passed",
+    "qa_registry_override_in_memory_only": true,
+    "on_disk_gate_changed": false,
+    "live_site_changed": false,
+    "private_data_used": false
+  },
+  "linux_CI_implementation": {
+    "passed": true,
+    "commit": "3ebc3a6a5e28fcde2d96ce655e7e3e1fcd23203e",
+    "url": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/48261394977"
+  },
+  "actual_candidate_gate_result": "All B/C/C2 failed; real local and hosted menus offer only the original baseline",
+  "visual_comparisons": {
+    "selection": "First/middle/last source ID, independent of predictions",
+    "count": 6,
+    "location": "results/multidata_evaluation/comparisons (ignored local images)"
+  },
+  "final_local_validation": {
+    "tests_passed": 121,
+    "tests_seconds": 13.51,
+    "lint_format_compile": "passed",
+    "hosted_smoke_passed": true,
+    "hosted_smoke_local_mac_peak_mib": 855.1,
+    "changed_document_links": "passed",
+    "six_comparison_images_generated": true,
+    "representative_WG_and_CoFly_panels_visually_inspected": true
+  }
+}

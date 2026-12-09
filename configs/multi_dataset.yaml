@@ -1,0 +1,38 @@
+# B and C differ only in declared training sources and resulting source-wise
+# validation objective/class frequencies. No test-label tuning or threshold search.
+experiment_version: rgb-recipe-v1
+seed: 42
+device: mps
+num_threads: 4
+in_channels: 3
+base_channels: 24
+num_classes: 3
+class_names: [background, crop, weed]
+weed_class: 2
+patch_size: 256
+batch_size: 8
+samples_per_epoch: 936
+epochs: 50
+patience: 12
+min_delta: 0.0001
+learning_rate: 0.001
+min_lr: 0.00001
+weight_decay: 0.0001
+gradient_clip: 1.0
+dice_weight: 0.5
+weed_tile_boost: 1.5
+inference_batch: 8
+threshold: 0.5
+overlap: 64
+bands: [R, G, B]
+normalization: dtype_max
+exclude_black: true
+sources: [weedsgalore, weedmap]
+augmentation:
+  rotations: [0, 90, 180, 270]
+  horizontal_flip: 0.5
+  brightness_gain: [0.8, 1.2]
+  gamma: [0.8, 1.2]
+  brightness_offset: [-0.025, 0.025]
+  channel_gain: [0.9, 1.1]
+gsd_policy: native resolution; no invented physical scale or resampling
