@@ -1,0 +1,22 @@
+{
+  "python": "3.13.2",
+  "os": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "packages": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "rasterio": "1.5.2",
+    "Pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.4",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "streamlit": "1.68.0",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "chip": "Apple M3 Pro",
+  "ram_bytes": 19327352832,
+  "training_device": "mps",
+  "evaluation_device": "cpu",
+  "paid_compute_used": false
+}

@@ -17,6 +17,7 @@ The augmentation/sampling ideas were implemented as a new, explicit ablation wit
 - **A:** unchanged 488,739-parameter, 16-base-channel original U-Net checkpoint; original historical training, no retraining.
 - **B:** new 24-base-channel U-Net trained from scratch on WeedsGalore alone.
 - **C:** the same new architecture and recipe, trained from scratch on WeedsGalore plus all compatible WeedMap RGB tiles. CoFly is excluded from training because its soil/crop labels are inseparable; it supplies an entirely withheld external binary test.
+- **C2:** a validation-driven follow-up initialized from B, with LR 0.0002, 3:1 WeedsGalore/WeedMap source replay and at most 20 additional epochs/patience 8. Architecture, threshold, augmentation and validation scenes remain unchanged. C1 is retained as the controlled data ablation; C2 changes multiple recorded factors and uses additional compute. Both combined runs are frozen and reported, not selected using external test results.
 
 The new U-Net has 1,097,715 parameters. Both B/C use seed 42, 256px inputs, batch 8, exactly 936 replacement-sampled training tiles per epoch (117 updates), AdamW LR 0.001, cosine decay to 0.00001, weight decay 0.0001, inverse-square-root training-class CE weights plus 0.5 weed Dice, and gradient clipping at 1. C samples sources equally, then gives weed-positive tiles a 1.5× boost within each source; B applies the same within-source rule. Different sampled class frequencies and pooled class weights are saved in each run.
 
@@ -45,10 +46,39 @@ python scripts/multi_dataset.py train --prepared data/processed/multidata-wg-v1 
 python scripts/multi_dataset.py train --prepared data/processed/multidata-v4 \
   --weedmap data/raw/weedmap/RedEdge --sources weedsgalore weedmap \
   --output results/multidata_C_v1
+python scripts/multi_dataset.py train --config configs/multi_dataset_replay.yaml \
+  --prepared data/processed/multidata-v4 --weedmap data/raw/weedmap/RedEdge \
+  --sources weedsgalore weedmap --output results/multidata_C2_v1
+
+# Only after ALL runs finish: lock hashes, reproduce the original benchmark,
+# evaluate A/B/C/C2 identically, then write numeric reports and local figures.
+python scripts/report_multidata.py --evaluate
+python scripts/compare_multidata_visuals.py
 ```
 
 Existing experiment outputs are deliberately not overwritten. Choose new prepared/run/evaluation directories for a rerun. Full scene lists, class weights, seeds, software, hardware, durations, configurations, history and best-checkpoint SHA256 are saved. Fixed seeds do not guarantee bitwise identical MPS results across hardware/PyTorch versions. Original benchmark reproduction is checked numerically on CPU.
 
 Evaluation uses CPU batch 1 for every model, original 256px/64px overlap/Hanning blending, dtype normalization and 0.5 weed threshold. Three-class IoU separately uses argmax of all blended channels; it is not the thresholded weed IoU. CoFly has no crop or three-class mean IoU. Dataset-specific binary metrics and a clearly labeled pixel-pooled binary aggregate are reported, together with source-macro results; the large overlapping CoFly source must not hide original-field regression.
 
-No paid compute, Purdue cluster or Modal GPU was used. Local MPS was available and sufficient; no cluster access or payment credentials were assumed. Models, raw data, full probability arrays and image comparisons remain local. Public evidence consists of numerical results, logs, configurations, plots without source imagery, manifests and retrieval/reproduction instructions. New checkpoints are retrieved by reproducing the runs and checking their fingerprints; no external model artifact was uploaded under unresolved rights.
+No paid compute, Purdue cluster or Modal GPU was used. Local MPS was available and sufficient; no cluster access or payment credentials were assumed. Models, raw data, full probability arrays and image comparisons remain local. Public evidence consists of numerical results, logs, configurations, plots without source imagery, manifests and retrieval/reproduction instructions. New checkpoints can be reproduced locally; published fingerprints identify the original saved artifacts, while reruns can differ in weights/serialization across software versions; no external model artifact was uploaded under unresolved rights.
+
+## Local application integration and artifact access
+
+The original frozen checkpoint remains first/default in the model selector. A local candidate is offered only if its measured original-field and external-field gate passes, the exact checkpoint exists locally and its SHA256 matches the locked evidence. Failed candidates are not offered. The hosted entry always exposes only the original model, even when local results or flags exist. New inference metadata records version, source list and checkpoint fingerprint; the saved-result caption displays that provenance separately from the current model selector.
+
+Run `python -m streamlit run app/streamlit_app.py` for the local application. Numerical eligibility is not public-deployment authorization. Combined weights remain local noncommercial research artifacts; their presence in the selector cannot clear data-use/redistribution restrictions or establish Indiana accuracy. Historical benchmark cards continue to describe the original model. A fresh clone contains numerical evidence and code, but new weights must be reproduced or obtained through a separately authorized artifact transfer; no public checkpoint download is implied.
+
+```bash
+python scripts/check_candidate_model.py --checkpoint results/multidata_B_v1/best.pt \
+  --output research/multidata/B_engineering_smoke.json
+python scripts/check_candidate_model.py --checkpoint results/multidata_C_v1/best.pt \
+  --output research/multidata/C_engineering_smoke.json
+python scripts/check_candidate_model.py --checkpoint results/multidata_C2_v1/best.pt \
+  --output research/multidata/C2_engineering_smoke.json
+python -m pytest -q
+ruff check src scripts app tests
+ruff format --check src scripts app tests
+python scripts/smoke_test.py
+python scripts/hosted_smoke.py
+python scripts/check_public_assets.py
+```

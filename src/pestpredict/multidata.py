@@ -363,11 +363,15 @@ class MultiSourceTiles(Dataset):
             x, y = augment_rgb(x, y, settings=self.augmentation)
         return torch.from_numpy(x), torch.from_numpy(y.astype(np.int64))
 
-    def sampling_weights(self, weed_boost=1.5):
+    def sampling_weights(self, weed_boost=1.5, source_weights=None):
         # Each source gets equal probability mass, then a bounded positive-tile
         # boost within that source. C has the same updates/epoch as B.
         weights = np.array([weed_boost if r["weed_pixels"] else 1 for r in self.entries], float)
         for source in {r["source"] for r in self.entries}:
             indexes = [i for i, r in enumerate(self.entries) if r["source"] == source]
             weights[indexes] /= weights[indexes].sum()
+            factor = 1 if source_weights is None else source_weights[source]
+            if not np.isfinite(factor) or factor <= 0:
+                raise ValueError("Source sampling weights must be finite and positive")
+            weights[indexes] *= factor
         return weights

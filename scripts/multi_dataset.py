@@ -16,7 +16,7 @@ if __name__ == "__main__":
     parser.add_argument("--weedsgalore", default="data/raw/weedsgalore-dataset")
     parser.add_argument("--weedmap")
     parser.add_argument("--cofly", default="data/raw/cofly/CoFly-WeedDB")
-    parser.add_argument("--prepared", default="data/processed/multidata-v1")
+    parser.add_argument("--prepared", default="data/processed/multidata-v4")
     parser.add_argument("--output")
     parser.add_argument("--config", default="configs/multi_dataset.yaml")
     parser.add_argument("--checkpoint")

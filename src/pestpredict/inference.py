@@ -199,6 +199,8 @@ def predict_raster(
         metadata = {
             "source": str(Path(input_path).resolve()),
             "model_identifier": checkpoint_hash,
+            "model_version": cfg.get("experiment_version", f"unet-rgb-epoch{ckpt.get('epoch', 'unknown')}"),
+            "model_training_sources": (ckpt.get("provenance") or {}).get("sources", []),
             "checkpoint": str(Path(checkpoint).resolve()),
             "threshold": threshold,
             "bands": cfg["bands"],

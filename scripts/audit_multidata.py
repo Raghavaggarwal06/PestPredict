@@ -115,7 +115,7 @@ def audit(prepared, cofly, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--prepared", default="data/processed/multidata-v3")
+    parser.add_argument("--prepared", default="data/processed/multidata-v4")
     parser.add_argument("--cofly", default="data/raw/cofly/CoFly-WeedDB")
     parser.add_argument("--output", default="research/multidata")
     args = parser.parse_args()

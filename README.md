@@ -60,6 +60,12 @@ Linux Python 3.12 CPU is also tested: use `python3.12` in the environment comman
 
 Predicted weed pixels, candidate treatment coverage and operator-approved prescriptions are distinct. **The last is not implemented.** No spraying execution, herbicide dose, or validated DJI/Hylio mission exporter is provided.
 
+## Multi-dataset ML study · December 9
+
+The separate **`feature/multi-dataset-model`** research branch trains and evaluates new compact RGB U-Nets while preserving the original model and reported benchmark. It adds verified WeedMap crop/weed labels to training and reserves all 201 labeled CoFly cotton-field images for independent binary evaluation. An image-overlap audit rejected WeedMap's nominal map holdout; all five overlapping RGB maps stay together in training. No crop/soil labels were invented for CoFly, and no private Dhyan imagery was used.
+
+[Measured model comparison](docs/MODEL_COMPARISON.md) · [Training/reproduction](docs/MULTI_DATASET_TRAINING.md) · [Dataset integration and rights](docs/DATASET_INTEGRATION.md). Numerical results are separate from the historical dashboard benchmark. New weights remain local, and this branch does not automatically update the live Render service or promote a new default. Local candidate selection requires the original-field and independent-field gate plus an exact checkpoint fingerprint; hosted mode exposes only the original model.
+
 ## Financial calculators
 
 **Redesigned, live and verified December 6, 2026:** open [the existing Render website](https://pestpredict-team-demo.onrender.com/) and choose **Farmer Savings** or **Operator Economics**. The deployed runtime is `dc450db` from `feature/competition-ready-mvp`, integrated through PRs #4 and #5; [live verification details](docs/DEPLOYMENT.md#verification-record).

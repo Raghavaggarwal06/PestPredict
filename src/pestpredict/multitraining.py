@@ -117,6 +117,9 @@ def train_experiment(prepared, roots, output, cfg):
     cfg = dict(cfg)
     if cfg["threshold"] != 0.5 or cfg["bands"] != ["R", "G", "B"]:
         raise ValueError("This preregistered experiment requires RGB and frozen threshold 0.5")
+    if cfg.get("normalization", "dtype_max") != "dtype_max":
+        raise ValueError("This RGB experiment requires verified dtype scaling")
+    cfg["normalization"] = "dtype_max"
     seed = cfg["seed"]
     random.seed(seed)
     np.random.seed(seed)
@@ -136,13 +139,33 @@ def train_experiment(prepared, roots, output, cfg):
     weight_tensor = torch.tensor(weights, device=device, dtype=torch.float32)
     generator = torch.Generator().manual_seed(seed)
     sampler = WeightedRandomSampler(
-        dataset.sampling_weights(cfg["weed_tile_boost"]),
+        dataset.sampling_weights(cfg["weed_tile_boost"], cfg.get("source_sampling_weights")),
         cfg["samples_per_epoch"],
         replacement=True,
         generator=generator,
     )
     loader = DataLoader(dataset, batch_size=cfg["batch_size"], sampler=sampler, num_workers=0)
     model = UNet(3, 3, cfg["base_channels"]).to(device)
+    initialization = None
+    if cfg.get("initial_checkpoint"):
+        initial, info = load_checkpoint(cfg["initial_checkpoint"], device)
+        allowed = {f"{r['source']}/{r['id']}" for r in manifest["scenes"] if r["split"] == "train"}
+        inherited = set(info["provenance"].get("all_training_ids", []))
+        if not inherited or not inherited <= allowed:
+            raise ValueError("Warm-start training provenance is absent or crosses held-out splits")
+        if info["provenance"]["split_sha256"] != manifest["weedsgalore_split_sha256"]:
+            raise ValueError("Warm-start split fingerprints disagree")
+        for key in ("base_channels", "in_channels", "num_classes", "bands", "normalization"):
+            if info["config"][key] != cfg[key]:
+                raise ValueError("Warm-start architecture or preprocessing mismatch")
+        model.load_state_dict(initial.state_dict())
+        del initial
+        initialization = {
+            "sha256": fingerprint(cfg["initial_checkpoint"]),
+            "epoch": info["epoch"],
+            "training_ids": sorted(inherited),
+            "optimizer_restarted": True,
+        }
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=cfg["learning_rate"], weight_decay=cfg["weight_decay"]
     )
@@ -170,6 +193,7 @@ def train_experiment(prepared, roots, output, cfg):
         "torch_version": str(torch.__version__),
         "selection": "Maximum macro source weed F1 on full validation scenes; threshold fixed at 0.5.",
         "test_used_for_selection": False,
+        "initialization": initialization,
     }
     history, best, stale = [], -1.0, 0
     started = time.monotonic()

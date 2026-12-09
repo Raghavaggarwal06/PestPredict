@@ -1,0 +1,14 @@
+{
+  "checkpoint_sha256": "50bfee68c8401a9af7dc058325f17c88aa0bfbe7df1a0bc3eb316f6c3d6e2a38",
+  "cpu_inference": "passed",
+  "probability_mask_threshold_agreement": "passed",
+  "crs_affine_preserved": "passed",
+  "geographic_export": "passed",
+  "candidate_polygons": 45,
+  "overlay": "passed",
+  "seconds": 1.0070779169909656,
+  "process_peak_mib": 713.65625,
+  "resource_limit": "Local process measurement, not a Render Linux memory or concurrency guarantee",
+  "synthetic_fixture": true,
+  "private_data_used": false
+}

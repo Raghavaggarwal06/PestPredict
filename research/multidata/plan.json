@@ -39,5 +39,18 @@
   "teammate_status": "Integration code and validation-only summary, no weights/notebook/test export available. No comparable verified score. Adopt augmentation/sampling ideas as recorded new ablation, no asserted inherited improvement.",
   "compute": "Local Apple M3 Pro MPS, float32; no paid resources or cloud credentials.",
   "plan_amendment": "Before C training or any new test evaluation: image-only overlap audit rejected proposed WeedMap map holdout. B recipe and official WeedsGalore splits unchanged.",
-  "no_new_test_metrics_seen_at_amendment": true
+  "no_new_test_metrics_seen_at_amendment": true,
+  "C2_followup": {
+    "reason": "C1 original-field validation regression relative to B; no new test scores inspected.",
+    "config": "configs/multi_dataset_replay.yaml",
+    "config_sha256": "e1ea8772eb2863337bd2bf9bb63f22f625429771ec143f1fa6c03450b2e6c067",
+    "changes": [
+      "B weight initialization; inherited training IDs checked against allowed train set",
+      "LR 0.0002",
+      "3:1 WG/WM source mass",
+      "20 additional epochs maximum, patience 8"
+    ],
+    "comparison_limit": "Not a single-factor data ablation: warm start, learning rate, replay ratio and additional compute change. C1 remains the controlled source ablation.",
+    "selection": "Both C1 and C2 retained and evaluated after freezing; no external test-driven retraining or threshold changes."
+  }
 }

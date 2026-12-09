@@ -26,6 +26,7 @@ CHECKPOINTS = {
     "A": "samples/model/unet_rgb.pt",
     "B": "results/multidata_B_v1/best.pt",
     "C": "results/multidata_C_v1/best.pt",
+    "C2": "results/multidata_C2_v1/best.pt",
 }
 
 
@@ -55,13 +56,27 @@ def report(prepared, output_root, public, execute=False):
     cofly_root = "data/raw/cofly/CoFly-WeedDB"
     records = json.loads((prepared / "cofly_holdout.local.json").read_text())
     runs = {
-        role: json.loads(Path(f"results/multidata_{role}_v1/run.json").read_text()) for role in ("B", "C")
+        role: json.loads(Path(f"results/multidata_{role}_v1/run.json").read_text())
+        for role in ("B", "C", "C2")
     }
     b, c = runs["B"]["config"], runs["C"]["config"]
     if {k: v for k, v in b.items() if k != "sources"} != {k: v for k, v in c.items() if k != "sources"}:
         raise ValueError("B/C recipes differ beyond source lists")
     if runs["B"]["provenance"]["all_validation_ids"] != runs["C"]["provenance"]["all_validation_ids"]:
         raise ValueError("B/C checkpoint selection sets differ")
+    if runs["B"]["provenance"]["all_validation_ids"] != runs["C2"]["provenance"]["all_validation_ids"]:
+        raise ValueError("C2 checkpoint selection set differs")
+    preferred = max(("C", "C2"), key=lambda role: runs[role]["best_validation_score"])
+    (public / "validation_selection.json").write_text(
+        json.dumps(
+            {
+                "combined_candidate_preferred_before_test": preferred,
+                "criterion": "Same WeedsGalore validation F1 at 0.5; no external test selection",
+                "validation_f1": {role: run["best_validation_score"] for role, run in runs.items()},
+            },
+            indent=2,
+        )
+    )
     locked = {role: {"path": path, "sha256": fingerprint(path)} for role, path in CHECKPOINTS.items()}
     lock_path = public / "locked_models.json"
     if lock_path.exists() and json.loads(lock_path.read_text()) != locked:
@@ -106,12 +121,18 @@ def report(prepared, output_root, public, execute=False):
         e = results[role]["cofly"]["binary"]
         pooled = summarize(np.array(w["binary"]["confusion_matrix"]) + np.array(e["confusion_matrix"]))
         deltas = {
-            "weedsgalore_" + key + "_pp": 100 * (w["binary"][key] - a_w["binary"][key])
+            "weedsgalore_" + key + "_pp": (
+                100 * (w["binary"][key] - a_w["binary"][key])
+                if w["binary"][key] is not None and a_w["binary"][key] is not None
+                else None
+            )
             for key in ("precision", "recall", "f1", "iou")
         }
         deltas.update(
             {
-                "cofly_" + key + "_pp": 100 * (e[key] - a_e[key])
+                "cofly_" + key + "_pp": (
+                    100 * (e[key] - a_e[key]) if e[key] is not None and a_e[key] is not None else None
+                )
                 for key in ("precision", "recall", "f1", "iou")
             }
         )
@@ -138,6 +159,7 @@ def report(prepared, output_root, public, execute=False):
         "date": "2026-12-09",
         "models": summary,
         "baseline_exactly_reproduced": True,
+        "combined_candidate_preferred_before_test": preferred,
         "weedmap_test": None,
         "weedmap_test_reason": "All RGB maps overlap in one training component.",
         "evaluation_hardware": "Apple M3 Pro CPU; PyTorch " + str(torch.__version__),
@@ -171,7 +193,8 @@ def report(prepared, output_root, public, execute=False):
         )
     lines += [
         "",
-        "A is the original U-Net. B is the improved recipe on WeedsGalore only. C adds WeedMap. "
+        "A is the original U-Net. B is the improved recipe on WeedsGalore only. C adds WeedMap from scratch. "
+        "C2 is the recorded B-initialized low-learning-rate 3:1 replay follow-up; it uses additional training compute. "
         "A's saved binary metrics/confusion counts reproduced **exactly**. Weed metrics use threshold 0.5; "
         "crop/mean IoU use three-class argmax and a separate 3×3 matrix. This remains one shared training/test physical field.",
         "",
@@ -198,12 +221,12 @@ def report(prepared, output_root, public, execute=False):
         "| Model | WeedsGalore precision Δpp | Recall Δpp | F1 Δpp | IoU Δpp | CoFly F1 Δpp | CoFly IoU Δpp |",
         "|---|---:|---:|---:|---:|---:|---:|",
     ]
-    for role in ("B", "C"):
+    for role in ("B", "C", "C2"):
         d = summary[role]["deltas_vs_A"]
         lines.append(
             f"| {role} | "
             + " | ".join(
-                f"{d[k]:+.2f}"
+                f"{d[k]:+.2f}" if d[k] is not None else "N/A"
                 for k in [
                     "weedsgalore_precision_pp",
                     "weedsgalore_recall_pp",
@@ -239,14 +262,19 @@ def report(prepared, output_root, public, execute=False):
         )
     lines += [
         "",
-        "B/C trained locally on Apple M3 Pro MPS, float32, seed 42; evaluation used CPU batch 1 "
-        "for all three checkpoints. No paid hardware was used. Loss/validation curves: "
-        "[B](../research/multidata/B_curves.png), [C](../research/multidata/C_curves.png).",
+        "B/C/C2 trained locally on Apple M3 Pro MPS, float32, seed 42; evaluation used CPU batch 1 "
+        "for all four checkpoints. No paid hardware was used. Loss/validation curves: "
+        "[B](../research/multidata/B_curves.png), [C](../research/multidata/C_curves.png), "
+        "[C2](../research/multidata/C2_curves.png).",
         "",
         "## Candidate gate and deployment decision",
         "",
     ]
-    for role in ("B", "C"):
+    lines.append(
+        f"Combined candidate preferred **before test evaluation** by validation F1: **{preferred}**. "
+        "Both combined runs remain in the results; C2 is not a compute-matched single-factor ablation."
+    )
+    for role in ("B", "C", "C2"):
         lines.append(
             f"- {role}: predefined numerical gate **{'passed' if summary[role]['numerical_candidate_gate'] else 'failed'}**. "
             "Original default preserved."

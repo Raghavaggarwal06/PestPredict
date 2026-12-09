@@ -87,3 +87,7 @@ Do not claim better accuracy than PIX4Dfields, herbicide reduction, readiness fo
 - Local server health endpoint returned `ok` on `127.0.0.1:8501`; dependency check reported no broken requirements.
 
 Public release note: the original full-set numerical evidence is unchanged. Only three attributed real scenes and their derived outputs are curated for redistribution; other historical run artifacts stay local. See the new [public demo guide](DEMO_GUIDE.md).
+
+## Subsequent multi-dataset study — December 9, 2026
+
+The record above remains the historical original-model evaluation. The new [model comparison](MODEL_COMPARISON.md) reexecutes that exact 26-scene operating-point protocol and adds a separate CoFly external-field binary test for the original and new checkpoints. [Dataset integration](DATASET_INTEGRATION.md) explains why overlapping WeedMap maps are all training data and why CoFly cannot provide crop IoU. Complete numerical evidence, source-specific and pixel-pooled metrics, three-class confusion matrices, deltas and timing are separate from the preserved original `results/test/metrics.json`. No Indiana accuracy or live-default change is implied.

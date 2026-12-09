@@ -153,6 +153,9 @@ def test_real_training_checkpoint_and_heldout_evaluation_roundtrip(tmp_path):
     prepare_tiles(manifest, roots, prepared, size=16)
     dataset = MultiSourceTiles(prepared, ["weedsgalore"], augment=False)
     assert len(dataset) == 4 and sum(dataset.sampling_weights()) == pytest.approx(1)
+    assert sum(dataset.sampling_weights(source_weights={"weedsgalore": 3})) == pytest.approx(3)
+    with pytest.raises(ValueError, match="finite and positive"):
+        dataset.sampling_weights(source_weights={"weedsgalore": 0})
     cfg = dict(
         seed=42,
         device="cpu",
@@ -195,6 +198,11 @@ def test_real_training_checkpoint_and_heldout_evaluation_roundtrip(tmp_path):
     binary = evaluate_binary_holdout([heldout], external, output / "best.pt", tmp_path / "binary-eval")
     assert binary["binary"]["valid_pixels"] == 576
     assert binary["crop_iou"] is None and binary["mean_three_class_iou"] is None
+    warm = train_experiment(
+        prepared, roots, tmp_path / "warm", dict(cfg, initial_checkpoint=str(output / "best.pt"))
+    )
+    assert warm["provenance"]["initialization"]["sha256"] == report["checkpoint_sha256"]
+    assert warm["provenance"]["initialization"]["optimizer_restarted"] is True
     with pytest.raises(FileExistsError):
         train_experiment(prepared, roots, output, cfg)
     forged = json.loads((prepared / "manifest.json").read_text())
