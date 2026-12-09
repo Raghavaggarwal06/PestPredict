@@ -19,7 +19,7 @@ More actual screenshots: [live analysis](docs/images/analysis.png) · [evaluatio
 | Guide | Use it for |
 |---|---|
 | [Team handoff](docs/TEAM_HANDOFF.md) | Understand what works, what outputs mean and how to contribute |
-| [Project progress](docs/PROJECT_PROGRESS.md) | Delivered features, evidence, unfinished work and December 6 priorities |
+| [Project progress](docs/PROJECT_PROGRESS.md) | Delivered features, current model-study results and next validation work |
 | [Architecture](docs/ARCHITECTURE.md) | Module map, data flow, model/geometry contracts and processing limits |
 | [Datasets](docs/DATASETS.md) | Public versus private data, labels, rights, downloads and checkpoint access |
 | [Development guide](docs/DEVELOPMENT_GUIDE.md) | Mac/Linux and Windows setup, CLI, full benchmark reproduction, tests and safe contribution |

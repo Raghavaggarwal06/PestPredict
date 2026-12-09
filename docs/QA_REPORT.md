@@ -1,5 +1,13 @@
 # Executed release checks
 
+## Current study verification — December 9, 2026
+
+The multi-dataset implementation/results revision `3ffb617` passed **121 local tests**, Ruff lint/format, compilation, CPU inference/GIS checks for B/C/C2, hosted AppTest and isolated C2 Streamlit inference/version/threshold checks. Both final Linux runs passed: [push](https://github.com/Raghavaggarwal06/PestPredict/actions/runs/48393390414), [PR](https://github.com/Raghavaggarwal06/PestPredict/actions/runs/48393549104). [Machine-readable QA](../research/multidata/qa.json) records the executed checks and local-memory limitations. No new model was deployed.
+
+The baseline's original 26-scene metrics reproduced exactly and its frozen hashes are unchanged. Three additional trained checkpoints and all four full evaluations are documented in [MODEL_COMPARISON.md](MODEL_COMPARISON.md). Every candidate failed the independent-field promotion gate; engineering compatibility is not field accuracy. The test-only C2 registry override existed only in the isolated AppTest process, not the real application. New weights and source-image comparisons remain local; 231 study-publication files passed the privacy audit.
+
+## Historical product-release verification
+
 Validation covers application/code revision `2ca115f`; this report and the README link were added afterward without changing executable code. No private imagery was used in public screenshots or browser QA.
 
 | Check | Executed result |

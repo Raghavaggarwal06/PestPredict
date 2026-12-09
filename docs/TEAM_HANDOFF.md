@@ -1,8 +1,18 @@
 # Team handoff for Aryan Sharma
 
-This guide is written for an agricultural engineering teammate joining PestPredict.AI. Start here, then use the [development guide](DEVELOPMENT_GUIDE.md) for commands. Status was checked on December 2, 2026. The repository is a working research prototype, not a validated spraying system.
+This guide is written for an agricultural engineering teammate joining PestPredict.AI. Start here, then use the [development guide](DEVELOPMENT_GUIDE.md) for commands. The product handoff began on December 2; the research update below was checked on December 9, 2026. The repository is a working research prototype, not a validated spraying system.
 
 For browser-only use, open the [live free teammate app](https://pestpredict-team-demo.onrender.com/). The model identifies potential weeds already visible in an image. “Prediction” means estimating a pixel's class; it does not mean forecasting future weed emergence or growth. See [deployment and live checks](DEPLOYMENT.md).
+
+## December 9 research result: better on the original field, poor transfer
+
+Three new RGB U-Nets were trained and evaluated. B reaches **85.35% weed F1** and combined-data replay C2 reaches **85.39%** on the same original 26-scene maize test, versus **81.57%** for the unchanged baseline. On all 201 labeled images from an entirely unseen CoFly cotton field, their F1 scores are only **1.89% B / 1.72% C2**, versus **1.76% baseline**. The combined-from-scratch model C achieves **81.75% / 1.63%** on the two sources. These are separate results, not a replacement for the original benchmark.
+
+All five WeedMap RGB maps overlap, so all 557 valid tiles are training data, never a nominal independent map holdout. CoFly supplies no separate crop/soil ground truth and is binary evaluation only. All candidates failed the promotion gate: the original remains the application default, and no new model was deployed. Sannidhi's SegFormer test improvement remains unverified because the pushed evidence is validation and its weights/test export were unavailable.
+
+Start with [the measured comparison](MODEL_COMPARISON.md), [training commands](MULTI_DATASET_TRAINING.md) and [dataset integration](DATASET_INTEGRATION.md). Research changes are on **`feature/multi-dataset-model`** in [PR #7](https://github.com/Raghavaggarwal06/PestPredict/pull/7); use that branch to reproduce this study. The product-only clone command below remains suitable for the existing public demo. New weights, raw data and the six comparison images are intentionally absent from a clone; public evidence includes logs, numeric metrics, manifests, checksums and loss curves.
+
+The next useful experiment is expert labeling of the 25 existing private corn regions, with permission and without showing predictions. Keep that field out of adaptation. Corn identity or row geometry does not establish pixel labels, and these results do not establish Indiana or soybean accuracy.
 
 ## What we have built
 
@@ -56,7 +66,7 @@ For each image tile, the model produces three scores per pixel, converted to thr
 
 The binary output is not the three-class training mask: do not interpret mask value 1 as crop. [Architecture](ARCHITECTURE.md) maps each output to its implementation.
 
-## How the ML pipeline works
+## How the original shipped ML pipeline works
 
 Training means adjusting model weights using images with reference labels. Inference means using those saved weights on an image; the app performs inference, not training.
 
@@ -79,7 +89,7 @@ These are **weed-pixel** metrics on 26 held-out scenes from **ONE German maize f
 | F1 | **81.57%** | A combined measure that falls when either false alarms or misses increase |
 | IoU | **68.87%** | Overlap between predicted weed area and reference weed area, divided by their combined area |
 
-The rounded explanations describe pooled pixel counts, not expected performance in your field. Actual counts: 435,473 true-positive, 135,061 false-positive, 61,763 missed-weed and 8,727,703 true-negative pixels. See [immutable numerical evidence](../results/test/metrics.json) and [evaluation report](EVALUATION.md). Early weeds can perform much worse than the pooled score. There is only one seeded training run and no independent-field uncertainty estimate.
+The rounded explanations describe pooled pixel counts, not expected performance in your field. Actual counts: 435,473 true-positive, 135,061 false-positive, 61,763 missed-weed and 8,727,703 true-negative pixels. See [immutable numerical evidence](../results/test/metrics.json) and [evaluation report](EVALUATION.md). Early weeds can perform much worse than the pooled score. The historical baseline uses one seeded training run. Each new recipe also uses one seed; the external test contains one correlated cotton-field flight, not a field-level uncertainty study.
 
 A false positive could include crop, residue or soil. A false negative means a labeled weed pixel was missed. Whether either error is agronomically acceptable depends on crop stage, weed size, treatment consequences and operator requirements; model scores alone cannot decide that policy.
 
@@ -122,7 +132,7 @@ These private files are absent from a clone. Arrange any authorized access direc
 
 For annotation, use 0=background, 1=crop, 2=weed, 3=uncertain; preserve 254=outside coverage and 255=unfinished. Exclude 3/254/255 from future accuracy calculations and require completed expert review. Do not resize masks, use JPEG labels, turn green thresholds into ground truth, fine-tune on model predictions or select test images because the model looks good. A private-label evaluator/importer is still future work.
 
-Before December 6, prioritize rehearsing the public demo, checking Aryan's browser/laptop, obtaining the provider's permission and preparing an expert annotation protocol for the provider-reported corn crop. A full independent-field study or validated aircraft integration is not promised by that date. [Roadmap](ROADMAP.md) lists the longer path.
+The December 6 competition plan was to prioritize rehearsing the public demo, checking Aryan's browser/laptop, obtaining the provider's permission and preparing an expert annotation protocol for the provider-reported corn crop. The subsequent December 9 cotton-field test now supplies negative transfer evidence; Indiana field validation and aircraft integration remain unfinished. [Roadmap](ROADMAP.md) lists the longer path.
 
 ## Glossary
 

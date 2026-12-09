@@ -8,7 +8,9 @@ This is the practical access guide for a new teammate. Detailed research remains
 | WeedsGalore full orthomosaic | Historical local large-raster/GIS demonstration; not independent evaluation | No | Unlabeled; same German field; no orthomosaic accuracy established |
 | Original synthetic GIS sandbox | Geographic mechanics and automated fixtures | Yes | Code-generated reference shapes, not observations or ML validation; original licensing status applies |
 | Dhyan DJI M3M collection | Local audit and saved-region frozen-model inference | No | No verified weed reference labels; public sharing/display permissions unconfirmed |
-| Other researched datasets | Literature/access/license review only | No | Not integrated or silently combined with the benchmark |
+| WeedMap RedEdge | B/C study: all 557 valid RGB tiles train C/C2; overlapping maps kept together | Numeric manifests only | Verified crop/weed/background annotations; noncommercial dataset record and software-license scope conflict; no new weights redistributed |
+| CoFly-WeedDB | All 201 expert-masked images are independent-source binary evaluation only; 165 unmasked images unused | Numeric/redacted-ID evidence only | CC BY 4.0 metadata; nonweed combines cotton and soil; no invented crop labels |
+| Other researched datasets | Literature/access/license review only | No | Sources outside this study are not silently combined |
 
 ## WeedsGalore
 
@@ -23,6 +25,12 @@ To obtain all labeled scenes, run `python scripts/download_data.py` from the rep
 The full orthomosaic is separate and unnecessary for teammate onboarding. A historical bounded download/large-field run is documented in [EVALUATION.md](EVALUATION.md); local outputs and coordinates are not bundled. Do not download the full orthomosaic archive as part of ordinary setup.
 
 Primary source: [GFZ WeedsGalore](https://github.com/GFZ/weedsgalore), [data rights](https://doidata.gfz.de/weedsgalore_e_celikkan_2024/README.md), [paper](https://arxiv.org/abs/2502.13103). The data's CC BY 4.0 terms are distinct from upstream code licensing and this project's undecided original-code/model licensing. Full attribution and changes are in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
+
+## Additional sources: completed December 9 study
+
+Both WeedMap and CoFly were downloaded from official sources, integrity-checked and inspected. [DATASET_INTEGRATION.md](DATASET_INTEGRATION.md) documents the actual counts, unusual WeedMap crop encoding, inverted coverage masks, RGB alignment, overlap audit and rights. [MULTI_DATASET_TRAINING.md](MULTI_DATASET_TRAINING.md) gives acquisition/training/evaluation commands. Raw archives remain ignored under `data/raw/`; none were copied into public assets.
+
+All WeedMap maps stay together in training, so they cannot supply an independent RGB test. CoFly's complete labeled field is held out from training and validation, but it tests weed versus nonweed only. All independent-field F1 scores were below 2%; [results](MODEL_COMPARISON.md). New weights remain local at `results/multidata_B_v1/best.pt`, `results/multidata_C_v1/best.pt` and `results/multidata_C2_v1/best.pt`; [locked fingerprints](../research/multidata/locked_models.json). No public download of these weights or model promotion is implied. The original bundled model remains the default.
 
 ## Dhyan's private imagery
 
