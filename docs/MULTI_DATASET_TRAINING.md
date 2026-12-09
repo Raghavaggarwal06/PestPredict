@@ -82,3 +82,7 @@ python scripts/smoke_test.py
 python scripts/hosted_smoke.py
 python scripts/check_public_assets.py
 ```
+
+**Executed decision:** B, C and C2 all failed the original/external-field promotion gate, so the real local and hosted menus offer only the baseline. A separate isolated C2 AppTest injected a test-only candidate list in memory, ran the actual weights through Field Analysis, checked its displayed fingerprint/version, generated overlays and rethresholded saved probabilities. It did not change the real gate or default. [QA evidence](../research/multidata/qa.json).
+
+Six local comparisons contain RGB, expert truth, all four model masks and their FP/FN/TP errors. Their index is `results/multidata_evaluation/comparisons/index.json`; image panels are not committed. First/middle/last source-ID selection is independent of prediction quality. Published loss curves contain no source imagery.

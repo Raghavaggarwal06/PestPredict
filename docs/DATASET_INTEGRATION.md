@@ -13,6 +13,8 @@ Audited December 9, 2026. This supersedes the future-work decisions in [DATASET_
 
 WeedMap's older robotics download server timed out; the current ETH Research Collection API supplied its tile archive. Only the 638 MB nested RedEdge ZIP was retrieved from the 2.29 GB tile container using verified byte ranges. Full orthomosaics and the Sequoia archive were not downloaded. Sequoia's R/G/RE/NIR channels lack blue; CIR is not RGB. A separate four-band model would require its own matched sensor/preprocessing experiment and field split; it is not silently fed to the deployed RGB model.
 
+Sensors are DJI P4 Multispectral for WeedsGalore, MicaSense RedEdge-M for the selected WeedMap RGB subset, and DJI Phantom 4 Pro RGB for CoFly. WeedsGalore merges amaranth, barnyard grass, quickweed and other-weed labels; see the preserved [source audit](DATASET_AUDIT.md). WeedMap supplies a merged weed class, not per-pixel weed species; no species labels are invented. CoFly distinguishes Johnson grass, purslane and field bindweed, which are merged only for the external weed/nonweed task.
+
 WeedMap's paper describes three physical fields across two campaigns, not eight independent fields. Our RGB subset is from the Rheinbach campaign. We do not count its five maps as five independent fields. CoFly filenames contain public flight metadata, but precise coordinates and original coordinate-bearing filenames are omitted from public evidence. Its distributed GSD is not guessed from flight height or the original camera specification.
 
 ## Annotation defects found and resolved

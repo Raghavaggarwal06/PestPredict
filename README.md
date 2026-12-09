@@ -64,6 +64,8 @@ Predicted weed pixels, candidate treatment coverage and operator-approved prescr
 
 The separate **`feature/multi-dataset-model`** research branch trains and evaluates new compact RGB U-Nets while preserving the original model and reported benchmark. It adds verified WeedMap crop/weed labels to training and reserves all 201 labeled CoFly cotton-field images for independent binary evaluation. An image-overlap audit rejected WeedMap's nominal map holdout; all five overlapping RGB maps stay together in training. No crop/soil labels were invented for CoFly, and no private Dhyan imagery was used.
 
+**Measured outcome:** original-field weed F1 improved from 81.57% to 85.35% (B) / 85.39% (C2). On the independent cotton field, all four models remained below 2% weed F1. Adding WeedMap did not demonstrate better generalization. All new candidates failed the promotion gate; the application default stays unchanged.
+
 [Measured model comparison](docs/MODEL_COMPARISON.md) · [Training/reproduction](docs/MULTI_DATASET_TRAINING.md) · [Dataset integration and rights](docs/DATASET_INTEGRATION.md). Numerical results are separate from the historical dashboard benchmark. New weights remain local, and this branch does not automatically update the live Render service or promote a new default. Local candidate selection requires the original-field and independent-field gate plus an exact checkpoint fingerprint; hosted mode exposes only the original model.
 
 ## Financial calculators

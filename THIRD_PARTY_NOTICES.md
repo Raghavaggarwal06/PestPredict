@@ -16,3 +16,11 @@ The original GFZ **code** is Apache-2.0, a separate license from its data. It wa
 ## Other components
 
 PyTorch, Rasterio/GDAL, Shapely, PyProj/PROJ, NumPy, Pillow, Matplotlib, PyYAML, Certifi and Streamlit are dependencies, not copied vendor assets. Their installed distributions carry their own license terms. Ruff and Playwright are development tools. No competitor logo, screenshot, interface asset or source code is bundled.
+
+## Additional datasets used in local research
+
+The December 9 multi-dataset study uses the [WeedMap dataset by Sa et al.](https://doi.org/10.3929/ethz-c-000788571), associated with *WeedMap: A Large-Scale Semantic Weed Mapping Framework Using Aerial Multispectral Imaging and Deep Neural Network for Precision Farming*, Remote Sensing 2018, DOI 10.3390/rs10091423. The current ETH record permits noncommercial use; its included BSD-2-Clause text refers to software, and separate MATLAB utilities carry LGPL notices. The scope is unresolved for commercial data/model use. Raw images and combined-model weights are not redistributed here; only numerical audit/evaluation evidence is included.
+
+[CoFly-WeedDB by Krestenitis et al.](https://zenodo.org/records/6697343), DOI 10.5281/zenodo.6697343, is distributed with CC BY 4.0 metadata. The expert masks identify Johnson grass, purslane and field bindweed against nonweed background. The entire labeled source is an external binary evaluation holdout; no separate cotton/soil labels are invented. No CoFly raw imagery is bundled in Git. Any local comparison figures are project-generated derivatives and do not imply author endorsement.
+
+Optional OpenCV is used only for the reproducible image-overlap audit; its upstream distribution carries its own license. No ETH MATLAB implementation is vendored. [Dataset decisions and verified mappings](docs/DATASET_INTEGRATION.md).

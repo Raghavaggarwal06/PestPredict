@@ -1,6 +1,6 @@
-"""Evaluate locked A/B/C checkpoints, verify the baseline, and publish numeric evidence.
+"""Evaluate locked A/B/C/C2 checkpoints, verify the baseline, and publish numeric evidence.
 
-Execute only after both training runs finish. No test-driven model selection.
+Execute only after all three training runs finish. No test-driven model selection.
 Raw images, model weights and full probability arrays remain in ignored storage.
 """
 
@@ -274,6 +274,7 @@ def report(prepared, output_root, public, execute=False):
         f"Combined candidate preferred **before test evaluation** by validation F1: **{preferred}**. "
         "Both combined runs remain in the results; C2 is not a compute-matched single-factor ablation."
     )
+    lines.append("")
     for role in ("B", "C", "C2"):
         lines.append(
             f"- {role}: predefined numerical gate **{'passed' if summary[role]['numerical_candidate_gate'] else 'failed'}**. "
@@ -297,6 +298,31 @@ def report(prepared, output_root, public, execute=False):
         "matrices, checkpoint/config fingerprints and logs are in the linked evidence. The pixel-pooled aggregate "
         "is dominated by CoFly and cannot justify promotion. Representative original/ground-truth/A/B/C/FP/FN "
         "image comparisons stay in ignored local evaluation outputs; no raw collaborator imagery is published.",
+    ]
+    lines += [
+        "",
+        "## Interpretation and next experiment",
+        "",
+        f"C2 changes original-field F1 by {100 * (summary['C2']['weedsgalore']['binary']['f1'] - summary['B']['weedsgalore']['binary']['f1']):+.2f}pp "
+        f"relative to B, but changes external CoFly F1 by {100 * (summary['C2']['cofly_binary']['f1'] - summary['B']['cofly_binary']['f1']):+.2f}pp. "
+        "That small original-field difference is not evidence that adding WeedMap improves generalization. "
+        "The replay follow-up also changes initialization, learning rate and compute, so it does not isolate a data-only effect.",
+        "",
+        (
+            "All independent-field weed F1 scores are below 2%. No practically useful new-field performance "
+            "was demonstrated; no candidate is ready for deployment."
+            if max(m["cofly_binary"]["f1"] for m in summary.values()) < 0.02
+            else "Independent-field scores remain source-specific and require replication before deployment."
+        ),
+        "",
+        "Crop appearance, sensor/radiometric distribution and ground-resolution shift are plausible failure "
+        "mechanisms, not isolated causal findings from this experiment. Dtype scaling alone is not sensor calibration.",
+        "",
+        "Highest-value next experiment: obtain permission and blinded expert soil/crop/weed/uncertain labels "
+        "for the existing 25 private Indiana corn regions; hold that field out from adaptation and compare "
+        "the frozen candidates once. Any subsequent fine-tuning requires different training/validation fields. "
+        "Add independent soybean fields before making soybean claims. Do not tune these four models on CoFly "
+        "test labels after inspecting these results.",
     ]
     Path("docs/MODEL_COMPARISON.md").write_text("\n".join(lines) + "\n")
     print(
