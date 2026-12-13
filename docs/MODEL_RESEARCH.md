@@ -1,5 +1,9 @@
 # Model research and experiment decision
 
+**December 13, 2026 update:** the new [AgriGuard expansion study](MULTI_SOURCE_TRAINING.md) executes a ResNet18 ImageNet-encoder U-Net and controlled multi-source/augmentation comparisons. See [measured benchmarks](MODEL_BENCHMARKS.md), [field-generalization results](GENERALIZATION_EVALUATION.md), and [deployment decision](MODEL_DEPLOYMENT_DECISION.md). The historical shortlist below predates those experiments; it is not the current execution status.
+
+## Historical shortlist before the expansion
+
 The shipped model remains the small from-scratch RGB U-Net. No new architecture was trained and no new accuracy or independent-field improvement is claimed. Reliability/public demo/GIS work was prioritized over an additional within-field score.
 
 | Candidate | Evidence inspected | Decision |

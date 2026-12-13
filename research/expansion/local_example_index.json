@@ -1,0 +1,56 @@
+[
+  {
+    "source": "carrotweed",
+    "image_id": "carrotweed_IMG_3438",
+    "comparison_path": "results/expansion_comparisons/carrotweed_IMG_3438.png",
+    "baseline": "A",
+    "new_model": "D",
+    "selection": "First/middle/last filename-order image;not picked by prediction quality",
+    "publicly_redistributed": false
+  },
+  {
+    "source": "carrotweed",
+    "image_id": "carrotweed_IMG_3457",
+    "comparison_path": "results/expansion_comparisons/carrotweed_IMG_3457.png",
+    "baseline": "A",
+    "new_model": "D",
+    "selection": "First/middle/last filename-order image;not picked by prediction quality",
+    "publicly_redistributed": false
+  },
+  {
+    "source": "carrotweed",
+    "image_id": "carrotweed_IMG_3476",
+    "comparison_path": "results/expansion_comparisons/carrotweed_IMG_3476.png",
+    "baseline": "A",
+    "new_model": "D",
+    "selection": "First/middle/last filename-order image;not picked by prediction quality",
+    "publicly_redistributed": false
+  },
+  {
+    "source": "cofly",
+    "image_id": "cofly_ID_00048",
+    "comparison_path": "results/expansion_comparisons/cofly_ID_00048.png",
+    "baseline": "A",
+    "new_model": "D",
+    "selection": "First/middle/last filename-order image;not picked by prediction quality",
+    "publicly_redistributed": false
+  },
+  {
+    "source": "cofly",
+    "image_id": "cofly_ID_00187",
+    "comparison_path": "results/expansion_comparisons/cofly_ID_00187.png",
+    "baseline": "A",
+    "new_model": "D",
+    "selection": "First/middle/last filename-order image;not picked by prediction quality",
+    "publicly_redistributed": false
+  },
+  {
+    "source": "cofly",
+    "image_id": "cofly_ID_00407",
+    "comparison_path": "results/expansion_comparisons/cofly_ID_00407.png",
+    "baseline": "A",
+    "new_model": "D",
+    "selection": "First/middle/last filename-order image;not picked by prediction quality",
+    "publicly_redistributed": false
+  }
+]

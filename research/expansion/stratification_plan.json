@@ -1,0 +1,8 @@
+{
+  "frozen_before_fresh_test_predictions": true,
+  "density_bins": [{"name":"under2pct","lower":0.0,"upper":0.02},{"name":"2to10pct","lower":0.02,"upper":0.1},{"name":"atleast10pct","lower":0.1,"upper":1.01}],
+  "rule":"Assign reference weed fraction per complete image, then aggregate confusion counts within source/bin;do not choose models or thresholds from strata.",
+  "factors":"Field/source,crop,sensor,knownGSD,acquisitiondate. Botanicalgrowthstage,soiltype andweather lacking annotations remain unknown;do not fabricate categories.",
+  "causal_limit":"Dataset factors are confounded;stratified differences do not isolate crop,sensor,GSD or geography causally.",
+  "uncertainty":"Too few field units for reliable field-bootstrap confidence intervals;do not use pixels or overlapping frames as independent farms."
+}

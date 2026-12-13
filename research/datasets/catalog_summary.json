@@ -1,0 +1,31 @@
+{
+  "survey_entries": 67,
+  "main_readme_entries": 53,
+  "supplement_entries": 14,
+  "explicit_duplicate_entries": 1,
+  "current_aggregate_members": 41,
+  "catalog_reference_records": 109,
+  "outside_survey_fallback_references": 1,
+  "note": "Counts are references, not108 independent datasets/farms. Historical10members cannot be reliably reconstructed;mirrorsandcollections overlap. Unknownmetadata never implies nodataexists.",
+  "categories_survey": {
+    "A": 2,
+    "B": 10,
+    "C": 3,
+    "D": 29,
+    "E": 23
+  },
+  "verified_payload_source_families": [
+    "WeedsGalore",
+    "WeedMap",
+    "CoFly",
+    "PhenoBench",
+    "LCAS CA17+ON17",
+    "Carrot-Weed",
+    "CWFID (nonRGBexcluded)"
+  ],
+  "verified_payload_field_collections": 8,
+  "training_source_families": 3,
+  "new_supervised_training_source_families": 1,
+  "fresh_ground_test_collections": 1,
+  "fresh_aerial_test_collections": 0
+}

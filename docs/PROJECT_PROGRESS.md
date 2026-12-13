@@ -1,5 +1,12 @@
 # Project progress — December 9, 2026
 
+## December 13 — AgriGuard research expansion
+
+The [complete survey audit](WEED_DATASET_MASTER_AUDIT.md) and109-row reference catalog cover every supplied entry plus the current linked aggregate and a separate inaccessible rice fallback. Three-source UAV training, a pretrained ResNet18 U-Net and one validation-triggered augmentation experiment were executed locally. Training consumed35.3 minutes on M3 Pro MPS with no paid compute. The newly held-out ground collection exposes a clear failure: selected research D weedF1 is1.47%, versus10.56% for the previous WG-only model. All new models underperform that model on this collection. Full-image validation also exposes crop harm that the central-crop rule missed.
+
+[All model/field results](MODEL_BENCHMARKS.md) and [limitations](GENERALIZATION_EVALUATION.md) retain the failures. The [deployment decision](MODEL_DEPLOYMENT_DECISION.md) keeps the original default and existing live app unchanged; no new weights, raw data or coordinates are uploaded. Next priority is permissioned blinded expert labels on genuinely separate Indiana corn/soybean fields, not another architecture search against these inspected tests.
+
+
 This inventory records implemented behavior, not planned product claims. The complete product is on `feature/competition-ready-mvp` in [PR #1](https://github.com/Raghavaggarwal06/PestPredict/pull/1). The initial main branch contains policy files pending review/merge. No teammate commits were replaced during the handoff.
 
 ## Completed multi-dataset research

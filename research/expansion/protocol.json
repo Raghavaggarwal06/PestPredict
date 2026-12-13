@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "selection_frozen_before_new_validation_or_test_predictions": true,
+  "seed": 42,
+  "training_sources": ["weedsgalore", "weedmap", "phenobench"],
+  "training_images": {"weedsgalore":104,"weedmap":557,"phenobench":300},
+  "phenobench_selection": "100 images per acquisition date from official train only, ascending SHA256(seed/date/filename); no prediction or label-density selection",
+  "source_sampling_weights": {"weedsgalore":0.5,"weedmap":0.25,"phenobench":0.25},
+  "field_policy": "Potsdam maize and conservative Bonn-site component; WeedMap Rheinbach and PhenoBench Klein-Altendorf remain together, as exact historical plot identity is unresolved. Three acquisition field campaigns, only two conservative independent site groups. Original WG spatial validation/test excluded from training and retained only as legacy diagnostics.",
+  "validation": "LCAS CA17 North Scarle carrots + ON17 South Scarle onions: all 20 images each; 1024px central native-resolution crop per image for epoch selection, full images after lock. Separate fields; neither has any training pixels. Ground-level validation cannot establish aerial operational readiness.",
+  "fresh_test": "Entire Carrot-Weed collection, 39 frames, one conservative Macedonian field component; no frames from this component used for training or validation. Ground-level stress test only.",
+  "legacy_external_diagnostic": "CoFly cotton, 201 masks: previously inspected, never used for new selection/training, not a fresh blind aerial test.",
+  "blocked_fresh_aerial_test": "WeedyRice-RGBMS-DB official 5.29GB file and archive links return HTTP403; no rice metrics are claimed without actual payload verification.",
+  "experiments": {
+    "A": "Re-evaluate preserved strongest WG-only B checkpoint; also retain original and C2 legacy comparators, never retrain or overwrite them.",
+    "B": "Scratch base24 U-Net, same architecture as existing B, three UAV sources; 30 epochs maximum; 960 source-balanced samples per epoch; batch8; CE+0.5weedDice; AdamW lr0.001; cosine min0.00001; patience8.",
+    "C": "ResNet18 ImageNet encoder U-Net, same manifest/sampling/augmentation/loss/epochs, encoder lr0.0001 and decoder lr0.001; pretrained ImageNet mean/std inside model; encoder BatchNorm statistics frozen. Architecture+initialization+normalization are explicit confounds.",
+    "D": "At most one color/scale domain-randomization follow-up, only if C independent validation remains deficient (macro weedF1 below0.6 or crop-to-weedFP above0.05); predeclared recipe: shared rotation/flips; RGB gamma0.65..1.5, per-channel gains0.75..1.25 and isotropic scale0.75..1.5 before native crop. No test-based choice.",
+    "E": "Deferred: no new matched multi-field multispectral split; no fabricated RGB or private imagery."
+  },
+  "epoch_selection": "Max macro independent validation field weed F1 at fixed0.5; ties keep earlier epoch. Candidate selection requires crop-to-weed FP no worse than baseline on validation.",
+  "test_lock": "Freeze hashes and candidate using validation before any new Carrot-Weed predictions; score all models once under identical native256 overlap64 Hanning probability blending, weed softmax>=0.5; three-class argmax separate.",
+  "promotion": {"fresh_aerial_test_required": true,"minimum_independent_aerial_test_fields":3,"minimum_field_weed_f1":0.7,"minimum_field_weed_recall":0.8,"maximum_crop_to_weed_fp":0.05,"all_rights_and_resource_checks_required":true,"default_change_authorized_by_numeric_pass_alone":false},
+  "uncertainty": "Do not bootstrap pixels or overlapping frames as farms. Too few independent fields for a reliable field confidence interval; report each field and worst field. One training seed is exploratory.",
+  "private_data": "No Dhyan images, coordinates or pseudo-labels in research data, checkpoints, public outputs or external compute."
+}

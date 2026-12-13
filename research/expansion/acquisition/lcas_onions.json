@@ -1,0 +1,17 @@
+{
+  "source": "lcas_onions",
+  "url": "https://lcas.lincoln.ac.uk/owncloud/index.php/s/e8uiyrogObAPtcN/download",
+  "file": "LCAS-Onions2017.zip",
+  "size": 313597467,
+  "algorithm": "sha256",
+  "digest": "285fdaada66b8c57475452082d02685c2e818536b8bca7d76f195d35f72cd8c5",
+  "publisher_checksum": false,
+  "sha256": "285fdaada66b8c57475452082d02685c2e818536b8bca7d76f195d35f72cd8c5",
+  "selected_members": [],
+  "seconds": 0.40903825033456087,
+  "crc_verified": true,
+  "archive_preserved": true,
+  "archive_already_complete_on_entry": true,
+  "bytes_downloaded_this_invocation": 0,
+  "duration_scope": "Verification/extraction of already-complete cached archive; earlier curl download excluded"
+}

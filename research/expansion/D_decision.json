@@ -1,0 +1,7 @@
+{
+  "triggered": true,
+  "rule": "C macro validationF1<0.6 OR crop-to-weedFP>0.05",
+  "C_validation_f1": 0.4950575137467317,
+  "C_crop_false_positive_rate": 0.40999451077506854,
+  "test_consulted": false
+}

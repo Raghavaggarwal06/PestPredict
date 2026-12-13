@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "fetch_all_prune_completed": true,
+  "reviewed_refs": {
+    "origin/main": "6d0e9677fb36f98b8cd117e021122b0bbdb0f1fc",
+    "origin/feature/competition-ready-mvp": "c7fafb4eb7474673c4c97fe080cf73da391af563",
+    "origin/feature/multi-dataset-model": "cc4ca6311dcad12210f24a6274dfd1891198d58c",
+    "origin/feature/weedrx-segformer": "8c623f3f8ef08eae2b575ecb9b6a827c870bf2b2",
+    "origin/feature/calculator-ux": "c7fafb4eb7474673c4c97fe080cf73da391af563",
+    "origin/feature/financial-calculators": "038ef5ea3b3d01e7b0554c7356e41b3c49df6095"
+  },
+  "new_branch": "feature/agriguard-dataset-expansion",
+  "base_commit": "cc4ca63",
+  "sannidhi": {
+    "branch": "origin/feature/weedrx-segformer",
+    "trained_artifacts_present": [],
+    "decision": "Integration code and validation-only scores are not a reproducible test artifact;no weights/notebook/report supplied;excluded from measured ranking. No new request for missing artifacts."
+  },
+  "original_benchmark_files_unchanged": true,
+  "teammate_branches_modified": false,
+  "untracked_outputs_directory_preserved": true
+}

@@ -1,0 +1,2376 @@
+{
+  "fields": {
+    "negotino-carrots-entire-collection": {
+      "source": "carrotweed",
+      "images": 39,
+      "precision": 0.06434209950995066,
+      "recall": 0.00827095349653154,
+      "f1": 0.014657709347890924,
+      "iou": 0.007382963339322423,
+      "weed_prevalence": 0.05937767761495414,
+      "predicted_coverage": 0.00763279429837965,
+      "valid_pixels": 311620608,
+      "confusion_matrix": [
+        [
+          290891804,
+          2225496
+        ],
+        [
+          18350268,
+          153040
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.007592509892797184,
+      "false_negative_rate": 0.9917290465034685,
+      "crop_pixels_predicted_weed": 365226,
+      "crop_to_weed_false_positive_rate": 0.013722005129154814,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            232869804,
+            31680748,
+            1950667
+          ],
+          [
+            15307989,
+            10931933,
+            376159
+          ],
+          [
+            13226560,
+            5112755,
+            163993
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7892934662755873,
+          "crop": 0.1724019037879195,
+          "weed": 0.007872873021364146
+        },
+        "mean_iou": 0.3231894143616237,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    }
+  },
+  "scenes": [
+    {
+      "source": "carrotweed",
+      "id": "IMG_3438",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.04550420788424627,
+      "recall": 0.0020301505684026363,
+      "f1": 0.0038868892526629354,
+      "iou": 0.0019472289579861028,
+      "weed_prevalence": 0.09499764213283353,
+      "predicted_coverage": 0.004238278746956299,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7198891,
+          32324
+        ],
+        [
+          757516,
+          1541
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.004470064850789252,
+      "false_negative_rate": 0.9979698494315974,
+      "crop_pixels_predicted_weed": 5232,
+      "crop_to_weed_false_positive_rate": 0.0069815293712620395,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5016727,
+            1436472,
+            28610
+          ],
+          [
+            650491,
+            93600,
+            5315
+          ],
+          [
+            606478,
+            150756,
+            1823
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.6482582909084612,
+          "crop": 0.04005762134763082,
+          "weed": 0.0022989172515895696
+        },
+        "mean_iou": 0.2302049431692272,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3439",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.030899750933997508,
+      "recall": 0.002624112420413215,
+      "f1": 0.00483741502919051,
+      "iou": 0.0024245718447357934,
+      "weed_prevalence": 0.07573672085255671,
+      "predicted_coverage": 0.006431821094450852,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7335311,
+          49804
+        ],
+        [
+          603569,
+          1588
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.006743835404052611,
+      "false_negative_rate": 0.9973758875795868,
+      "crop_pixels_predicted_weed": 9784,
+      "crop_to_weed_false_positive_rate": 0.02027242626795904,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5853094,
+            1007509,
+            41886
+          ],
+          [
+            383628,
+            89042,
+            9956
+          ],
+          [
+            483855,
+            119597,
+            1705
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7532966656765301,
+          "crop": 0.05531479774272985,
+          "weed": 0.0025951333259259146
+        },
+        "mean_iou": 0.27040219891506195,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3440",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.13576196402307952,
+      "recall": 0.005280516434507295,
+      "f1": 0.010165636337067087,
+      "iou": 0.005108785194740506,
+      "weed_prevalence": 0.1137635865212098,
+      "predicted_coverage": 0.004424880654876329,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7050714,
+          30556
+        ],
+        [
+          904202,
+          4800
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.004315045182573182,
+      "false_negative_rate": 0.9947194835654927,
+      "crop_pixels_predicted_weed": 3909,
+      "crop_to_weed_false_positive_rate": 0.004550168841645045,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            4791803,
+            1402561,
+            27817
+          ],
+          [
+            563912,
+            291187,
+            3990
+          ],
+          [
+            669586,
+            234198,
+            5218
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.6427051110971919,
+          "crop": 0.11666856314967898,
+          "weed": 0.005546290479789203
+        },
+        "mean_iou": 0.25497332157555336,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3441",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.08280401893983139,
+      "recall": 0.0035114067665183856,
+      "f1": 0.006737117728861549,
+      "iou": 0.003379944406121298,
+      "weed_prevalence": 0.07666509976130975,
+      "predicted_coverage": 0.0032510783112264514,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7353871,
+          23826
+        ],
+        [
+          610424,
+          2151
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0032294630695730657,
+      "false_negative_rate": 0.9964885932334816,
+      "crop_pixels_predicted_weed": 1966,
+      "crop_to_weed_false_positive_rate": 0.00497212977106959,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6035865,
+            922920,
+            23508
+          ],
+          [
+            303568,
+            89769,
+            2067
+          ],
+          [
+            483809,
+            126505,
+            2261
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7768495959287847,
+          "crop": 0.06213122798614923,
+          "weed": 0.0035430541408759697
+        },
+        "mean_iou": 0.28084129268526997,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3442",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.06515537049888195,
+      "recall": 0.002294624333336954,
+      "f1": 0.00443312409337366,
+      "iou": 0.0022214861084821334,
+      "weed_prevalence": 0.09217508490324235,
+      "predicted_coverage": 0.0032461973760092274,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7229520,
+          24248
+        ],
+        [
+          734814,
+          1690
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.003342814382814559,
+      "false_negative_rate": 0.9977053756666631,
+      "crop_pixels_predicted_weed": 1010,
+      "crop_to_weed_false_positive_rate": 0.00410739412276635,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6043562,
+            938830,
+            25478
+          ],
+          [
+            190123,
+            54655,
+            1120
+          ],
+          [
+            600878,
+            133799,
+            1827
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7749278068581978,
+          "crop": 0.04145155920204895,
+          "weed": 0.002394175352705143
+        },
+        "mean_iou": 0.2729245138043173,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3443",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.0635704366610091,
+      "recall": 0.00226919417444981,
+      "f1": 0.004381970637074184,
+      "iou": 0.002195796275940175,
+      "weed_prevalence": 0.0908916492454825,
+      "predicted_coverage": 0.003244445245418429,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7239747,
+          24276
+        ],
+        [
+          724601,
+          1648
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0033419497708088203,
+      "false_negative_rate": 0.9977308058255502,
+      "crop_pixels_predicted_weed": 1760,
+      "crop_to_weed_false_positive_rate": 0.0047641218315882935,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5843827,
+            1025912,
+            24856
+          ],
+          [
+            282065,
+            85455,
+            1908
+          ],
+          [
+            586704,
+            137496,
+            2049
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7527441712123765,
+          "crop": 0.05574960400199369,
+          "weed": 0.0027210685605693393
+        },
+        "mean_iou": 0.2704049479249798,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3444",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.05371666351428031,
+      "recall": 0.00777276015091979,
+      "f1": 0.013580440886144261,
+      "iou": 0.0068366427544654836,
+      "weed_prevalence": 0.06401909722222222,
+      "predicted_coverage": 0.009263514433551199,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7408700,
+          70042
+        ],
+        [
+          507554,
+          3976
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.009365478846576068,
+      "false_negative_rate": 0.9922272398490802,
+      "crop_pixels_predicted_weed": 3784,
+      "crop_to_weed_false_positive_rate": 0.005028391007897391,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5555338,
+            1102041,
+            68836
+          ],
+          [
+            623721,
+            124628,
+            4178
+          ],
+          [
+            377253,
+            130077,
+            4200
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7189338839777311,
+          "crop": 0.06279611718972411,
+          "weed": 0.007185087863360157
+        },
+        "mean_iou": 0.2629716963436051,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3445",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.01689859744930969,
+      "recall": 0.002530610368112667,
+      "f1": 0.004402008184135916,
+      "iou": 0.002205859197187494,
+      "weed_prevalence": 0.07621067217736768,
+      "predicted_coverage": 0.011412752907535564,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7291678,
+          89650
+        ],
+        [
+          607403,
+          1541
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.012145510943288253,
+      "false_negative_rate": 0.9974693896318874,
+      "crop_pixels_predicted_weed": 3033,
+      "crop_to_weed_false_positive_rate": 0.0046749355327468985,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5438591,
+            1205062,
+            88896
+          ],
+          [
+            639799,
+            5866,
+            3114
+          ],
+          [
+            495275,
+            112087,
+            1582
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.691262278327266,
+          "crop": 0.0029838325716913337,
+          "weed": 0.0022569241348219713
+        },
+        "mean_iou": 0.2321676783445931,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3446",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.09404448696484095,
+      "recall": 0.003892213790632158,
+      "f1": 0.007475057792918846,
+      "iou": 0.0037515504245778076,
+      "weed_prevalence": 0.06321574534634115,
+      "predicted_coverage": 0.0026163064286171987,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7466222,
+          18939
+        ],
+        [
+          503145,
+          1966
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.002530206097103322,
+      "false_negative_rate": 0.9961077862093678,
+      "crop_pixels_predicted_weed": 153,
+      "crop_to_weed_false_positive_rate": 0.00032845234542882353,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6008231,
+            990484,
+            20625
+          ],
+          [
+            454331,
+            11331,
+            159
+          ],
+          [
+            410118,
+            92971,
+            2022
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7620994169174239,
+          "crop": 0.007313738804448013,
+          "weed": 0.003844873976744407
+        },
+        "mean_iou": 0.25775267656620543,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3447",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.08149160170376919,
+      "recall": 0.0037686341117136135,
+      "f1": 0.007204109326266581,
+      "iou": 0.003615076365814355,
+      "weed_prevalence": 0.06734764473599897,
+      "predicted_coverage": 0.003114537277329232,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7429288,
+          22858
+        ],
+        [
+          536098,
+          2028
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0030673043711167227,
+      "false_negative_rate": 0.9962313658882864,
+      "crop_pixels_predicted_weed": 557,
+      "crop_to_weed_false_positive_rate": 0.0011036040498504092,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5969683,
+            953905,
+            23848
+          ],
+          [
+            399944,
+            104181,
+            585
+          ],
+          [
+            438895,
+            97159,
+            2072
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7666930592613285,
+          "crop": 0.06696409632761571,
+          "weed": 0.0036831692320272186
+        },
+        "mean_iou": 0.2791134416069905,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3448",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.1437387785263571,
+      "recall": 0.02730031885825062,
+      "f1": 0.045885584595211484,
+      "iou": 0.023481524026169383,
+      "weed_prevalence": 0.11413929338075099,
+      "predicted_coverage": 0.02167848603902345,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          6929949,
+          148319
+        ],
+        [
+          887106,
+          24898
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.020954137368068008,
+      "false_negative_rate": 0.9726996811417494,
+      "crop_pixels_predicted_weed": 673,
+      "crop_to_weed_false_positive_rate": 0.001980349518448442,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5694256,
+            891396,
+            152777
+          ],
+          [
+            242094,
+            96973,
+            772
+          ],
+          [
+            666233,
+            220108,
+            25663
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7446629655765138,
+          "crop": 0.06681604555229191,
+          "weed": 0.02408420791832973
+        },
+        "mean_iou": 0.27852107301571183,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3449",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.029817002943309304,
+      "recall": 0.002612761790134301,
+      "f1": 0.004804519960409106,
+      "iou": 0.0024080447296892277,
+      "weed_prevalence": 0.03348233952486223,
+      "predicted_coverage": 0.002933942674291939,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7699995,
+          22744
+        ],
+        [
+          266834,
+          699
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.00294506910048365,
+      "false_negative_rate": 0.9973872382098657,
+      "crop_pixels_predicted_weed": 75,
+      "crop_to_weed_false_positive_rate": 0.00017285447266709842,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6486124,
+            778712,
+            24012
+          ],
+          [
+            432410,
+            1404,
+            77
+          ],
+          [
+            264610,
+            2058,
+            865
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.812200251744707,
+          "crop": 0.0011558780598043405,
+          "weed": 0.002966168533238233
+        },
+        "mean_iou": 0.27210743277924987,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3450",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.08002891027957554,
+      "recall": 0.0032528662879667985,
+      "f1": 0.006251628028132326,
+      "iou": 0.003135615364515286,
+      "weed_prevalence": 0.09372371804113802,
+      "predicted_coverage": 0.0038095073609509165,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7213391,
+          28003
+        ],
+        [
+          746442,
+          2436
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0038670731077469337,
+      "false_negative_rate": 0.9967471337120332,
+      "crop_pixels_predicted_weed": 4944,
+      "crop_to_weed_false_positive_rate": 0.00625775257575374,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5116834,
+            1310191,
+            24309
+          ],
+          [
+            694882,
+            90085,
+            5093
+          ],
+          [
+            513069,
+            233039,
+            2770
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.6680563525185444,
+          "crop": 0.03860857415923439,
+          "weed": 0.0035591303900909697
+        },
+        "mean_iou": 0.23674135235595659,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3451",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.027605868854738893,
+      "recall": 0.0018981622410745734,
+      "f1": 0.0035520853216262646,
+      "iou": 0.0017792026005339103,
+      "weed_prevalence": 0.078526613361848,
+      "predicted_coverage": 0.005399440719915417,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7320871,
+          41952
+        ],
+        [
+          626258,
+          1191
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.00569781454749082,
+      "false_negative_rate": 0.9981018377589255,
+      "crop_pixels_predicted_weed": 11924,
+      "crop_to_weed_false_positive_rate": 0.021009158470792617,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5724386,
+            1039280,
+            31595
+          ],
+          [
+            374553,
+            180900,
+            12109
+          ],
+          [
+            511396,
+            114689,
+            1364
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.745245345459895,
+          "crop": 0.10508088439882872,
+          "weed": 0.0020323234791470796
+        },
+        "mean_iou": 0.28411951777929023,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3452",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.03217449440080227,
+      "recall": 0.002699260332558221,
+      "f1": 0.004980670255911581,
+      "iou": 0.0024965523800466022,
+      "weed_prevalence": 0.05355199422497757,
+      "predicted_coverage": 0.00449271313917724,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7527634,
+          34743
+        ],
+        [
+          426740,
+          1155
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0045941904245186405,
+      "false_negative_rate": 0.9973007396674418,
+      "crop_pixels_predicted_weed": 3893,
+      "crop_to_weed_false_positive_rate": 0.00746240046618438,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6198461,
+            809160,
+            33074
+          ],
+          [
+            349391,
+            168324,
+            3967
+          ],
+          [
+            352565,
+            74063,
+            1267
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8005605573594884,
+          "crop": 0.11981165986312242,
+          "weed": 0.0027251062511829587
+        },
+        "mean_iou": 0.3076991078245979,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3453",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.060316284239042346,
+      "recall": 0.006961406284239162,
+      "f1": 0.012482181147354424,
+      "iou": 0.006280286409990597,
+      "weed_prevalence": 0.046832698561450725,
+      "predicted_coverage": 0.005405197720428041,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7575482,
+          40584
+        ],
+        [
+          371601,
+          2605
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.005328735333963755,
+      "false_negative_rate": 0.9930385937157609,
+      "crop_pixels_predicted_weed": 509,
+      "crop_to_weed_false_positive_rate": 0.000759653872443817,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5911479,
+            992607,
+            41938
+          ],
+          [
+            633079,
+            36416,
+            547
+          ],
+          [
+            258026,
+            113389,
+            2791
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7542913993121716,
+          "crop": 0.020504065791385095,
+          "weed": 0.0066980088362839614
+        },
+        "mean_iou": 0.26049782464661353,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3454",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.011422662855057478,
+      "recall": 0.0026275141868976866,
+      "f1": 0.004272289041510361,
+      "iou": 0.002140717402505027,
+      "weed_prevalence": 0.04472588667820069,
+      "predicted_coverage": 0.010288135372613097,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7551634,
+          81266
+        ],
+        [
+          356433,
+          939
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.010646805277155471,
+      "false_negative_rate": 0.9973724858131023,
+      "crop_pixels_predicted_weed": 7191,
+      "crop_to_weed_false_positive_rate": 0.00870405136007611,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5667219,
+            1062121,
+            77393
+          ],
+          [
+            650321,
+            168459,
+            7387
+          ],
+          [
+            313372,
+            42908,
+            1092
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7293318281391522,
+          "crop": 0.08723040022866659,
+          "weed": 0.002469738913314878
+        },
+        "mean_iou": 0.2730106557603779,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3455",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.052489905787348586,
+      "recall": 0.01323584574255893,
+      "f1": 0.021140824710894703,
+      "iou": 0.0106833396609974,
+      "weed_prevalence": 0.0420393698737665,
+      "predicted_coverage": 0.0106006403787005,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7574110,
+          80256
+        ],
+        [
+          331460,
+          4446
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.010484996405972748,
+      "false_negative_rate": 0.986764154257441,
+      "crop_pixels_predicted_weed": 8401,
+      "crop_to_weed_false_positive_rate": 0.026713091036280962,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6778332,
+            485843,
+            75701
+          ],
+          [
+            179825,
+            125873,
+            8792
+          ],
+          [
+            275677,
+            55440,
+            4789
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8695321766308189,
+          "crop": 0.14708690271836106,
+          "weed": 0.011391558971358162
+        },
+        "mean_iou": 0.3426702127735128,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3456",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.02344452988236834,
+      "recall": 0.004983134541155197,
+      "f1": 0.008219264510615354,
+      "iou": 0.004126591026896274,
+      "weed_prevalence": 0.03599001385684993,
+      "predicted_coverage": 0.007649677007240805,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7643012,
+          59690
+        ],
+        [
+          286137,
+          1433
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.007749228777122625,
+      "false_negative_rate": 0.9950168654588448,
+      "crop_pixels_predicted_weed": 12597,
+      "crop_to_weed_false_positive_rate": 0.017589669333206732,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6124367,
+            811902,
+            50274
+          ],
+          [
+            499228,
+            203645,
+            13286
+          ],
+          [
+            213049,
+            73016,
+            1505
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7954942445725449,
+          "crop": 0.1271925085426872,
+          "weed": 0.004286161820408396
+        },
+        "mean_iou": 0.3089909716452135,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3457",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.12459004311456683,
+      "recall": 0.02593474253190385,
+      "f1": 0.042932606432060406,
+      "iou": 0.021937214105738973,
+      "weed_prevalence": 0.048946644119249004,
+      "predicted_coverage": 0.010188764537677817,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7527907,
+          71268
+        ],
+        [
+          380954,
+          10143
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.009378386469583869,
+      "false_negative_rate": 0.9740652574680961,
+      "crop_pixels_predicted_weed": 18013,
+      "crop_to_weed_false_positive_rate": 0.026822901543139557,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6041791,
+            830294,
+            55537
+          ],
+          [
+            500739,
+            152408,
+            18406
+          ],
+          [
+            303035,
+            77466,
+            10596
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7814618472524237,
+          "crop": 0.09650271985350592,
+          "weed": 0.022785136762429038
+        },
+        "mean_iou": 0.3002499012894529,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3458",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.1227148878694022,
+      "recall": 0.01964684520769096,
+      "f1": 0.03387090553812928,
+      "iou": 0.01722720325615228,
+      "weed_prevalence": 0.0671343854126618,
+      "predicted_coverage": 0.010748319957067794,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7378507,
+          75343
+        ],
+        [
+          525883,
+          10539
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0101079308008613,
+      "false_negative_rate": 0.980353154792309,
+      "crop_pixels_predicted_weed": 7494,
+      "crop_to_weed_false_positive_rate": 0.00880885352077909,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5391838,
+            1141343,
+            69934
+          ],
+          [
+            654787,
+            188048,
+            7900
+          ],
+          [
+            453348,
+            71773,
+            11301
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.699217117847301,
+          "crop": 0.0911151047241298,
+          "weed": 0.018397866687504885
+        },
+        "mean_iou": 0.2695766964196452,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3459",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.01870803603879335,
+      "recall": 0.0031967365830219948,
+      "f1": 0.005460423099041355,
+      "iou": 0.002737686011488204,
+      "weed_prevalence": 0.03828868403979239,
+      "predicted_coverage": 0.006542580778226323,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7633036,
+          51299
+        ],
+        [
+          304959,
+          978
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.006675789121635118,
+      "false_negative_rate": 0.996803263416978,
+      "crop_pixels_predicted_weed": 862,
+      "crop_to_weed_false_positive_rate": 0.002690848928498962,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6701850,
+            609231,
+            52909
+          ],
+          [
+            313569,
+            5833,
+            943
+          ],
+          [
+            274029,
+            30902,
+            1006
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8428316457039776,
+          "crop": 0.006073017809882163,
+          "weed": 0.00279608325991067
+        },
+        "mean_iou": 0.28390024892459015,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3460",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.06539133860206317,
+      "recall": 0.014167486791325614,
+      "f1": 0.02328920572497079,
+      "iou": 0.011781797212025772,
+      "weed_prevalence": 0.04692493572183776,
+      "predicted_coverage": 0.010166612600922722,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7539407,
+          75922
+        ],
+        [
+          369631,
+          5312
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.009969628364053608,
+      "false_negative_rate": 0.9858325132086744,
+      "crop_pixels_predicted_weed": 8147,
+      "crop_to_weed_false_positive_rate": 0.013464335294506512,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6158110,
+            782076,
+            70063
+          ],
+          [
+            465068,
+            131556,
+            8456
+          ],
+          [
+            301801,
+            67506,
+            5636
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7918241693131054,
+          "crop": 0.09043750369501644,
+          "weed": 0.01242882534809973
+        },
+        "mean_iou": 0.29823016611874054,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3461",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.10149246439825106,
+      "recall": 0.010070212771114122,
+      "f1": 0.01832244863761239,
+      "iou": 0.009245928342386406,
+      "weed_prevalence": 0.05163816701108548,
+      "predicted_coverage": 0.0051236053040497245,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7540885,
+          36784
+        ],
+        [
+          408448,
+          4155
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.004854263230552825,
+      "false_negative_rate": 0.9899297872288859,
+      "crop_pixels_predicted_weed": 1114,
+      "crop_to_weed_false_positive_rate": 0.003202207626083332,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6460206,
+            732091,
+            37487
+          ],
+          [
+            346530,
+            210,
+            1145
+          ],
+          [
+            353989,
+            54281,
+            4333
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8146228460627545,
+          "crop": 0.0001851432259179357,
+          "weed": 0.009602535264330116
+        },
+        "mean_iou": 0.27480350818433413,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3462",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.026988922457200405,
+      "recall": 0.006042053897525564,
+      "f1": 0.009873672662371154,
+      "iou": 0.004961329603422742,
+      "weed_prevalence": 0.04996100257913623,
+      "predicted_coverage": 0.011184850778546713,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7504112,
+          86958
+        ],
+        [
+          396790,
+          2412
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.011455302085213283,
+      "false_negative_rate": 0.9939579461024745,
+      "crop_pixels_predicted_weed": 5048,
+      "crop_to_weed_false_positive_rate": 0.007015612795988537,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5774207,
+            1012292,
+            85033
+          ],
+          [
+            677205,
+            36971,
+            5362
+          ],
+          [
+            330954,
+            65658,
+            2590
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7327961210661688,
+          "crop": 0.020568148438264957,
+          "weed": 0.0052900650943531104
+        },
+        "mean_iou": 0.2528847781995956,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3463",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.03872315970952406,
+      "recall": 0.0070104816726789835,
+      "f1": 0.011871698524206284,
+      "iou": 0.005971293962967021,
+      "weed_prevalence": 0.06616007565199282,
+      "predicted_coverage": 0.011977689870882994,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7369636,
+          91999
+        ],
+        [
+          524931,
+          3706
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.012329603364410078,
+      "false_negative_rate": 0.992989518327321,
+      "crop_pixels_predicted_weed": 10097,
+      "crop_to_weed_false_positive_rate": 0.012924705939578889,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5448587,
+            1145325,
+            86506
+          ],
+          [
+            692374,
+            78358,
+            10485
+          ],
+          [
+            468191,
+            56357,
+            4089
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.6948857050193834,
+          "crop": 0.039516889160769154,
+          "weed": 0.006535832795207376
+        },
+        "mean_iou": 0.24697947565845332,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3464",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.016667629000904596,
+      "recall": 0.002363421010976535,
+      "f1": 0.0041398267104870035,
+      "iou": 0.0020742067835663423,
+      "weed_prevalence": 0.04585801334422658,
+      "predicted_coverage": 0.006502532079008074,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7572763,
+          51091
+        ],
+        [
+          365552,
+          866
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.006701466213807347,
+      "false_negative_rate": 0.9976365789890235,
+      "crop_pixels_predicted_weed": 1636,
+      "crop_to_weed_false_positive_rate": 0.0025109508768375527,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6023933,
+            895548,
+            52827
+          ],
+          [
+            616614,
+            33159,
+            1773
+          ],
+          [
+            291217,
+            74217,
+            984
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7644450180383874,
+          "crop": 0.020451967574388875,
+          "weed": 0.0023371922340612514
+        },
+        "mean_iou": 0.26241139261561247,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3465",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.024282807921309518,
+      "recall": 0.005709946982198659,
+      "f1": 0.00924580261170827,
+      "iou": 0.004644371778212506,
+      "weed_prevalence": 0.057031350121748044,
+      "predicted_coverage": 0.013410557237600923,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7430024,
+          104552
+        ],
+        [
+          453094,
+          2602
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.013876295096100963,
+      "false_negative_rate": 0.9942900530178014,
+      "crop_pixels_predicted_weed": 1753,
+      "crop_to_weed_false_positive_rate": 0.00415423516336121,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6288240,
+            716519,
+            107838
+          ],
+          [
+            399458,
+            20701,
+            1820
+          ],
+          [
+            407134,
+            45536,
+            3026
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.794051006990741,
+          "crop": 0.0174834506441538,
+          "weed": 0.005352398674105074
+        },
+        "mean_iou": 0.2722956187696666,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3466",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.01680444912069743,
+      "recall": 0.0035432334699284696,
+      "f1": 0.005852468584859486,
+      "iou": 0.0029348222699983988,
+      "weed_prevalence": 0.039489394103229526,
+      "predicted_coverage": 0.008326374871844162,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7609329,
+          65412
+        ],
+        [
+          314413,
+          1118
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.008523023773701288,
+      "false_negative_rate": 0.9964567665300715,
+      "crop_pixels_predicted_weed": 13894,
+      "crop_to_weed_false_positive_rate": 0.014224156905943863,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            5586260,
+            1057188,
+            54504
+          ],
+          [
+            741545,
+            220709,
+            14535
+          ],
+          [
+            287451,
+            26835,
+            1245
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.7229581459587925,
+          "crop": 0.10709807590406112,
+          "weed": 0.003237382011077307
+        },
+        "mean_iou": 0.2777645346246436,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3467",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.03529185666614253,
+      "recall": 0.00797615052022665,
+      "f1": 0.01301160738440926,
+      "iou": 0.00654840633833865,
+      "weed_prevalence": 0.03169541662661797,
+      "predicted_coverage": 0.007163335616109189,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7681800,
+          55217
+        ],
+        [
+          251235,
+          2020
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.007136729827529137,
+      "false_negative_rate": 0.9920238494797734,
+      "crop_pixels_predicted_weed": 7507,
+      "crop_to_weed_false_positive_rate": 0.01295170069787704,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6367060,
+            740157,
+            50185
+          ],
+          [
+            476857,
+            94899,
+            7859
+          ],
+          [
+            241433,
+            9605,
+            2217
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8084445150978479,
+          "crop": 0.07138607031714855,
+          "weed": 0.007121770387954989
+        },
+        "mean_iou": 0.2956507852676505,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3468",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.06675860741833577,
+      "recall": 0.028193623757682473,
+      "f1": 0.03964450412229515,
+      "iou": 0.020223119840080444,
+      "weed_prevalence": 0.03695931753011662,
+      "predicted_coverage": 0.015608730215942586,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7578565,
+          116392
+        ],
+        [
+          286989,
+          8326
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.01512575054025643,
+      "false_negative_rate": 0.9718063762423175,
+      "crop_pixels_predicted_weed": 44864,
+      "crop_to_weed_false_positive_rate": 0.038868125260989275,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6340692,
+            125052,
+            74951
+          ],
+          [
+            11996,
+            1096169,
+            46097
+          ],
+          [
+            15050,
+            271116,
+            9149
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9654296659993139,
+          "crop": 0.7070096682855724,
+          "weed": 0.021973614370152966
+        },
+        "mean_iou": 0.5648043162183464,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3469",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.1490819681671371,
+      "recall": 0.03428248338067374,
+      "f1": 0.055745811719840166,
+      "iou": 0.02867208004790339,
+      "weed_prevalence": 0.03740786296136101,
+      "predicted_coverage": 0.008602210287709855,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7632886,
+          58487
+        ],
+        [
+          288652,
+          10247
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.007604233990472182,
+      "false_negative_rate": 0.9657175166193263,
+      "crop_pixels_predicted_weed": 20913,
+      "crop_to_weed_false_positive_rate": 0.01661892028274336,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6255052,
+            138490,
+            39446
+          ],
+          [
+            12057,
+            1224903,
+            21425
+          ],
+          [
+            96631,
+            190944,
+            11324
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9561849287552608,
+          "crop": 0.7714374245427218,
+          "weed": 0.031475665008199684
+        },
+        "mean_iou": 0.5863660061020608,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3470",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.04953881973672428,
+      "recall": 0.011219775361113703,
+      "f1": 0.018295828868516092,
+      "iou": 0.009232371377646046,
+      "weed_prevalence": 0.03085364302992439,
+      "predicted_coverage": 0.006987872252659234,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7690674,
+          53069
+        ],
+        [
+          243763,
+          2766
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.006853145823666927,
+      "false_negative_rate": 0.9887802246388863,
+      "crop_pixels_predicted_weed": 28634,
+      "crop_to_weed_false_positive_rate": 0.029084785084017184,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6643240,
+            90444,
+            25558
+          ],
+          [
+            5530,
+            949685,
+            29286
+          ],
+          [
+            30352,
+            213189,
+            2988
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9776480900127797,
+          "crop": 0.7372563723960396,
+          "weed": 0.009914624070503994
+        },
+        "mean_iou": 0.5749396954931077,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3471",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.08473857248912928,
+      "recall": 0.024530271398747392,
+      "f1": 0.038046713173495866,
+      "iou": 0.019392262511528566,
+      "weed_prevalence": 0.01630582788671024,
+      "predicted_coverage": 0.004720239811610919,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7825464,
+          34520
+        ],
+        [
+          127092,
+          3196
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.004391866446547474,
+      "false_negative_rate": 0.9754697286012526,
+      "crop_pixels_predicted_weed": 11824,
+      "crop_to_weed_false_positive_rate": 0.013458217947098186,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6817237,
+            140586,
+            23590
+          ],
+          [
+            6852,
+            859723,
+            11996
+          ],
+          [
+            15733,
+            111164,
+            3391
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9733350866176718,
+          "crop": 0.760600749698537,
+          "weed": 0.020443227992331527
+        },
+        "mean_iou": 0.5847930214361801,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3472",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.03159609531867605,
+      "recall": 0.045348268174650645,
+      "f1": 0.03724322715093778,
+      "iou": 0.018974957909266028,
+      "weed_prevalence": 0.00690502150615148,
+      "predicted_coverage": 0.009910426078110983,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7858414,
+          76685
+        ],
+        [
+          52671,
+          2502
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.009664025615811473,
+      "false_negative_rate": 0.9546517318253493,
+      "crop_pixels_predicted_weed": 42964,
+      "crop_to_weed_false_positive_rate": 0.044139795882724,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6757478,
+            168827,
+            35432
+          ],
+          [
+            4079,
+            925649,
+            43634
+          ],
+          [
+            12608,
+            39881,
+            2684
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9683386965309073,
+          "crop": 0.7830746064107879,
+          "weed": 0.01999418946803835
+        },
+        "mean_iou": 0.5904691641365779,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3473",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.014586523106303815,
+      "recall": 0.011570809173065872,
+      "f1": 0.01290482328694297,
+      "iou": 0.006494315641331994,
+      "weed_prevalence": 0.009583153114186851,
+      "predicted_coverage": 0.0076018688725490195,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7853845,
+          59855
+        ],
+        [
+          75686,
+          886
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.00756346588826971,
+      "false_negative_rate": 0.9884291908269341,
+      "crop_pixels_predicted_weed": 16708,
+      "crop_to_weed_false_positive_rate": 0.016196325679144467,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6683591,
+            154346,
+            44171
+          ],
+          [
+            5145,
+            1009085,
+            17362
+          ],
+          [
+            16354,
+            59283,
+            935
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9681302831983338,
+          "crop": 0.8103661920253513,
+          "weed": 0.0067702110712863405
+        },
+        "mean_iou": 0.5950888954316572,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3474",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.07410787029493238,
+      "recall": 0.006944741358774989,
+      "f1": 0.012699405518154174,
+      "iou": 0.006390279132113541,
+      "weed_prevalence": 0.0409800817794438,
+      "predicted_coverage": 0.0038402947984749456,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7634419,
+          28411
+        ],
+        [
+          325168,
+          2274
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.003707638039732057,
+      "false_negative_rate": 0.993055258641225,
+      "crop_pixels_predicted_weed": 7040,
+      "crop_to_weed_false_positive_rate": 0.008277435170869072,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6584624,
+            205230,
+            22471
+          ],
+          [
+            591,
+            842728,
+            7186
+          ],
+          [
+            21357,
+            303663,
+            2422
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.963471023179788,
+          "crop": 0.6199273501947186,
+          "weed": 0.006782432882758003
+        },
+        "mean_iou": 0.5300602687524215,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3475",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.16747252747252747,
+      "recall": 0.011546813785771985,
+      "f1": 0.02160408004370541,
+      "iou": 0.010919998280315231,
+      "weed_prevalence": 0.10736793440824043,
+      "predicted_coverage": 0.0074027517461232855,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          7083129,
+          49244
+        ],
+        [
+          847993,
+          9906
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.006904293984624752,
+      "false_negative_rate": 0.9884531862142281,
+      "crop_pixels_predicted_weed": 30008,
+      "crop_to_weed_false_positive_rate": 0.034887992894047835,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            6069465,
+            182307,
+            20477
+          ],
+          [
+            3806,
+            825885,
+            30433
+          ],
+          [
+            56746,
+            790664,
+            10489
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9584171364298357,
+          "crop": 0.45054129764142065,
+          "weed": 0.01154147901264182
+        },
+        "mean_iou": 0.4734999710279661,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    {
+      "source": "carrotweed",
+      "id": "IMG_3476",
+      "field_group": "negotino-carrots-entire-collection",
+      "precision": 0.09737523558524738,
+      "recall": 0.006203740401529898,
+      "f1": 0.011664349398198496,
+      "iou": 0.005866388501693914,
+      "weed_prevalence": 0.12820364563308984,
+      "predicted_coverage": 0.008167807053376906,
+      "valid_pixels": 7990272,
+      "confusion_matrix": [
+        [
+          6906982,
+          58908
+        ],
+        [
+          1018027,
+          6355
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.00845663655326168,
+      "false_negative_rate": 0.9937962595984701,
+      "crop_pixels_predicted_weed": 5311,
+      "crop_to_weed_false_positive_rate": 0.005082700348448728,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            4218164,
+            1646494,
+            56315
+          ],
+          [
+            825822,
+            213461,
+            5634
+          ],
+          [
+            728299,
+            289360,
+            6723
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.5642957800932001,
+          "crop": 0.0716126800750544,
+          "weed": 0.006188721485440442
+        },
+        "mean_iou": 0.214032393884565,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    }
+  ],
+  "macro_field_weed_f1": 0.014657709347890924,
+  "macro_field_crop_false_positive_rate": 0.013722005129154814,
+  "seconds": 62.75861820811406,
+  "threshold": 0.5,
+  "scope": "full native images",
+  "interval": "Not estimated: too few independent fields; images/pixels are not farm replicates.",
+  "checkpoint_sha256": "5381b6407bce8239ef9221cbc96b5f4405b4451a0f87a54c5b1f3790dae5c404",
+  "checkpoint_epoch": 29,
+  "device": "mps",
+  "manifest_sha256": "4f63f4be688bc3255289b19a05651ca9262c0a74a92fe12c80ef754e0cfd33f7",
+  "split": "test"
+}

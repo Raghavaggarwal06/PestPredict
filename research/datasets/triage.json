@@ -1,0 +1,605 @@
+{
+  "M001": {
+    "name": "Horseradish-Weed",
+    "category": "B",
+    "modality": "ground RGB",
+    "annotation_type": "YOLO detection; mixed boxes/polygons reported",
+    "crop_species": "horseradish",
+    "total_images_scenes": "approximately2696",
+    "decision_notes": "Three reported Illinois sites. Mixed boxes and polygons require annotation-completeness and field-split verification before dense adaptation; boxes must never be rasterized as masks."
+  },
+  "M002": {
+    "name": "USU-Corn-WeedDB",
+    "category": "D",
+    "modality": "UAV RGB",
+    "annotation_type": "bounding boxes",
+    "crop_species": "forage corn",
+    "total_images_scenes": "8800 tiles;800 box-labeled",
+    "decision_notes": "Utah,one field,2025-06-27;3 weeds;0.48cm/px;2.395GB CC BY4.0. Not dense truth."
+  },
+  "M003": {
+    "name": "Weed Phenological Dataset / TaxonomicalLoss",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "none verified",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Five weed species; classification data and reused benchmarks are not dense crop/weed truth."
+  },
+  "M004": {
+    "name": "Weed-crop robotic control dataset",
+    "category": "D",
+    "modality": "RGB",
+    "annotation_type": "YOLO annotations",
+    "crop_species": "corn;soybean;black bean;canola;lentil;field pea;flax;sugar beet",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Five weeds,eight crops; annotation format alone does not establish dense masks."
+  },
+  "M005": {
+    "name": "CWD30 / CWD30-S",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "classification;segmentation extension announced",
+    "crop_species": "10 crop species",
+    "total_images_scenes": "219770 classification images",
+    "decision_notes": "20 weed classes; CWD30-S listed prospectively, payload availability not verified."
+  },
+  "M006": {
+    "name": "MH-Weed16",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "boxes and derived classification crops",
+    "crop_species": "unknown",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Open-labeling workflow and cropped-species export; no verified dense masks."
+  },
+  "M007": {
+    "name": "WeedStemDetection",
+    "category": "E",
+    "modality": "RGB",
+    "annotation_type": "stem detection;dense labels unknown",
+    "crop_species": "unknown",
+    "total_images_scenes": "unknown",
+    "decision_notes": "ModelScope page is a JavaScript shell; payload/rights not verified."
+  },
+  "M008": {
+    "name": "WeedsGalore",
+    "category": "A",
+    "modality": "UAV RGB+RE+NIR",
+    "annotation_type": "expert dense species masks",
+    "crop_species": "maize",
+    "total_images_scenes": "156 labeled scenes",
+    "decision_notes": "Verified original104/26/26 spatial split;one Potsdam field,4dates;uint16."
+  },
+  "M009": {
+    "name": "Ronay hyperspectral/RGB weeds",
+    "category": "B",
+    "modality": "proximal RGB+HSI",
+    "annotation_type": "labeled species;dense semantics require payload audit",
+    "crop_species": "unknown",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Early growth time series; repository CC BY4.0; separate HSI experiment only after band/label verification."
+  },
+  "M010": {
+    "name": "Moving Fields Weed Dataset (MFWD)",
+    "category": "B",
+    "modality": "indoor phenotyping RGB",
+    "annotation_type": "species classification + selected segmentation masks",
+    "crop_species": "no crop pixels verified",
+    "total_images_scenes": "94321 images;5000+ individual plants",
+    "decision_notes": "28weed species;trays in automated facility,not maize-field imagery; representation-only candidate."
+  },
+  "M011": {
+    "name": "WeedCube",
+    "category": "E",
+    "modality": "proximal HSI",
+    "annotation_type": "classification",
+    "crop_species": "various crops",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Repository returned202 no usable metadata; no verified RGB dense supervision."
+  },
+  "M012": {
+    "name": "CottonWeedDet3",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "bounding boxes",
+    "crop_species": "cotton context",
+    "total_images_scenes": "848 survey-reported",
+    "decision_notes": "Three weed classes; classification/detection is not dense segmentation."
+  },
+  "M013": {
+    "name": "PhenoBench",
+    "category": "A",
+    "modality": "UAV RGB",
+    "annotation_type": "dense semantics + plant/leaf instances",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "2872 total;1407 train;772 val;693 hidden-label test",
+    "decision_notes": "One labeled2020field;new2021field only hidden test; partial IDs ignored; CC BY-SA4.0. Archivev1.1 READMECCBY-NC-SA4.0 conflictswithcurrenthomepageBY-SA4.0;applystricternoncommercialtermspendingclarification."
+  },
+  "M014": {
+    "name": "Maize-Weed Image Dataset (Olaniyi)",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "LabelImg boxes in JSON/XML/TXT",
+    "crop_species": "maize",
+    "total_images_scenes": "36374 raw+500 annotated=36874 stored",
+    "decision_notes": "18 Nigerian farm locations,not18 verified labeled fields; crops/weed boxes,not masks."
+  },
+  "M015": {
+    "name": "WE3DS",
+    "category": "B",
+    "modality": "ground stereo RGB-D",
+    "annotation_type": "expert dense species masks",
+    "crop_species": "seven crop species;verify ontology",
+    "total_images_scenes": "2568",
+    "decision_notes": "18plant categories including10weeds; CC BY4.0;10.780GB archive; field identities require audit."
+  },
+  "M016": {
+    "name": "RumexWeeds",
+    "category": "B",
+    "modality": "ground robot RGB",
+    "annotation_type": "boxes;340 human segmented box crops from100images;additional generated masks",
+    "crop_species": "grassland",
+    "total_images_scenes": "5510 frames",
+    "decision_notes": "Three farms,5collection sessions. Use manual masks only; outside annotated crops not guaranteed dense negatives."
+  },
+  "M017": {
+    "name": "CropAndWeed",
+    "category": "B",
+    "modality": "ground RGB",
+    "annotation_type": "dense labelIds + boxes + stem points",
+    "crop_species": "multiple crop species",
+    "total_images_scenes": "43814 total;8034 annotated",
+    "decision_notes": "Noncommercial; session IDs available; fallback vegetation ambiguous, must ignore; do not use generated boxes as masks."
+  },
+  "M018": {
+    "name": "CottonWeedDet12",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "9370 bounding boxes",
+    "crop_species": "cotton context",
+    "total_images_scenes": "5648",
+    "decision_notes": "12weed classes; US field photographyJune-Sept2021;not pixel truth."
+  },
+  "M019": {
+    "name": "Agricultural plant HSI / HSI-Dataset-API",
+    "category": "E",
+    "modality": "HSI",
+    "annotation_type": "unknown",
+    "crop_species": "unknown",
+    "total_images_scenes": "385 survey-reported",
+    "decision_notes": "Survey paper link duplicates sorghum preprint incorrectly; API metadata insufficient; do not infer RGB."
+  },
+  "M020": {
+    "name": "SorghumWeedDataset_Segmentation",
+    "category": "B",
+    "modality": "ground RGB",
+    "annotation_type": "VIA pixel polygons;COCO/JSON/CSV",
+    "crop_species": "sorghum",
+    "total_images_scenes": "252 images;5555 plant instances",
+    "decision_notes": "SRM farmIndia April-May2023;6000x4000; CC BY4.0; rasterize verified polygons only; inspect exhaustive background/ignore scope."
+  },
+  "M021": {
+    "name": "IndianPotatoWeeds",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "classification;dense masks unverified",
+    "crop_species": "potato",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Kaggle landing metadata only; no verified pixel segmentation payload."
+  },
+  "M022": {
+    "name": "ImageWeeds / multi-format open-source",
+    "category": "D",
+    "modality": "aerial+greenhouse RGB",
+    "annotation_type": "classification/detection;dense masks unverified",
+    "crop_species": "multiple crops",
+    "total_images_scenes": "unknown",
+    "decision_notes": "CC BY4.0 repository; crop-specific WeedAI mirrors; multi-format does not imply pixel masks."
+  },
+  "M023": {
+    "name": "CoFly-WeedDB",
+    "category": "C",
+    "modality": "UAV RGB",
+    "annotation_type": "expert weed species vs nonweed",
+    "crop_species": "cotton",
+    "total_images_scenes": "366 images;201 masks",
+    "decision_notes": "One Greek field2019;3weeds;nonweed includescrop+soil;previously inspected legacy diagnostic,not new blind test."
+  },
+  "M024": {
+    "name": "TobSet",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "crop/weed identification",
+    "crop_species": "tobacco",
+    "total_images_scenes": "8000",
+    "decision_notes": "7000tobacco1000weed images;SwabiPakistan640x480;not verified dense masks."
+  },
+  "M025": {
+    "name": "RoboWeedMap / monocot-dicot weeds",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "object detection",
+    "crop_species": "unknown",
+    "total_images_scenes": "1147 survey-reported",
+    "decision_notes": "WeedAI metadata API denied; paper detection task; do not invent masks."
+  },
+  "M026": {
+    "name": "Weed25",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "none verified",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Baidu public share/login accessibility not payload verified;25weed classes."
+  },
+  "M027": {
+    "name": "CottonWeedID15",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "cotton context",
+    "total_images_scenes": "unknown",
+    "decision_notes": "15weed classes; no dense crop/weed/background labels."
+  },
+  "M028": {
+    "name": "Eden Library",
+    "category": "E",
+    "modality": "UAV+ground multi-sensor",
+    "annotation_type": "collection;task varies",
+    "crop_species": "multiple",
+    "total_images_scenes": "unknown",
+    "decision_notes": "TLS verification failed; catalog access/license terms not verified; no purchase or account action."
+  },
+  "M029": {
+    "name": "MMDWWF",
+    "category": "D",
+    "modality": "ground RGB+depth,multiple views",
+    "annotation_type": "VOC-style detection annotations",
+    "crop_species": "wheat",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Research-only author terms; multi-view correlation; no verified dense masks."
+  },
+  "M030": {
+    "name": "AIWeeds",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "multilabel image classification",
+    "crop_species": "flax context",
+    "total_images_scenes": "approximately10000",
+    "decision_notes": "20locations includingND,California,China are not pixel-labeled field groups; no dense labels."
+  },
+  "M031": {
+    "name": "LincolnBeet",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "COCO/XML/Darknet boxes",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "4402",
+    "decision_notes": "1920x1080;crowded object detection benchmark,not segmentation."
+  },
+  "M032": {
+    "name": "TerraByte lab and field plant images",
+    "category": "D",
+    "modality": "lab+ground RGB",
+    "annotation_type": "classification/phenotyping;pixel labels unverified",
+    "crop_species": "multiple",
+    "total_images_scenes": "14000 published,survey;1.74million collected not verifiedreleased",
+    "decision_notes": "Do not count millions of collected images as independent labeled fields."
+  },
+  "M033": {
+    "name": "Fawakherji RGBN sunflower/synthesis data",
+    "category": "E",
+    "modality": "RGB+NIR;synthetic+real",
+    "annotation_type": "crop/weed segmentation claimed",
+    "crop_species": "sunflower",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Survey download URL404; current payload/license not verified; synthetic not independent real test."
+  },
+  "M034": {
+    "name": "AgBotSamples",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "bounding boxes",
+    "crop_species": "corn;soybean",
+    "total_images_scenes": "462 survey-reported",
+    "decision_notes": "Purdue source relevant weeds but boxes cannot supply dense treatment masks."
+  },
+  "M035": {
+    "name": "PWFID Southern-Pea",
+    "category": "E",
+    "modality": "ground RGB",
+    "annotation_type": "100 GIMP dense color masks + vegetation masks",
+    "crop_species": "southern pea/cowpea",
+    "total_images_scenes": "150 total;100 masks",
+    "decision_notes": "KeralaIndia2020;1296x972;redweed,greencrop,blackbackground; no data license found, do not train yet."
+  },
+  "M036": {
+    "name": "Sudars Food Crops and Weeds",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "object detection",
+    "crop_species": "six crop species",
+    "total_images_scenes": "1118 literature-reported",
+    "decision_notes": "No dataset link in survey;paper403;published task boxes,not verified segmentation."
+  },
+  "M037": {
+    "name": "Open Plant Phenotyping Database (OPPD)",
+    "category": "D",
+    "modality": "ground/lab RGB",
+    "annotation_type": "plant recognition/phenotyping",
+    "crop_species": "multiple",
+    "total_images_scenes": "7590 images;47species",
+    "decision_notes": "CC BY-NC-SA4.0;315038plant objects are not independent fields."
+  },
+  "M038": {
+    "name": "LCAS Crop versus Weed / CA17 and ON17",
+    "category": "C",
+    "modality": "ground cart RGB+registered NIR",
+    "annotation_type": "pixel-precision masks and separate partial masks",
+    "crop_species": "carrot;onion",
+    "total_images_scenes": "20carrot+20onion",
+    "decision_notes": "Two Lincolnshire fields;April/June2017;CC BY-NC-SA3.0;0.4mm/px;alignment parallax; validation only."
+  },
+  "M039": {
+    "name": "DeepWeeds",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "pastoral context",
+    "total_images_scenes": "17509",
+    "decision_notes": "Eight Australian weed species+negatives;CC BY4.0;not dense truth; WeedAI mirror duplicate."
+  },
+  "M040": {
+    "name": "WeedMap",
+    "category": "B",
+    "modality": "UAV RedEdge RGB+NIR+RE;Sequoia lacksblue",
+    "annotation_type": "dense background/crop/weed masks",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "557 valid local RGBtiles;18746 survey image count not independentRGBscenes",
+    "decision_notes": "Five RGBmaps overlap inone Rheinbach component;known mask/indexbugs corrected;ETH noncommercial data terms."
+  },
+  "M041": {
+    "name": "Weed leaf-counting",
+    "category": "D",
+    "modality": "handheld RGB",
+    "annotation_type": "leaf counts",
+    "crop_species": "none verified",
+    "total_images_scenes": "9372",
+    "decision_notes": "Denmark,Nokia/Samsung;BY-SA statedversion unknown;survey paper link incorrectly points to DeepWeeds."
+  },
+  "M042": {
+    "name": "Sugar Beets2016",
+    "category": "B",
+    "modality": "ground robot RGB+NIR;other sensors",
+    "annotation_type": "dense plant labels on selected frames",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "rawapproximately5TB;annotation count not payload verified",
+    "decision_notes": "BonnKleinAltendorf;license/sensor subset verify beforeuse;never downloadall5TB."
+  },
+  "M043": {
+    "name": "Soybean ConvNets SLIC segments",
+    "category": "D",
+    "modality": "UAV RGB",
+    "annotation_type": "15336 classified SLIC segment crops",
+    "crop_species": "soybean",
+    "total_images_scenes": "400 source images;15336 segments",
+    "decision_notes": "CC BY-NC3.0;no verified full-frame dense masks; do not classify whole source scenes using crop labels."
+  },
+  "M044": {
+    "name": "Plant Seedlings",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "species classification;generated plant segments",
+    "crop_species": "multiple",
+    "total_images_scenes": "approximately960uniqueplants",
+    "decision_notes": "12species,10px/mm; repeated growth stages are not independent fields."
+  },
+  "M045": {
+    "name": "Carrot-Weed",
+    "category": "C",
+    "modality": "ground RGB",
+    "annotation_type": "corrected vegetation masks + weed/crop IDs",
+    "crop_species": "carrot",
+    "total_images_scenes": "39",
+    "decision_notes": "NegotinoMacedonia;phone10MP,3264x2448;0soil1weed2crop verifiedpaper;noncommercial;entirecollection fresh test."
+  },
+  "M046": {
+    "name": "CWFID",
+    "category": "B",
+    "modality": "ground R-NIR-R false-color",
+    "annotation_type": "dense crop/weed + YAML plant polygons",
+    "crop_species": "carrot",
+    "total_images_scenes": "60",
+    "decision_notes": "Not genuineRGB: R==B allpixels inspected;author termsnoncommercial;excludedcurrentRGBexperiment."
+  },
+  "M047": {
+    "name": "Amsinckia in chickpeas",
+    "category": "E",
+    "modality": "unknown",
+    "annotation_type": "unknown",
+    "crop_species": "chickpea",
+    "total_images_scenes": "unknown",
+    "decision_notes": "WeedAI shell;public listing confirmed but metadata endpoint403; no verified mask payload."
+  },
+  "M048": {
+    "name": "Brownlow Hill Fireweed",
+    "category": "E",
+    "modality": "unknown",
+    "annotation_type": "unknown",
+    "crop_species": "unknown",
+    "total_images_scenes": "unknown",
+    "decision_notes": "WeedAI shell;metadata endpoint403; no verified segmentation labels."
+  },
+  "M049": {
+    "name": "RadishWheatDataset",
+    "category": "E",
+    "modality": "unknown",
+    "annotation_type": "unknown",
+    "crop_species": "wheat",
+    "total_images_scenes": "unknown",
+    "decision_notes": "WeedAI shell;view-angle variants are not independent fields; payload/ontology unverified."
+  },
+  "M050": {
+    "name": "Emerging ryegrass seedlings in fallow soil",
+    "category": "E",
+    "modality": "unknown",
+    "annotation_type": "unknown",
+    "crop_species": "fallow",
+    "total_images_scenes": "unknown",
+    "decision_notes": "WeedAI shell;not crop/weed separation by name; payload unavailableinthisaudit."
+  },
+  "M051": {
+    "name": "Coleman2021 aggregate collection",
+    "category": "E",
+    "modality": "varies",
+    "annotation_type": "varies",
+    "crop_species": "varies",
+    "total_images_scenes": "10 claimedhistoricalmembers;41 currentlistmembers",
+    "decision_notes": "Aggregate,not one dataset/field. All41 currentmembers listed separately;historicalten cannot be reconstructed confidently."
+  },
+  "M052": {
+    "name": "Wild carrot flowers in canola",
+    "category": "E",
+    "modality": "unknown",
+    "annotation_type": "unknown",
+    "crop_species": "canola",
+    "total_images_scenes": "unknown",
+    "decision_notes": "WeedAI listing confirmed;metadata403;flowers alone do not establish exhaustive weed masks."
+  },
+  "M053": {
+    "name": "PSA2021 OpenCV / BenchBot",
+    "category": "D",
+    "modality": "ground greenhouse RGB-D",
+    "annotation_type": "phenotyping project;weed masks not verified",
+    "crop_species": "potted plants",
+    "total_images_scenes": "unknown",
+    "decision_notes": "GitHub master exists;main404 not project disappearance; survey WeedAI mirror separately listed."
+  },
+  "O001": {
+    "name": "Xu UAV soybean instances",
+    "category": "E",
+    "modality": "UAV RGB",
+    "annotation_type": "instance segmentation claimed",
+    "crop_species": "soybean",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Survey lists unavailable;paper403;no independently verified public dataset/license."
+  },
+  "O002": {
+    "name": "Yu soybean DeepLabv3+",
+    "category": "E",
+    "modality": "RGB",
+    "annotation_type": "segmentation claimed",
+    "crop_species": "soybean",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Survey unavailable supplement;no verified public data grant/download."
+  },
+  "O003": {
+    "name": "Genze motion-blurred sorghum UAV",
+    "category": "E",
+    "modality": "UAV RGB",
+    "annotation_type": "segmentation claimed",
+    "crop_species": "sorghum",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Survey unavailable supplement;distinct from indoorMFWD;no verified payload."
+  },
+  "O004": {
+    "name": "Gao Convolvulus in sugar beet",
+    "category": "E",
+    "modality": "RGB",
+    "annotation_type": "weed detection/segmentation claimed",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "unknown",
+    "decision_notes": "No verified downloadable licensed dataset in supplied reference."
+  },
+  "O005": {
+    "name": "Weed25 duplicate supplement",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "none verified",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Duplicate ofM026;not another dataset or field."
+  },
+  "O006": {
+    "name": "Fan cotton seedling Faster-RCNN",
+    "category": "E",
+    "modality": "RGB",
+    "annotation_type": "object detection",
+    "crop_species": "cotton",
+    "total_images_scenes": "unknown",
+    "decision_notes": "No verified downloadable licensed payload;boxesnot dense masks."
+  },
+  "O007": {
+    "name": "Ladybird Brassica",
+    "category": "E",
+    "modality": "ground robot multimodal",
+    "annotation_type": "phenotyping/annotations scope unknown",
+    "crop_species": "Brassica",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Availability/license unresolved in supplied reference;no payloadverified."
+  },
+  "O008": {
+    "name": "Early Crop Weed / Espejo-Garcia",
+    "category": "D",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "tomato;cotton",
+    "total_images_scenes": "approximately508 literature-reported",
+    "decision_notes": "CandidateauthorrepositoryAUAgroup/early-crop-weed;no pixel truth verified."
+  },
+  "O009": {
+    "name": "Champ crop/weed plant instances",
+    "category": "E",
+    "modality": "ground RGB",
+    "annotation_type": "expert instance segmentation claimed",
+    "crop_species": "unknown",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Potentialvaluablepolygons;download/license not verified;sourcepaper403."
+  },
+  "O010": {
+    "name": "European Russia weed occurrence database",
+    "category": "D",
+    "modality": "not field image segmentation",
+    "annotation_type": "biodiversity occurrence records",
+    "crop_species": "none",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Occurrence observations not dense crop/weed images;no use."
+  },
+  "O011": {
+    "name": "Vo weed classification explanations",
+    "category": "E",
+    "modality": "ground RGB",
+    "annotation_type": "image classification",
+    "crop_species": "unknown",
+    "total_images_scenes": "unknown",
+    "decision_notes": "Paper download timed out;no dataset/license verified;not dense labels."
+  },
+  "O012": {
+    "name": "Lottes joint stem/classification",
+    "category": "E",
+    "modality": "ground RGB/multispectral",
+    "annotation_type": "stem points + classification",
+    "crop_species": "sugar beet context",
+    "total_images_scenes": "unknown",
+    "decision_notes": "May shareBonncampaigns;download/license/pixeltruth not verified;do not countindependentfield."
+  },
+  "O013": {
+    "name": "weedNet",
+    "category": "E",
+    "modality": "UAV multispectral",
+    "annotation_type": "dense labels claimed",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "unknown",
+    "decision_notes": "PotentialoverlapwithWeedMap;no independentlyverifiednewRGBfield orlicense."
+  },
+  "O014": {
+    "name": "Synthetic SugarBeet Weeds",
+    "category": "E",
+    "modality": "synthetic RGB",
+    "annotation_type": "rendered masks",
+    "crop_species": "sugar beet",
+    "total_images_scenes": "8518 literature-reported",
+    "decision_notes": "Syntheticaugmentationcouldbeusefulafterrightsverification;cannotprovide realindependenttest."
+  }
+}

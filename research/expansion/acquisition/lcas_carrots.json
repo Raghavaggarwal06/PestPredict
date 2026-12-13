@@ -1,0 +1,17 @@
+{
+  "source": "lcas_carrots",
+  "url": "https://lcas.lincoln.ac.uk/owncloud/index.php/s/RYni5xngnEZEFkR/download",
+  "file": "LCAS-Carrots2017.zip",
+  "size": 272259428,
+  "algorithm": "sha256",
+  "digest": "717a7b585539f609b7b4a0722f2ea211935427167668be690297dda95793a99a",
+  "publisher_checksum": false,
+  "sha256": "717a7b585539f609b7b4a0722f2ea211935427167668be690297dda95793a99a",
+  "selected_members": [],
+  "seconds": 0.4122248748317361,
+  "crc_verified": true,
+  "archive_preserved": true,
+  "archive_already_complete_on_entry": true,
+  "bytes_downloaded_this_invocation": 0,
+  "duration_scope": "Verification/extraction of already-complete cached archive; earlier curl download excluded"
+}
