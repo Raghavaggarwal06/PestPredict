@@ -1,0 +1,48 @@
+{
+  "protocol_sha256": "060064235237f50ace97a95cfbe4a8091f24dbbaab233d0d43b12fd42f61cefc",
+  "manifest_sha256": "4f63f4be688bc3255289b19a05651ca9262c0a74a92fe12c80ef754e0cfd33f7",
+  "models": {
+    "A": {
+      "path": "results/multidata_B_v1/best.pt",
+      "sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38"
+    },
+    "B": {
+      "path": "results/expansion_B_v1/best.pt",
+      "sha256": "2f329426f75911da6526528b9a6988cc14ea2eeb14568a3bdcf56747e146b956"
+    },
+    "C": {
+      "path": "results/expansion_C_v1/best.pt",
+      "sha256": "4970e7553696e2e1baac5f882973a2911266e2a6695c2ac761b3e88718c84768"
+    },
+    "D": {
+      "path": "results/expansion_D_v1/best.pt",
+      "sha256": "5381b6407bce8239ef9221cbc96b5f4405b4451a0f87a54c5b1f3790dae5c404"
+    }
+  },
+  "validation": {
+    "A": {
+      "weed_f1": 0.3281361416836015,
+      "crop_fp": 0.22010437282343442
+    },
+    "B": {
+      "weed_f1": 0.2502998609316465,
+      "crop_fp": 0.501634482023375
+    },
+    "C": {
+      "weed_f1": 0.4950575137467317,
+      "crop_fp": 0.40999451077506854
+    },
+    "D": {
+      "weed_f1": 0.42994726295696684,
+      "crop_fp": 0.21993771398301723
+    }
+  },
+  "eligible_candidates": [
+    "D"
+  ],
+  "validation_selected_candidate": "D",
+  "descriptive_best_validation": "C",
+  "test_used_for_selection": false,
+  "deployment_eligible": false,
+  "reason": "Fresh independent aerial test fields and clearcommercial/modelrights missing;numeric comparison cannot authorize deployment."
+}

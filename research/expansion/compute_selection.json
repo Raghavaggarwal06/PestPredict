@@ -1,0 +1,23 @@
+{
+  "local_platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+  "ssh_gilbreth_host_configured": true,
+  "modal_cli_installed": true,
+  "slurm_cli_installed": false,
+  "external_compute_used": false,
+  "paid_compute_cost_usd": 0,
+  "free_disk_gib": 364.22,
+  "selection": "Measured local MPS fits; no remote account, paid service or private transfer required.",
+  "gilbreth_readonly_probe": {
+    "returncode": 255,
+    "authenticated_access_confirmed": false,
+    "note": "Read-only availability probe; no jobs or billed operations. Account details omitted."
+  },
+  "modal_profile_probe": {
+    "returncode": 0,
+    "note": "Local profile listing works;remoteauthentication and GPU access not tested;nojobs/billing.",
+    "profile_cli_readable": true,
+    "remote_authentication_confirmed": false
+  },
+  "cpu_brand": "Apple M3 Pro",
+  "physical_memory_bytes": 19327352832
+}

@@ -1,0 +1,22 @@
+{
+  "models": [
+    "A0_original",
+    "A",
+    "A2_previous_combined",
+    "B",
+    "C",
+    "D"
+  ],
+  "validation_selected_research_candidate": "D",
+  "fresh_ground_f1_delta_pp": -9.096198911863333,
+  "legacy_aerial_f1_delta_pp": 0.41761908618438565,
+  "deployment_promoted": false,
+  "fresh_aerial_fields": 0,
+  "fresh_ground_test_components": 1,
+  "independent_validation_fields": 2,
+  "independent_training_site_groups": 2,
+  "training_images": 961,
+  "training_patches": 7699,
+  "paid_compute_usd": 0,
+  "local_comparisons": 6
+}

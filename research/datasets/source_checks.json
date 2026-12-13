@@ -1,0 +1,402 @@
+[
+  {
+    "entry_id": "M001",
+    "url": "https://data.mendeley.com/datasets/fcf7brsfm6/1",
+    "status": "cached",
+    "sha256": "66193d5869285f92c27767dee55c2f778045c924f4c575fe3d87c90afde92d15"
+  },
+  {
+    "entry_id": "M002",
+    "url": "https://zenodo.org/records/20044178",
+    "status": "cached",
+    "sha256": "25e176ca29b1614a467c506e3805d5fdcb93e1c61853f1c6ab44c70bdd0d7c77"
+  },
+  {
+    "entry_id": "M003",
+    "url": "https://api.github.com/repos/etiennelord/TaxonomicalLoss/readme",
+    "status": "cached",
+    "sha256": "b4c4ec87111e63ae57008e141a6bc9838db2d9669a1f895f9f9b40acfbbf57be"
+  },
+  {
+    "entry_id": "M004",
+    "url": "https://data.mendeley.com/datasets/mthv4ppwyw/2",
+    "status": "cached",
+    "sha256": "db305e22b68428a4aa7634c00a2cd283c7b7cfbc4f335b8fe809e326e4397a08"
+  },
+  {
+    "entry_id": "M005",
+    "url": "https://cwd-30.github.io/cwd-30/",
+    "status": "cached",
+    "sha256": "6e8633d621a0968c88156b6db30c1d97e265a30e94d3e1a32b8b880078e283c0"
+  },
+  {
+    "entry_id": "M006",
+    "url": "https://api.github.com/repos/SPS-Dataset/MH-Weed16/readme",
+    "status": "cached",
+    "sha256": "23bd4c7d68adbb14af7d2c8f351e39c81341d4baed86241a8241139c6163be07"
+  },
+  {
+    "entry_id": "M007",
+    "url": "https://modelscope.cn/datasets/JinzheAI/WeedStemDetection",
+    "status": "cached",
+    "sha256": "fbd383499f4a0b815180a1bc956ddb50b81d6f262096be1795253d2519d9ff05"
+  },
+  {
+    "entry_id": "M008",
+    "url": "https://api.github.com/repos/GFZ/weedsgalore/readme",
+    "status": "cached",
+    "sha256": "bd1deebadb6c8d3976ad7c8610ac1db3ec5f641d1a9d80ea706f25d17bfc0951"
+  },
+  {
+    "entry_id": "M009",
+    "url": "https://data.mendeley.com/datasets/6wm4kzf9y6/1",
+    "status": "cached",
+    "sha256": "dd1b2f82940dce20c4e86c9483e8278c434142469cda66704e04037232b77901"
+  },
+  {
+    "entry_id": "M010",
+    "url": "https://api.github.com/repos/grimmlab/MFWD/readme",
+    "status": "cached",
+    "sha256": "ef97d2b3016689ae39d09eb53f6a750ffee5534610a28c8a156419210c6c0cb3"
+  },
+  {
+    "entry_id": "M011",
+    "url": "https://agdatacommons.nal.usda.gov/articles/media/Proximal_Hyperspectral_Image_Dataset_of_Various_Crops_and_Weeds_for_Classification_via_Machine_Learning_and_Deep_Learning_Techniques/25306255/1",
+    "status": "cached",
+    "sha256": "51304f7840f7c4f79982dedcc82b43c08f3a192d0429fa08fb2ce02208676eab"
+  },
+  {
+    "entry_id": "M012",
+    "url": "https://www.kaggle.com/datasets/yuzhenlu/cottonweeddet3",
+    "status": "cached",
+    "sha256": "407d988cbb6fe5f391c67d1f0fbcf589aca34940d73e345335edc6b14640203c"
+  },
+  {
+    "entry_id": "M013",
+    "url": "https://www.phenobench.org/dataset.html",
+    "status": "cached",
+    "sha256": "fb9ea7cc47ccd8ca9523d14a68d6aac24a92baae91817bf8ad8b64247c8ca6ab"
+  },
+  {
+    "entry_id": "M014",
+    "url": "https://data.mendeley.com/datasets/jjbfcckrsp/2",
+    "status": "cached",
+    "sha256": "bcf15a17dfc4a57419951537620e7b842613342f1f906b406c345a04441e4d79"
+  },
+  {
+    "entry_id": "M015",
+    "url": "https://zenodo.org/record/7457983",
+    "status": "cached",
+    "sha256": "4161d3961a5d6fabccd769abe8a9e088663ab8888a29dcc5cea9822f1c33257e"
+  },
+  {
+    "entry_id": "M016",
+    "url": "https://dtu-pas.github.io/RumexWeeds/",
+    "status": "cached",
+    "sha256": "d9425119c5c45b2e1b19ec5d989d60f56c399ae9247a0ecbc814418304c37a72"
+  },
+  {
+    "entry_id": "M017",
+    "url": "https://api.github.com/repos/cropandweed/cropandweed-dataset/readme",
+    "status": "cached",
+    "sha256": "6fe42903276e01b5d343f71b97216b24eb4e1587d507b8468b71b8372a6d07a6"
+  },
+  {
+    "entry_id": "M018",
+    "url": "https://doi.org/10.5281/zenodo.7535814",
+    "status": "cached",
+    "sha256": "79e574e71377d7fa072711da82c18548abe66fb321e05fc21b60ae200ca2be53"
+  },
+  {
+    "entry_id": "M019",
+    "url": "https://pypi.org/project/HSI-Dataset-API/",
+    "status": "cached",
+    "sha256": "07560c9ab54c5db7d5867f8d8c320ac95141c398f99a9e029b3de2d93aec28b7"
+  },
+  {
+    "entry_id": "M020",
+    "url": "https://data.mendeley.com/datasets/y9bmtf4xmr/1",
+    "status": "cached",
+    "sha256": "6aae2491359790a20d60906004b21b44df554db0631c70cb49243993b1372733"
+  },
+  {
+    "entry_id": "M021",
+    "url": "https://www.kaggle.com/datasets/rajni88/indianpotatoweed-dataset",
+    "status": "cached",
+    "sha256": "4ebc841ccc4122314b44e9eec24e787299eec4ea4e3b53836271a5e75bb35e8f"
+  },
+  {
+    "entry_id": "M022",
+    "url": "https://data.mendeley.com/datasets/8kjcztbjz2/2",
+    "status": "cached",
+    "sha256": "49ec3a2737496fe9acb221b3b5ca6548b104bed132420a59ced1d1ac8a734541"
+  },
+  {
+    "entry_id": "M023",
+    "url": "https://zenodo.org/record/6697343#.YrQpwHhByV4",
+    "status": "cached",
+    "sha256": "748e58e9558b41a0bd6f0e3fdff75a33e42207112002b8c16f4a53b7a204bb85"
+  },
+  {
+    "entry_id": "M024",
+    "url": "https://api.github.com/repos/mshahabalam/TobSet/readme",
+    "status": "cached",
+    "sha256": "93a78033fea5eca483c3272ad80ad8b1dcf2aeb013f6ff220e208ef7dc0e8e5b"
+  },
+  {
+    "entry_id": "M025",
+    "url": "https://weed-ai.sydney.edu.au/datasets/aa0cb351-9b5a-400f-bb2e-ed02b2da3699",
+    "status": "cached",
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M026",
+    "url": "https://pan.baidu.com/s/1rnUoDm7IxxmX1n1LmtXNXw",
+    "status": "cached",
+    "sha256": "8d7c278513325bcbceb50ad5d120d7316d6cda0f4d8219bc3cce9756a8521018"
+  },
+  {
+    "entry_id": "M027",
+    "url": "https://www.kaggle.com/yuzhenlu/cottonweedid15",
+    "status": "cached",
+    "sha256": "2068372313074dcde2bdeb97ed0cf0af6f0ab11095e2ce0588207f78c878ea1a"
+  },
+  {
+    "entry_id": "M028",
+    "url": "https://edenlibrary.ai/datasets",
+    "status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>"
+  },
+  {
+    "entry_id": "M029",
+    "url": "https://api.github.com/repos/cocococoxu/MMDWWF/readme",
+    "status": "cached",
+    "sha256": "641fa5e4e5e807d9f550842f8de1750a434aae4dcbd9e68c59fd0c3f3b63e9eb"
+  },
+  {
+    "entry_id": "M030",
+    "url": "https://api.github.com/repos/duyayun/AIWeeds-Realisitic-Multi-label-Weed-Dataset-and-deep-CNN-RealTime-Robotic-Weed-Classification/readme",
+    "status": "cached",
+    "sha256": "b5fcc41be8aee88429c2deab240f6e2a666f3efe6e3bae5be6f0c3b2f4acee78"
+  },
+  {
+    "entry_id": "M031",
+    "url": "https://api.github.com/repos/LAR/lincolnbeet_dataset/readme",
+    "status": "cached",
+    "sha256": "5d5ae47bd8dc60bba4379750c1556917fb0fb034111be723c769a520872e879c"
+  },
+  {
+    "entry_id": "M032",
+    "url": "https://datacommons.cyverse.org/browse/iplant/home/shared/commons_repo/curated/TerraByte_PlantLabImages_2021",
+    "status": "cached",
+    "sha256": "c193afe55ea413be29fa14582f55eb4bb7461df55791b042bacbe60f7b04ce2c"
+  },
+  {
+    "entry_id": "M033",
+    "url": "http://www.diag.uniroma1.it/labrococo/fsd/sunflowerdatasets.html",
+    "status": "HTTP Error 404: Not Found"
+  },
+  {
+    "entry_id": "M034",
+    "url": "https://api.github.com/repos/DigitalAgricultureDiscovery/AgBotSamples/readme",
+    "status": "cached",
+    "sha256": "c0d68bff2e2663e014ee6d6d106c1a8354892c0a1980dee07f1bcbd5307c89d3"
+  },
+  {
+    "entry_id": "M035",
+    "url": "https://api.github.com/repos/NachiRV/PWFID-Pea-Weed-Field-Image-Dataset/readme",
+    "status": "cached",
+    "sha256": "18aca78f7501604bc4e61a3e829a06e7421e3cb4689677b15dd48024bbe872b5"
+  },
+  {
+    "entry_id": "M036",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352340920307277",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "entry_id": "M037",
+    "url": "https://vision.eng.au.dk/open-plant-phenotyping-database/",
+    "status": "cached",
+    "sha256": "0e5ce10b96a6d1921a21e738b202c4d24fbaf2d65576e92d5e341380aba41905"
+  },
+  {
+    "entry_id": "M038",
+    "url": "https://lcas.lincoln.ac.uk/wp/research/data-sets-software/crop-vs-weed-discrimination-dataset/",
+    "status": "cached",
+    "sha256": "4efb42ab107fd189a80460f5a84bc5e3330802da531b10c8a6b65e1258d00ddb"
+  },
+  {
+    "entry_id": "M039",
+    "url": "https://api.github.com/repos/AlexOlsen/DeepWeeds/readme",
+    "status": "cached",
+    "sha256": "3ce94c73256fcfe413045a290aa1da695fa0e5008feea47ca11cf48cc5b57d7c"
+  },
+  {
+    "entry_id": "M040",
+    "url": "https://goo.gl/ZsgeCV",
+    "status": "cached",
+    "sha256": "527ae04b70be1ebde0885ce05de5689c0d75b2e5f00340fcc7fefca5e0f0be37"
+  },
+  {
+    "entry_id": "M041",
+    "url": "https://vision.eng.au.dk/leaf-counting-dataset/",
+    "status": "cached",
+    "sha256": "b67a50f843bd7df9f825d87cd5275373cdaccfb8777338d9bb7573c73da5a1e7"
+  },
+  {
+    "entry_id": "M042",
+    "url": "http://www.ipb.uni-bonn.de/data/sugarbeets2016/",
+    "status": "cached",
+    "sha256": "6816c66dfb86dd91fdf53a460e24fd98095748de40e88cde272dc892f62cc667"
+  },
+  {
+    "entry_id": "M043",
+    "url": "https://data.mendeley.com/datasets/3fmjm7ncc6/2",
+    "status": "cached",
+    "sha256": "c9df4ad7cbcb8a0678d0edc2643cf149f56a75bcd019b9c77889f9d38f4f48b1"
+  },
+  {
+    "entry_id": "M044",
+    "url": "https://vision.eng.au.dk/plant-seedlings-dataset/",
+    "status": "cached",
+    "sha256": "75dc700c839579ac843d3e2659273efe625836b52c425e87419f7f6285289af3"
+  },
+  {
+    "entry_id": "M045",
+    "url": "https://api.github.com/repos/lameski/rgbweeddetection/readme",
+    "status": "cached",
+    "sha256": "dfbc0ef9c767e1caac781a8658a12bea5d2b1ac84e689a21c355c9a31a6dfcad"
+  },
+  {
+    "entry_id": "M046",
+    "url": "https://api.github.com/repos/cwfid/dataset/readme",
+    "status": "cached",
+    "sha256": "765347299574f4fecc16e875d14f3262b693960b28dde44ed3d438d55a3b0754"
+  },
+  {
+    "entry_id": "M047",
+    "url": "https://weed-ai.sydney.edu.au/datasets/21675efe-9d25-4096-be76-3a541475efd4",
+    "resolved_url": "https://weed-ai.sydney.edu.au/datasets/21675efe-9d25-4096-be76-3a541475efd4",
+    "status": 200,
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M048",
+    "url": "https://weed-ai.sydney.edu.au/datasets/24b34712-c31b-4efc-9790-406d1f14d840",
+    "resolved_url": "https://weed-ai.sydney.edu.au/datasets/24b34712-c31b-4efc-9790-406d1f14d840",
+    "status": 200,
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M049",
+    "url": "https://weed-ai.sydney.edu.au/datasets/8b8f134f-ede4-4792-b1f7-d38fc05d8127",
+    "resolved_url": "https://weed-ai.sydney.edu.au/datasets/8b8f134f-ede4-4792-b1f7-d38fc05d8127",
+    "status": 200,
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M050",
+    "url": "https://weed-ai.sydney.edu.au/datasets/c828f20d-9b3b-451a-b1a3-eb35398760da",
+    "resolved_url": "https://weed-ai.sydney.edu.au/datasets/c828f20d-9b3b-451a-b1a3-eb35398760da",
+    "status": 200,
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M051",
+    "url": "https://weed-ai.sydney.edu.au/datasets",
+    "resolved_url": "https://weed-ai.sydney.edu.au/datasets",
+    "status": 200,
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M052",
+    "url": "https://weed-ai.sydney.edu.au/datasets/c4a80379-afda-4972-b274-82a544addd0d",
+    "resolved_url": "https://weed-ai.sydney.edu.au/datasets/c4a80379-afda-4972-b274-82a544addd0d",
+    "status": 200,
+    "sha256": "4cb14b763156005c8c070f1dc5c3d38ba84dca3eff9fbdf664ad6be3d2c26047"
+  },
+  {
+    "entry_id": "M053",
+    "url": "https://api.github.com/repos/precision-sustainable-ag/OpenCV_Competition2021/readme",
+    "resolved_url": "https://api.github.com/repos/precision-sustainable-ag/OpenCV_Competition2021/readme",
+    "status": 200,
+    "sha256": "5380c31e0fe08a1c00f1937fd108e18ce45beec8939af4b6e019eb7ba1b7a093"
+  },
+  {
+    "entry_id": "O001",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0168169923003824",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "entry_id": "O002",
+    "url": "https://www.mdpi.com/2073-4395/12/11/2889",
+    "status": "cached",
+    "sha256": "3ad2b8d05100813c01710da7ecf9800c7ff9548f5557226a880cdd3ecba5e092"
+  },
+  {
+    "entry_id": "O003",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0168169922006962",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "entry_id": "O004",
+    "url": "https://plantmethods.biomedcentral.com/articles/10.1186/s13007-020-00570-z",
+    "status": "cached",
+    "sha256": "364241e69faea0fec54015928b41cb08bd353041baabe4774a59efa507adbf6d"
+  },
+  {
+    "entry_id": "O005",
+    "url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.1053329/full",
+    "status": "cached",
+    "sha256": "69ec8467f601f84d65eeed35b986452dd2a1dc731f026b5b5135ea11f7cc34d6"
+  },
+  {
+    "entry_id": "O006",
+    "url": "http://nyjxxb.net/index.php/journal/article/view/1178/1172",
+    "status": "cached",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "entry_id": "O007",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/rob.21877",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "entry_id": "O008",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0168169919319854",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "entry_id": "O009",
+    "url": "https://bsapubs.onlinelibrary.wiley.com/doi/full/10.1002/aps3.11373",
+    "status": "HTTP Error 403: Forbidden"
+  },
+  {
+    "entry_id": "O010",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606405/",
+    "status": "cached",
+    "sha256": "62233a5f4aaf72335ee12b674bf00713d5cf7e335e129fff45bf179e25c20437"
+  },
+  {
+    "entry_id": "O011",
+    "url": "https://koreascience.kr/article/JAKO201929064694763.pdf",
+    "status": "<urlopen error timed out>"
+  },
+  {
+    "entry_id": "O012",
+    "url": "https://ieeexplore.ieee.org/abstract/document/8593678",
+    "status": "cached",
+    "sha256": "ee3db5491ba75d4315bca1a5c0d2820dcfba4000876212c7223eb03229af046d"
+  },
+  {
+    "entry_id": "O013",
+    "url": "https://ieeexplore.ieee.org/abstract/document/8115245",
+    "status": "cached",
+    "sha256": "78bc138e5f8a09fedf27271d94795551aa9f25f20f640ca72807edd3a1dbc760"
+  },
+  {
+    "entry_id": "O014",
+    "url": "https://ieeexplore.ieee.org/abstract/document/8206408",
+    "status": "cached",
+    "sha256": "87ac491ab86824c3daa9818000df515fd17c35a5a6232ad9dff590e05a80b454"
+  }
+]

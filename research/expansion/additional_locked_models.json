@@ -1,0 +1,14 @@
+{
+  "frozen_before_new_test_predictions": true,
+  "selection_use": "fixed legacy comparators only;never selected on fresh test",
+  "models": {
+    "A0_original": {
+      "path": "samples/model/unet_rgb.pt",
+      "sha256": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd"
+    },
+    "A2_previous_combined": {
+      "path": "results/multidata_C2_v1/best.pt",
+      "sha256": "1d0ab0aa2dfd2d0ebaa95e96113c1c3329b6ed602e4bfe23d1131606f6b13249"
+    }
+  }
+}

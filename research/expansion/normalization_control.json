@@ -1,0 +1,74 @@
+{
+  "checkpoint_sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38",
+  "selection": "One filename-order validation scene per acquisition date;no test scenes or tuning",
+  "comparison": "Same normalized physical image, originaluint16 scaling versus8bit round-trip quantization;validityheldfixed",
+  "native_uint16": {
+    "precision": 0.7114564096032605,
+    "recall": 0.9584998161539404,
+    "f1": 0.8167050456631734,
+    "iou": 0.690195663109958,
+    "weed_prevalence": 0.11331944444444444,
+    "predicted_coverage": 0.15266805555555554,
+    "valid_pixels": 1440000,
+    "confusion_matrix": [
+      [
+        1213386,
+        63434
+      ],
+      [
+        6772,
+        156408
+      ]
+    ],
+    "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+    "undefined_metrics": "null when denominator is zero"
+  },
+  "quantized_uint8": {
+    "precision": 0.7110992902964751,
+    "recall": 0.9584936879519549,
+    "f1": 0.8164674745713607,
+    "iou": 0.6898563892662444,
+    "weed_prevalence": 0.11331944444444444,
+    "predicted_coverage": 0.15274375,
+    "valid_pixels": 1440000,
+    "confusion_matrix": [
+      [
+        1213276,
+        63544
+      ],
+      [
+        6773,
+        156407
+      ]
+    ],
+    "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+    "undefined_metrics": "null when denominator is zero"
+  },
+  "scenes": [
+    {
+      "id": "2023-05-25_0402",
+      "max_input_error": 0.0019531846046447754,
+      "mean_absolute_weed_probability_difference": 5.3781539463670924e-05,
+      "threshold_disagreement_pixels": 5
+    },
+    {
+      "id": "2023-05-30_0370",
+      "max_input_error": 0.0019531846046447754,
+      "mean_absolute_weed_probability_difference": 8.941138366935775e-05,
+      "threshold_disagreement_pixels": 19
+    },
+    {
+      "id": "2023-06-06_0391",
+      "max_input_error": 0.0019531846046447754,
+      "mean_absolute_weed_probability_difference": 0.000157059112098068,
+      "threshold_disagreement_pixels": 64
+    },
+    {
+      "id": "2023-06-15_0462",
+      "max_input_error": 0.0019531846046447754,
+      "mean_absolute_weed_probability_difference": 0.0014129404444247484,
+      "threshold_disagreement_pixels": 523
+    }
+  ],
+  "interpretation": "Isolates quantization only;does not isolate crop,sensor spectralresponse,GSD,soil,stage,weather or geographicdomainshift. No calibration or per-image stretch fitted."
+}

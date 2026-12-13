@@ -1,4 +1,4 @@
-# PestPredict.AI
+# AgriGuard (formerly PestPredict.AI)
 
 **Automatic UAV weed segmentation. Geographic candidates. Human review.**
 
@@ -67,6 +67,16 @@ The separate **`feature/multi-dataset-model`** research branch trains and evalua
 **Measured outcome:** original-field weed F1 improved from 81.57% to 85.35% (B) / 85.39% (C2). On the independent cotton field, all four models remained below 2% weed F1. Adding WeedMap did not demonstrate better generalization. All new candidates failed the promotion gate; the application default stays unchanged.
 
 [Measured model comparison](docs/MODEL_COMPARISON.md) · [Training/reproduction](docs/MULTI_DATASET_TRAINING.md) · [Dataset integration and rights](docs/DATASET_INTEGRATION.md). Numerical results are separate from the historical dashboard benchmark. New weights remain local, and this branch does not automatically update the live Render service or promote a new default. Local candidate selection requires the original-field and independent-field gate plus an exact checkpoint fingerprint; hosted mode exposes only the original model.
+
+## AgriGuard dataset expansion · December 13
+
+The new **`feature/agriguard-dataset-expansion`** branch audits every entry in the pinned weed-data survey and its current aggregate collection, adds strict field-grouped RGB loaders, and executes a three-source U-Net/pretrained-encoder study. It preserves the original model and benchmarks. Fresh ground-camera tests and previously inspected aerial diagnostics are reported separately; no Indiana accuracy or universal weed-detection claim is implied.
+
+[Dataset master audit and109-row catalog](docs/WEED_DATASET_MASTER_AUDIT.md) · [Selection and held-out fields](docs/DATASET_SELECTION_STRATEGY.md) · [Training commands](docs/MULTI_SOURCE_TRAINING.md) · [Measured benchmarks](docs/MODEL_BENCHMARKS.md) · [Generalization and failures](docs/GENERALIZATION_EVALUATION.md) · [Deployment decision](docs/MODEL_DEPLOYMENT_DECISION.md).
+
+**Executed outcome:** the validation-selected augmentation model scored **1.47% weed F1 on the fresh Carrot-Weed ground collection**, versus **10.56%** for the existing WG-only model. Its **2.30%** F1 on the previously inspected CoFly aerial diagnostic is still a severe failure. No useful generalization improvement or deployment readiness was established. All failures and crop false positives are retained in the linked reports.
+
+Raw datasets, collaborator imagery, coordinates and new weights remain outside Git. PhenoBench's archive/site license conflict and other noncommercial terms require restriction of the experimental artifacts. The research branch does not deploy to Render or change the public model menu.
 
 ## Financial calculators
 

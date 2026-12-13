@@ -1,0 +1,23 @@
+{
+  "device": "mps",
+  "torch": "2.15.0",
+  "platform": "macOS-15.7.4-arm64-arm-64bit-Mach-O",
+  "python": "3.13.2",
+  "benchmark": "Synthetic tensors for engineering timing only, never accuracy data. 3 warmups; 12 measured optimizer steps. Peak RSS cumulative process high water.",
+  "measurements": [
+    {
+      "architecture": "unet",
+      "seconds_per_batch8": 0.1619487291900441,
+      "parameters": 1097715,
+      "peak_rss_bytes": 540737536,
+      "mps_driver_bytes": 2268135424
+    },
+    {
+      "architecture": "resnet18_unet",
+      "seconds_per_batch8": 0.0912667013083895,
+      "parameters": 12472419,
+      "peak_rss_bytes": 540737536,
+      "mps_driver_bytes": 1286029312
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "revision": "ad1da4f2231df92b662d8d2bb040ed0c234f5cfa",
+  "entries": [
+    {
+      "entry_id": "M001",
+      "survey_file": "README.md",
+      "survey_line": 30,
+      "citation": "Pagadala, A., Poudel, S., Rathi, J. U., Sunoj, S., & Reid, J. F. (2026). Evaluation of YOLO-based weed detection models on commercial horseradish fields in Southern Illinois. Frontiers in Agronomy, 8, 1777087.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/fcf7brsfm6/1"
+      ],
+      "paper_url": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1777087/full",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M002",
+      "survey_file": "README.md",
+      "survey_line": 35,
+      "citation": "Bhandari, U., Burlakoti, S., Miller, R., Young, S., Westra, E., & Etienne, A. (2026). USU-Corn-WeedDB: A UAV RGB Image Dataset for Multi-Species Weed Detection in Forage Corn. arXiv preprint arXiv:2606.06709.",
+      "dataset_urls": [
+        "https://zenodo.org/records/20044178"
+      ],
+      "paper_url": "https://arxiv.org/abs/2606.06709",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M003",
+      "survey_file": "README.md",
+      "survey_line": 40,
+      "citation": "Fontaine, H. O., Foucher, S., Fallon, E., Simard, M. J., & Lord, E. (2026). Taxonomical loss for weed seedlings image classification. Scientific Reports, 16(1), 3837.",
+      "dataset_urls": [
+        "https://github.com/etiennelord/TaxonomicalLoss"
+      ],
+      "paper_url": "https://www.nature.com/articles/s41598-025-33961-0",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M004",
+      "survey_file": "README.md",
+      "survey_line": 47,
+      "citation": "Upadhyay, A., Mahecha, M. V., Mettler, J., Howatt, K., Aderholdt, W., Ostlie, M., & Sun, X. (2025). Weed-crop dataset in precision agriculture: Resource for AI-based robotic weed control systems. Data in Brief, 60, 111486.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/mthv4ppwyw/2"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340925002185",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M005",
+      "survey_file": "README.md",
+      "survey_line": 52,
+      "citation": "Ilyas, T., Arsa, D. M. S., Ahmad, K., Lee, J., Won, O., Lee, H., ... & Park, D. S. (2025). CWD30: A new benchmark dataset for crop weed recognition in precision agriculture. Computers and Electronics in Agriculture, 229, 109737.",
+      "dataset_urls": [
+        "https://cwd-30.github.io/cwd-30/"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169924011281",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M006",
+      "survey_file": "README.md",
+      "survey_line": 57,
+      "citation": "Shinde, S., & Attar, V. (2025). An Indian annotated weed dataset for computer vision tasks in precision farming. Data in Brief, 61, 111691.",
+      "dataset_urls": [
+        "https://github.com/SPS-Dataset/MH-Weed16"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340925004214",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M007",
+      "survey_file": "README.md",
+      "survey_line": 62,
+      "citation": "Liu, D., Li, J., Su, H., Cui, B., Wang, Z., Yuan, Q., ... & Dong, N. (2025, April). Towards efficient and intelligent laser weeding: Method and dataset for weed stem detection. In Proceedings of the AAAI Conference on Artificial Intelligence (Vol. 39, No. 27, pp. 28204-28212).",
+      "dataset_urls": [
+        "https://modelscope.cn/datasets/JinzheAI/WeedStemDetection"
+      ],
+      "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/35040",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M008",
+      "survey_file": "README.md",
+      "survey_line": 67,
+      "citation": "Celikkan, E., Kunzmann, T., Yeskaliyev, Y., Itzerott, S., Klein, N., & Herold, M. (2025, February). WeedsGalore: A multispectral and multitemporal UAV-based dataset for crop and weed segmentation in agricultural maize fields. In 2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) (pp. 4767-4777). IEEE.",
+      "dataset_urls": [
+        "https://github.com/GFZ/weedsgalore"
+      ],
+      "paper_url": "https://ieeexplore.ieee.org/abstract/document/10944142",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M009",
+      "survey_file": "README.md",
+      "survey_line": 75,
+      "citation": "Ronay, I., Lati, R. N., & Kizel, F. (2024). Weed species identification: Acquisition, feature analysis, and evaluation of a hyperspectral and RGB dataset with labeled data. Remote Sensing, 16(15), 2808.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/6wm4kzf9y6/1"
+      ],
+      "paper_url": "https://www.mdpi.com/2072-4292/16/15/2808",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M010",
+      "survey_file": "README.md",
+      "survey_line": 80,
+      "citation": "Genze, N., Vahl, W. K., Groth, J., Wirth, M., Grieb, M., & Grimm, D. G. (2024). Manually annotated and curated dataset of diverse weed species in maize and sorghum for computer vision. Scientific Data, 11(1), 109.",
+      "dataset_urls": [
+        "https://github.com/grimmlab/MFWD"
+      ],
+      "paper_url": "https://www.nature.com/articles/s41597-024-02945-6",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M011",
+      "survey_file": "README.md",
+      "survey_line": 85,
+      "citation": "Ram, B. G., Mettler, J., Howatt, K., Ostlie, M., & Sun, X. (2024). WeedCube: Proximal hyperspectral image dataset of crops and weeds for machine learning applications. Data in Brief, 56, 110837.",
+      "dataset_urls": [
+        "https://agdatacommons.nal.usda.gov/articles/media/Proximal_Hyperspectral_Image_Dataset_of_Various_Crops_and_Weeds_for_Classification_via_Machine_Learning_and_Deep_Learning_Techniques/25306255/1"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340924008011",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M012",
+      "survey_file": "README.md",
+      "survey_line": 92,
+      "citation": "Rahman, A., Lu, Y., & Wang, H. (2023). Performance evaluation of deep learning object detectors for weed detection for cotton. Smart Agricultural Technology, 3, 100126.",
+      "dataset_urls": [
+        "https://www.kaggle.com/datasets/yuzhenlu/cottonweeddet3"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2772375522000910",
+      "survey_reported_info": "dataset info: 848 images, 3 (weeds), RGB"
+    },
+    {
+      "entry_id": "M013",
+      "survey_file": "README.md",
+      "survey_line": 99,
+      "citation": "Weyler, J., Magistri, F., Marks, E., Chong, Y. L., Sodano, M., Roggiolani, G., ... & Behley, J. (2023). PhenoBench--A Large Dataset and Benchmarks for Semantic Image Interpretation in the Agricultural Domain. arXiv preprint arXiv:2306.04557.",
+      "dataset_urls": [
+        "https://www.phenobench.org/dataset.html"
+      ],
+      "paper_url": "https://arxiv.org/pdf/2306.04557.pdf",
+      "survey_reported_info": "dataset info: 2,872 images, 5 (1 weed), RGB"
+    },
+    {
+      "entry_id": "M014",
+      "survey_file": "README.md",
+      "survey_line": 103,
+      "citation": "Olaniyi, O. M., Salaudeen, M. T., Daniya, E., Abdullahi, I. M., Folorunso, T. A., Bala, J. A., ... & Macarthy, O. M. (2023). Development of maize plant dataset for intelligent recognition and weed control. Data in Brief, 47, 109030.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/jjbfcckrsp/2"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340923001488",
+      "survey_reported_info": "dataset info: 36,374 images/500 annotated images, 2 (weeds), RGB"
+    },
+    {
+      "entry_id": "M015",
+      "survey_file": "README.md",
+      "survey_line": 110,
+      "citation": "Kitzler, F., Barta, N., Neugschwandtner, R. W., Gronauer, A., & Motsch, V. (2023). WE3DS: An RGB-D Image Dataset for Semantic Segmentation in Agriculture. Sensors, 23(5), 2713.",
+      "dataset_urls": [
+        "https://zenodo.org/record/7457983"
+      ],
+      "paper_url": "https://doi.org/10.3390/s23052713",
+      "survey_reported_info": "dataset info: 2,568 images/annotated images, 18 (10 weeds), RGB-D"
+    },
+    {
+      "entry_id": "M016",
+      "survey_file": "README.md",
+      "survey_line": 117,
+      "citation": "Güldenring, R., Van Evert, F. K., & Nalpantidis, L. (2023). RumexWeeds: A grassland dataset for agricultural robotics. Journal of Field Robotics.",
+      "dataset_urls": [
+        "https://dtu-pas.github.io/RumexWeeds/"
+      ],
+      "paper_url": "https://onlinelibrary.wiley.com/doi/10.1002/rob.22196",
+      "survey_reported_info": "dataset info: 5,510 images, 2 (weeds), RGB"
+    },
+    {
+      "entry_id": "M017",
+      "survey_file": "README.md",
+      "survey_line": 124,
+      "citation": "Steininger, D., Trondl, A., Croonen, G., Simon, J., & Widhalm, V. (2023). The CropAndWeed Dataset: A Multi-Modal Learning Approach for Efficient Crop and Weed Manipulation. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (pp. 3729-3738).",
+      "dataset_urls": [
+        "https://github.com/cropandweed/cropandweed-dataset"
+      ],
+      "paper_url": "https://openaccess.thecvf.com/content/WACV2023/papers/Steininger_The_CropAndWeed_Dataset_A_Multi-Modal_Learning_Approach_for_Efficient_Crop_WACV_2023_paper.pdf",
+      "survey_reported_info": "dataset info:  43,814 images / 8,034 annotated images, 74 (58 weeds), RGB"
+    },
+    {
+      "entry_id": "M018",
+      "survey_file": "README.md",
+      "survey_line": 131,
+      "citation": "Dang, F., Chen, D., Lu, Y., & Li, Z. (2023). YOLOWeeds: A novel benchmark of YOLO object detectors for multi-class weed detection in cotton production systems. Computers and Electronics in Agriculture, 205, 107655.",
+      "dataset_urls": [
+        "https://doi.org/10.5281/zenodo.7535814"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169923000431",
+      "survey_reported_info": "dataset info:  5,648 images, 12 (weeds), RGB"
+    },
+    {
+      "entry_id": "M019",
+      "survey_file": "README.md",
+      "survey_line": 138,
+      "citation": "Gaidel, A. V., Podlipnov, V. V., Ivliev, N. A., Paringer, R. A., Ishkin, P. A., Mashkov, S. V., & Skidanov, R. V. (2023). Agricultural plant hyperspectral imaging dataset. Компьютерная оптика, 47(3), 442-450.",
+      "dataset_urls": [
+        "https://pypi.org/project/HSI-Dataset-API/"
+      ],
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4593178",
+      "survey_reported_info": "dataset info:  385 images, 16 (weeds), HSI"
+    },
+    {
+      "entry_id": "M020",
+      "survey_file": "README.md",
+      "survey_line": 145,
+      "citation": "Michael, J. Sorghumweeddataset_Classification and Sorghumweeddataset_Segmentation Datasets for Classification, Detection, and Segmentation in Deep Learning.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/y9bmtf4xmr/1"
+      ],
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4593178",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M021",
+      "survey_file": "README.md",
+      "survey_line": 150,
+      "citation": "Goyal, R., Nath, A., & Utkarsh. (2023, May). IndianPotatoWeeds: An Image Dataset of Potato Crop to Address Weed Issues in Precision Agriculture. In International Conference on Agriculture-Centric Computation (pp. 116-126). Cham: Springer Nature Switzerland.",
+      "dataset_urls": [
+        "https://www.kaggle.com/datasets/rajni88/indianpotatoweed-dataset"
+      ],
+      "paper_url": "https://link.springer.com/chapter/10.1007/978-3-031-43605-5_9",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M022",
+      "survey_file": "README.md",
+      "survey_line": 155,
+      "citation": "Rai, N., Mahecha, M. V., Christensen, A., Quanbeck, J., Zhang, Y., Howatt, K., ... & Sun, X. (2023). Multi-format open-source weed image dataset for real-time weed identification in precision agriculture. Data in Brief, 51, 109691.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/8kjcztbjz2/2"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340923007709",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M023",
+      "survey_file": "README.md",
+      "survey_line": 162,
+      "citation": "Krestenitis, M., Raptis, E. K., Kapoutsis, A. C., Ioannidis, K., Kosmatopoulos, E. B., Vrochidis, S., & Kompatsiaris, I. (2022). CoFly-WeedDB: A UAV image dataset for weed detection and species identification. Data in Brief, 45, 108575.",
+      "dataset_urls": [
+        "https://zenodo.org/record/6697343#.YrQpwHhByV4"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S235234092200782X",
+      "survey_reported_info": "dataset info: 201 images, 3 (weeds), RGB"
+    },
+    {
+      "entry_id": "M024",
+      "survey_file": "README.md",
+      "survey_line": 166,
+      "citation": "Alam, M. S., Alam, M., Tufail, M., Khan, M. U., Güneş, A., Salah, B., ... & Khan, M. T. (2022). TobSet: A new tobacco crop and weeds image dataset and its utilization for vision-based spraying by agricultural robots. Applied Sciences, 12(3), 1308.",
+      "dataset_urls": [
+        "https://github.com/mshahabalam/TobSet"
+      ],
+      "paper_url": "https://www.mdpi.com/2076-3417/12/3/1308",
+      "survey_reported_info": "dataset info:  8,000 images, 2 (1 weed), RGB"
+    },
+    {
+      "entry_id": "M025",
+      "survey_file": "README.md",
+      "survey_line": 170,
+      "citation": "Teimouri, N., Jørgensen, R. N., & Green, O. (2022). Novel assessment of region-based CNNs for detecting monocot/dicot weeds in dense field environments. Agronomy, 12(5), 1167.",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets/aa0cb351-9b5a-400f-bb2e-ed02b2da3699"
+      ],
+      "paper_url": "https://www.mdpi.com/2073-4395/12/5/1167",
+      "survey_reported_info": "dataset info:  1,147 images, 2 (weeds), RGB"
+    },
+    {
+      "entry_id": "M026",
+      "survey_file": "README.md",
+      "survey_line": 174,
+      "citation": "Wang, P., Tang, Y., Luo, F., Wang, L., Li, C., Niu, Q., & Li, H. (2022). Weed25: A deep learning dataset for weed identification. Frontiers in Plant Science, 13, 1053329.",
+      "dataset_urls": [
+        "https://pan.baidu.com/s/1rnUoDm7IxxmX1n1LmtXNXw"
+      ],
+      "paper_url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.1053329/full",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M027",
+      "survey_file": "README.md",
+      "survey_line": 176,
+      "citation": "Chen, D., Lu, Y., Li, Z., & Young, S. (2022). Performance evaluation of deep transfer learning on multi-class identification of common weed species in cotton production systems. Computers and Electronics in Agriculture, 198, 107091.",
+      "dataset_urls": [
+        "https://www.kaggle.com/yuzhenlu/cottonweedid15"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169922004082",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M028",
+      "survey_file": "README.md",
+      "survey_line": 178,
+      "citation": "Mylonas, N., Malounas, I., Mouseti, S., Vali, E., Espejo-Garcia, B., & Fountas, S. (2022). Eden library: A long-term database for storing agricultural multi-sensor datasets from uav and proximal platforms. Smart Agricultural Technology, 2, 100028.",
+      "dataset_urls": [
+        "https://edenlibrary.ai/datasets"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2772375521000289",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M029",
+      "survey_file": "README.md",
+      "survey_line": 180,
+      "citation": "Xu, K., Jiang, Z., Liu, Q., Xie, Q., Zhu, Y., Cao, W., & Ni, J. (2022). Multi-modal and multi-view image dataset for weeds detection in wheat field. Frontiers in Plant Science, 13, 936748.",
+      "dataset_urls": [
+        "https://github.com/cocococoxu/MMDWWF"
+      ],
+      "paper_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9443486",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M030",
+      "survey_file": "README.md",
+      "survey_line": 182,
+      "citation": "Du, Y., Zhang, G., Tsang, D., & Jawed, M. K. (2022, May). Deep-cnn based robotic multi-class under-canopy weed control in precision farming. In 2022 International Conference on Robotics and Automation (ICRA) (pp. 2273-2279). IEEE.",
+      "dataset_urls": [
+        "https://github.com/duyayun/AIWeeds-Realisitic-Multi-label-Weed-Dataset-and-deep-CNN-RealTime-Robotic-Weed-Classification"
+      ],
+      "paper_url": "https://ieeexplore.ieee.org/abstract/document/9812240/",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M031",
+      "survey_file": "README.md",
+      "survey_line": 186,
+      "citation": "Salazar-Gomez, A., Darbyshire, M., Gao, J., Sklar, E. I., & Parsons, S. (2021). Towards practical object detection for weed spraying in precision agriculture. arXiv preprint arXiv:2109.11048.",
+      "dataset_urls": [
+        "https://github.com/LAR/lincolnbeet_dataset"
+      ],
+      "paper_url": "https://arxiv.org/abs/2109.11048",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M032",
+      "survey_file": "README.md",
+      "survey_line": 188,
+      "citation": "Beck, M. A., Liu, C. Y., Bidinosti, C. P., Henry, C. J., Godee, C. M., & Ajmani, M. (2021). Presenting an extensive lab-and field-image dataset of crops and weeds for computer vision tasks in agriculture. arXiv preprint arXiv:2108.05789.",
+      "dataset_urls": [
+        "https://datacommons.cyverse.org/browse/iplant/home/shared/commons_repo/curated/TerraByte_PlantLabImages_2021"
+      ],
+      "paper_url": "https://www.cs.usask.ca/faculty/stavness/cvppa2021/abstracts/Beck_07.pdf",
+      "survey_reported_info": "dataset info: over 1.2 million images (indoor) + 540,000 images (farmland) / published 14,000 images, 14 (including crops), RGB"
+    },
+    {
+      "entry_id": "M033",
+      "survey_file": "README.md",
+      "survey_line": 192,
+      "citation": "Fawakherji, M., Potena, C., Pretto, A., Bloisi, D. D., & Nardi, D. (2021). Multi-spectral image synthesis for crop/weed segmentation in precision farming. Robotics and Autonomous Systems, 146, 103861.",
+      "dataset_urls": [
+        "http://www.diag.uniroma1.it/labrococo/fsd/sunflowerdatasets.html"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0921889021001469",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M034",
+      "survey_file": "README.md",
+      "survey_line": 194,
+      "citation": "Ahmad, A., Saraswat, D., Aggarwal, V., Etienne, A., & Hancock, B. (2021). Performance of deep learning models for classifying and detecting common weeds in corn and soybean production systems. Computers and Electronics in Agriculture, 184, 106081.",
+      "dataset_urls": [
+        "https://github.com/DigitalAgricultureDiscovery/AgBotSamples"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169921000995",
+      "survey_reported_info": "dataset info: 462 images with bounding box annotations, 4 (weeds), RGB"
+    },
+    {
+      "entry_id": "M035",
+      "survey_file": "README.md",
+      "survey_line": 198,
+      "citation": "RV, N., Krishnan, A., Krishnan K, V., & Haritha ZA, S. A. (2021, February). Southern Pea/Weed Field Image Dataset for Semantic Segmentation and Crop/Weed Classification using an Encoder-Decoder Network. In Proceedings of the International Conference on Systems, Energy & Environment (ICSEE).",
+      "dataset_urls": [
+        "https://github.com/NachiRV/PWFID-Pea-Weed-Field-Image-Dataset"
+      ],
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3781351",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M036",
+      "survey_file": "README.md",
+      "survey_line": 202,
+      "citation": "Sudars, K., Jasko, J., Namatevs, I., Ozola, L., & Badaukis, N. (2020). Dataset of annotated food crops and weed images for robotic computer vision control. Data in brief, 31, 105833.",
+      "dataset_urls": [],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S2352340920307277",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M037",
+      "survey_file": "README.md",
+      "survey_line": 204,
+      "citation": "Leminen Madsen, S., Mathiassen, S. K., Dyrmann, M., Laursen, M. S., Paz, L. C., & Jørgensen, R. N. (2020). Open plant phenotype database of common weeds in Denmark. Remote Sensing, 12(8), 1246.",
+      "dataset_urls": [
+        "https://vision.eng.au.dk/open-plant-phenotyping-database/"
+      ],
+      "paper_url": "https://www.mdpi.com/2072-4292/12/8/1246",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M038",
+      "survey_file": "README.md",
+      "survey_line": 207,
+      "citation": "Bosilj, P., Aptoula, E., Duckett, T., & Cielniak, G. (2020). Transfer learning between crop types for semantic segmentation of crops versus weeds in precision agriculture. Journal of Field Robotics, 37(1), 7-19.",
+      "dataset_urls": [
+        "https://lcas.lincoln.ac.uk/wp/research/data-sets-software/crop-vs-weed-discrimination-dataset/"
+      ],
+      "paper_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/rob.21869",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M039",
+      "survey_file": "README.md",
+      "survey_line": 211,
+      "citation": "Olsen, A., Konovalov, D. A., Philippa, B., Ridd, P., Wood, J. C., Johns, J., ... & White, R. D. (2019). DeepWeeds: A multiclass weed species image dataset for deep learning. Scientific reports, 9(1), 2058.",
+      "dataset_urls": [
+        "https://github.com/AlexOlsen/DeepWeeds"
+      ],
+      "paper_url": "https://www.nature.com/articles/s41598-018-38343-3",
+      "survey_reported_info": "dataset info: 17,509, 8 (weeds), RGB"
+    },
+    {
+      "entry_id": "M040",
+      "survey_file": "README.md",
+      "survey_line": 217,
+      "citation": "Sa, I., Popović, M., Khanna, R., Chen, Z., Lottes, P., Liebisch, F., ... & Siegwart, R. (2018). WeedMap: A large-scale semantic weed mapping framework using aerial multispectral imaging and deep neural network for precision farming. Remote Sensing, 10(9), 1423.",
+      "dataset_urls": [
+        "https://goo.gl/ZsgeCV"
+      ],
+      "paper_url": "https://www.mdpi.com/1424-8220/18/5/1580",
+      "survey_reported_info": "dataset info: 18,746, 3 (1 weed), MSI"
+    },
+    {
+      "entry_id": "M041",
+      "survey_file": "README.md",
+      "survey_line": 221,
+      "citation": "Teimouri, N., Dyrmann, M., Nielsen, P. R., Mathiassen, S. K., Somerville, G. J., & Jørgensen, R. N. (2018). Weed growth stage estimator using deep convolutional neural networks. Sensors, 18(5), 1580.",
+      "dataset_urls": [
+        "https://vision.eng.au.dk/leaf-counting-dataset/"
+      ],
+      "paper_url": "https://www.nature.com/articles/s41598-018-38343-3",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M042",
+      "survey_file": "README.md",
+      "survey_line": 226,
+      "citation": "Chebrolu, N., Lottes, P., Schaefer, A., Winterhalter, W., Burgard, W., & Stachniss, C. (2017). Agricultural robot dataset for plant classification, localization and mapping on sugar beet fields. The International Journal of Robotics Research, 36(10), 1045-1052.",
+      "dataset_urls": [
+        "http://www.ipb.uni-bonn.de/data/sugarbeets2016/"
+      ],
+      "paper_url": "https://journals.sagepub.com/doi/full/10.1177/0278364917720510",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M043",
+      "survey_file": "README.md",
+      "survey_line": 228,
+      "citation": "dos Santos Ferreira, A., Freitas, D. M., da Silva, G. G., Pistori, H., & Folhes, M. T. (2017). Weed detection in soybean crops using ConvNets. Computers and Electronics in Agriculture, 143, 314-324.",
+      "dataset_urls": [
+        "https://data.mendeley.com/datasets/3fmjm7ncc6/2",
+        "https://www.kaggle.com/datasets/fpeccia/weed-detection-in-soybean-crops"
+      ],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169917301977",
+      "survey_reported_info": "dataset info: 400 images (>10,000 image patches), 4 (1 weed), RGB"
+    },
+    {
+      "entry_id": "M044",
+      "survey_file": "README.md",
+      "survey_line": 232,
+      "citation": "Giselsson, T. M., Jørgensen, R. N., Jensen, P. K., Dyrmann, M., & Midtiby, H. S. (2017). A public image database for benchmark of plant seedling classification algorithms. arXiv preprint arXiv:1711.05458.",
+      "dataset_urls": [
+        "https://vision.eng.au.dk/plant-seedlings-dataset/"
+      ],
+      "paper_url": "https://arxiv.org/pdf/1711.05458.pdf",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M045",
+      "survey_file": "README.md",
+      "survey_line": 234,
+      "citation": "Lameski, P., Zdravevski, E., Trajkovik, V., & Kulakov, A. (2017). Weed detection dataset with RGB images taken under variable light conditions. In ICT Innovations 2017: Data-Driven Innovation. 9th International Conference, ICT Innovations 2017, Skopje, Macedonia, September 18-23, 2017, Proceedings 9 (pp. 112-119). Springer International Publishing.",
+      "dataset_urls": [
+        "https://github.com/lameski/rgbweeddetection"
+      ],
+      "paper_url": "https://link.springer.com/chapter/10.1007/978-3-319-67597-8_11",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M046",
+      "survey_file": "README.md",
+      "survey_line": 238,
+      "citation": "Haug, S., & Ostermann, J. (2015). A crop/weed field image dataset for the evaluation of computer vision based precision agriculture tasks. In Computer Vision-ECCV 2014 Workshops: Zurich, Switzerland, September 6-7 and 12, 2014, Proceedings, Part IV 13 (pp. 105-116). Springer International Publishing.",
+      "dataset_urls": [
+        "http://github.com/cwfid"
+      ],
+      "paper_url": "https://link.springer.com/chapter/10.1007/978-3-319-16220-1_8",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M047",
+      "survey_file": "README.md",
+      "survey_line": 245,
+      "citation": "Amsinckia in chickpeas (Plant et al. 2023) [[dataset]](https://weed-ai.sydney.edu.au/datasets/21675efe-9d25-4096-be76-3a541475efd4)",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets/21675efe-9d25-4096-be76-3a541475efd4"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M048",
+      "survey_file": "README.md",
+      "survey_line": 250,
+      "citation": "Brownlow Hill Fireweed (Coleman et al. 2022) [[dataset]](https://weed-ai.sydney.edu.au/datasets/24b34712-c31b-4efc-9790-406d1f14d840)",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets/24b34712-c31b-4efc-9790-406d1f14d840"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M049",
+      "survey_file": "README.md",
+      "survey_line": 252,
+      "citation": "RadishWheatDataset (Rayner et al. 2022) [[dataset]](https://weed-ai.sydney.edu.au/datasets/8b8f134f-ede4-4792-b1f7-d38fc05d8127)",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets/8b8f134f-ede4-4792-b1f7-d38fc05d8127"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M050",
+      "survey_file": "README.md",
+      "survey_line": 254,
+      "citation": "Emerging ryegrass seedlings in a fallow soi (Leon et al. 2022) [[dataset]](https://weed-ai.sydney.edu.au/datasets/c828f20d-9b3b-451a-b1a3-eb35398760da)",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets/c828f20d-9b3b-451a-b1a3-eb35398760da"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M051",
+      "survey_file": "README.md",
+      "survey_line": 259,
+      "citation": "Coleman 2021 Datasets (Coleman et al. 2021), including 10 datasets. [[dataset]](https://weed-ai.sydney.edu.au/datasets)",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M052",
+      "survey_file": "README.md",
+      "survey_line": 261,
+      "citation": "Wild carrot flowers in canola (Leon et al. 2021) [[dataset]](https://weed-ai.sydney.edu.au/datasets/c4a80379-afda-4972-b274-82a544addd0d)",
+      "dataset_urls": [
+        "https://weed-ai.sydney.edu.au/datasets/c4a80379-afda-4972-b274-82a544addd0d"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "M053",
+      "survey_file": "README.md",
+      "survey_line": 263,
+      "citation": "Precision Sustainable Ag 2021 OpenCV Competition (Precision Sustainable Ag. 2021) [[dataset]](https://github.com/precision-sustainable-ag/OpenCV_Competition2021/)",
+      "dataset_urls": [
+        "https://github.com/precision-sustainable-ag/OpenCV_Competition2021/"
+      ],
+      "paper_url": "unknown",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O001",
+      "survey_file": "others/README.md",
+      "survey_line": 29,
+      "citation": "Xu, B., Fan, J., Chao, J., Arsenijevic, N., Werle, R., & Zhang, Z. (2023). Instance segmentation method for weed detection using UAV imagery in soybean fields. Computers and Electronics in Agriculture, 211, 107994.",
+      "dataset_urls": [],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169923003824",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O002",
+      "survey_file": "others/README.md",
+      "survey_line": 31,
+      "citation": "Yu, H., Che, M., Yu, H., & Zhang, J. (2022). Development of Weed Detection Method in Soybean Fields Utilizing Improved DeepLabv3+ Platform. Agronomy, 12(11), 2889.",
+      "dataset_urls": [],
+      "paper_url": "https://www.mdpi.com/2073-4395/12/11/2889",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O003",
+      "survey_file": "others/README.md",
+      "survey_line": 33,
+      "citation": "Genze, N., Ajekwe, R., Güreli, Z., Haselbeck, F., Grieb, M., & Grimm, D. G. (2022). Deep learning-based early weed segmentation using motion blurred UAV images of sorghum fields. Computers and Electronics in Agriculture, 202, 107388.",
+      "dataset_urls": [],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169922006962",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O004",
+      "survey_file": "others/README.md",
+      "survey_line": 35,
+      "citation": "Gao, J., French, A. P., Pound, M. P., He, Y., Pridmore, T. P., & Pieters, J. G. (2020). Deep convolutional neural networks for image-based Convolvulus sepium detection in sugar beet fields. Plant Methods, 16(1), 1-12.",
+      "dataset_urls": [],
+      "paper_url": "https://plantmethods.biomedcentral.com/articles/10.1186/s13007-020-00570-z",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O005",
+      "survey_file": "others/README.md",
+      "survey_line": 37,
+      "citation": "Wang, P., Tang, Y., Luo, F., Wang, L., Li, C., Niu, Q., & Li, H. (2022). Weed25: A deep learning dataset for weed identification. Frontiers in Plant Science, 13, 1053329.",
+      "dataset_urls": [],
+      "paper_url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.1053329/full",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O006",
+      "survey_file": "others/README.md",
+      "survey_line": 39,
+      "citation": "Fan, X., Zhou, J., Xu, Y., Li, K., & Wen, D. (2021). Identification and localization of cotton seedling weeds based on optimized faster r-CNN. J. Agric. Machinery, 52, 26-34.",
+      "dataset_urls": [],
+      "paper_url": "http://nyjxxb.net/index.php/journal/article/view/1178/1172",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O007",
+      "survey_file": "others/README.md",
+      "survey_line": 41,
+      "citation": "Bender, A., Whelan, B., & Sukkarieh, S. (2020). A high‐resolution, multimodal data set for agricultural robotics: A Ladybird's‐eye view of Brassica. Journal of Field Robotics, 37(1), 73-96.",
+      "dataset_urls": [],
+      "paper_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/rob.21877",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O008",
+      "survey_file": "others/README.md",
+      "survey_line": 43,
+      "citation": "Espejo-Garcia, B., Mylonas, N., Athanasakos, L., Fountas, S., & Vasilakoglou, I. (2020). Towards weeds identification assistance through transfer learning. Computers and Electronics in Agriculture, 171, 105306.",
+      "dataset_urls": [],
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0168169919319854",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O009",
+      "survey_file": "others/README.md",
+      "survey_line": 45,
+      "citation": "Champ, J., Mora‐Fallas, A., Goëau, H., Mata‐Montero, E., Bonnet, P., & Joly, A. (2020). Instance segmentation for the fine detection of crop and weed plants by precision agricultural robots. Applications in plant sciences, 8(7), e11373.",
+      "dataset_urls": [],
+      "paper_url": "https://bsapubs.onlinelibrary.wiley.com/doi/full/10.1002/aps3.11373",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O010",
+      "survey_file": "others/README.md",
+      "survey_line": 47,
+      "citation": "Tretyakova, A., Grudanov, N., Kondratkov, P., Baranova, O., Luneva, N., Mysnik, Y., ... & Lebedeva, M. (2020). A database of weed plants in the European part of Russia. Biodiversity data journal, 8.",
+      "dataset_urls": [],
+      "paper_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7606405/",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O011",
+      "survey_file": "others/README.md",
+      "survey_line": 49,
+      "citation": "Vo, H. T., Dang, T. V., Yu, G. H., Lee, J. H., & Nguyen, H. T. (2019). Analyze weeds classification with visual explanation based on Convolutional Neural Networks. 스마트미디어저널, 8(3), 31-40.",
+      "dataset_urls": [],
+      "paper_url": "https://koreascience.kr/article/JAKO201929064694763.pdf",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O012",
+      "survey_file": "others/README.md",
+      "survey_line": 51,
+      "citation": "Lottes, P., Behley, J., Chebrolu, N., Milioto, A., & Stachniss, C. (2018, October). Joint stem detection and crop-weed classification for plant-specific treatment in precision farming. In 2018 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 8233-8238). IEEE.",
+      "dataset_urls": [],
+      "paper_url": "https://ieeexplore.ieee.org/abstract/document/8593678",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O013",
+      "survey_file": "others/README.md",
+      "survey_line": 53,
+      "citation": "Sa, I., Chen, Z., Popović, M., Khanna, R., Liebisch, F., Nieto, J., & Siegwart, R. (2017). weednet: Dense semantic weed classification using multispectral images and mav for smart farming. IEEE robotics and automation letters, 3(1), 588-595.",
+      "dataset_urls": [],
+      "paper_url": "https://ieeexplore.ieee.org/abstract/document/8115245",
+      "survey_reported_info": "unknown"
+    },
+    {
+      "entry_id": "O014",
+      "survey_file": "others/README.md",
+      "survey_line": 55,
+      "citation": "Di Cicco, M., Potena, C., Grisetti, G., & Pretto, A. (2017, September). Automatic model based dataset generation for fast and accurate crop and weeds detection. In 2017 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 5188-5195). IEEE.",
+      "dataset_urls": [],
+      "paper_url": "https://ieeexplore.ieee.org/abstract/document/8206408",
+      "survey_reported_info": "unknown"
+    }
+  ]
+}

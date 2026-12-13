@@ -1,0 +1,9 @@
+{
+  "approx_seconds": 178.62646389007568,
+  "method": "Derived from fresh prepared-directory birthtime to completed manifest mtime; approximate,not instrumented monotonic runtime",
+  "duration_scope": "Source manifest/hash/label audit,4800newPhenoNPZpatches,andcross-split duplicate screening;oldWG/WMpatchesreused",
+  "actual_training_images": 961,
+  "actual_patches": 7699,
+  "new_extracted_pheno_bytes": 766090036,
+  "prepared_cache_bytes": 1206830292
+}

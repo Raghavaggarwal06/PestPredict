@@ -1,0 +1,196 @@
+{
+  "carrotweed": {
+    "images": 39,
+    "splits": [
+      "test"
+    ],
+    "field_groups": [
+      "negotino-carrots-entire-collection"
+    ],
+    "class_pixels": [
+      266501219,
+      26616081,
+      18503308
+    ],
+    "gsd_m": [],
+    "normalization": "uint8/255;uint16/65535;no fitted per-image display stretch"
+  },
+  "lcas_carrots": {
+    "images": 20,
+    "splits": [
+      "val"
+    ],
+    "field_groups": [
+      "lcas_carrots-2017-entire-field"
+    ],
+    "class_pixels": [
+      74990560,
+      7512298,
+      13888649
+    ],
+    "gsd_m": [
+      0.0004
+    ],
+    "normalization": "uint8/255;uint16/65535;no fitted per-image display stretch"
+  },
+  "lcas_onions": {
+    "images": 20,
+    "splits": [
+      "val"
+    ],
+    "field_groups": [
+      "lcas_onions-2017-entire-field"
+    ],
+    "class_pixels": [
+      89492958,
+      3385187,
+      3204535
+    ],
+    "gsd_m": [
+      0.0004
+    ],
+    "normalization": "uint8/255;uint16/65535;no fitted per-image display stretch"
+  },
+  "phenobench": {
+    "images": 300,
+    "splits": [
+      "train"
+    ],
+    "field_groups": [
+      "bonn-site-conservative"
+    ],
+    "class_pixels": [
+      270814380,
+      36423943,
+      1658046
+    ],
+    "gsd_m": [
+      0.001
+    ],
+    "normalization": "uint8/255;uint16/65535;no fitted per-image display stretch",
+    "statistics_scope": "Fixed8px stride; annotation-valid training pixels only",
+    "training_rgb_quantiles_01_50_99": [
+      [
+        0.0235294122248888,
+        0.007843137718737125,
+        0.0
+      ],
+      [
+        0.47058823704719543,
+        0.3764705955982208,
+        0.24313725531101227
+      ],
+      [
+        0.9098039269447327,
+        0.7607843279838562,
+        0.5882353186607361
+      ]
+    ],
+    "training_mean_rgb": [
+      0.49062708020210266,
+      0.38477659225463867,
+      0.25798457860946655
+    ]
+  },
+  "weedmap": {
+    "images": 557,
+    "splits": [
+      "train"
+    ],
+    "field_groups": [
+      "bonn-site-conservative"
+    ],
+    "class_pixels": [
+      67965648,
+      3272067,
+      2535777
+    ],
+    "gsd_m": [
+      0.0094,
+      0.0096,
+      0.0099,
+      0.0104,
+      0.0107
+    ],
+    "normalization": "uint8/255;uint16/65535;no fitted per-image display stretch",
+    "statistics_scope": "Fixed8px stride; annotation-valid training pixels only",
+    "training_rgb_quantiles_01_50_99": [
+      [
+        0.19607843458652496,
+        0.23529411852359772,
+        0.19607843458652496
+      ],
+      [
+        0.3333333432674408,
+        0.34117648005485535,
+        0.29411765933036804
+      ],
+      [
+        0.6000000238418579,
+        0.6078431606292725,
+        0.5647059082984924
+      ]
+    ],
+    "training_mean_rgb": [
+      0.34327298402786255,
+      0.3536158800125122,
+      0.3059036433696747
+    ]
+  },
+  "weedsgalore": {
+    "images": 104,
+    "splits": [
+      "train"
+    ],
+    "field_groups": [
+      "potsdam-maize"
+    ],
+    "class_pixels": [
+      34950932,
+      915459,
+      1573609
+    ],
+    "gsd_m": [
+      0.0025
+    ],
+    "normalization": "uint8/255;uint16/65535;no fitted per-image display stretch",
+    "statistics_scope": "Fixed8px stride; annotation-valid training pixels only",
+    "training_rgb_quantiles_01_50_99": [
+      [
+        0.1435568779706955,
+        0.14746318757534027,
+        0.15332265198230743
+      ],
+      [
+        0.4726634621620178,
+        0.44824904203414917,
+        0.40430304408073425
+      ],
+      [
+        0.7343862056732178,
+        0.7177844047546387,
+        0.7129015326499939
+      ]
+    ],
+    "training_mean_rgb": [
+      0.4636806547641754,
+      0.44440171122550964,
+      0.40866363048553467
+    ]
+  },
+  "cwfid_excluded": {
+    "images": 60,
+    "first_and_third_channel_identical_all_images": true,
+    "reason": "R-NIR-R acquisition;not RGB;no masks enter experiment",
+    "revision": "36290d0912a032f0bd1a5678ed55457ddafde217"
+  },
+  "carrotweed_revision": "2220f89bcae92650090db8502c090740f72f241f",
+  "manifest_sha256": "4f63f4be688bc3255289b19a05651ca9262c0a74a92fe12c80ef754e0cfd33f7",
+  "rice_access": {
+    "official_metadata_url": "https://data.mendeley.com/datasets/vt4s83pxx6/1",
+    "official_bytes": 5287951115,
+    "official_sha256": "e1cf031bc912da195ed61b7c0ea9016c8cffaf587ed82b5fd8b20ef06f386395",
+    "payload_downloaded": false,
+    "error": "403 Cloudflare challenge on file links; normalDownloadAll S3redirect also403;no bypass or data inference"
+  }
+}
