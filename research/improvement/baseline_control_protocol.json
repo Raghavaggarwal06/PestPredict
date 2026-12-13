@@ -1,0 +1,9 @@
+{
+  "model": "A_native",
+  "checkpoint": "results/multidata_B_v1/best.pt",
+  "policy": "native",
+  "patch_size": 256,
+  "threshold": 0.5,
+  "scope": "Score unchanged existing WG-only model as well as validation-selected scale/TTA baseline, so input resizing is not confused with retraining gains.",
+  "freeze": "Declared before fresh WE3DS2021 inference;no new training or threshold fitting"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "T512",
+  "architecture": "resnet18_unet",
+  "in_channels": 3,
+  "num_classes": 3,
+  "base_channels": 24,
+  "bands": [
+    "R",
+    "G",
+    "B"
+  ],
+  "normalization": "dtype_max_then_imagenet_in_model",
+  "seed": 42,
+  "patch_size": 512,
+  "overlap": 128,
+  "threshold": 0.5,
+  "canonical": true,
+  "source_sampling_weights": {
+    "weedsgalore": 0.3,
+    "phenobench": 0.1,
+    "carrotweed": 0.1,
+    "lcas_carrots": 0.1,
+    "we3ds": 0.25,
+    "cofly": 0.15
+  },
+  "epochs": 40,
+  "patience": 10,
+  "samples_per_epoch": 960,
+  "batch_size": 8,
+  "encoder_weights": "data/raw/resnet18-f37072fd.pth",
+  "output": "results/improvement_T512"
+}

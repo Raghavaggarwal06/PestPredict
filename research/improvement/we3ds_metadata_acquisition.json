@@ -1,0 +1,36 @@
+{
+  "url": "https://zenodo.org/records/7457983/files/WE3DS.zip?download=1",
+  "members": [
+    {
+      "name": "class_names.txt",
+      "bytes": 229,
+      "sha256": "1d93bb41daf40277fd94bfd7b97b969bd2b4aafb6842d10184f6e389c3c51799",
+      "crc32": "d10d9354"
+    },
+    {
+      "name": "class_colors.txt",
+      "bytes": 176,
+      "sha256": "b5ea80064f4a3573cf1af75544e12a85631c11dd2ab0a08daa22ade448b79f7d",
+      "crc32": "0d8ddbb3"
+    },
+    {
+      "name": "info.csv",
+      "bytes": 247718,
+      "sha256": "b18cea59f57023ac342223a28876374930dab2e37729e8c59f6551ab85d9da97",
+      "crc32": "183c8f50"
+    },
+    {
+      "name": "train.txt",
+      "bytes": 9240,
+      "sha256": "e0d97e1a53434c121aec6384cd69d741550ef200eda58205c5f46928753e2b90",
+      "crc32": "1796a403"
+    },
+    {
+      "name": "test.txt",
+      "bytes": 6168,
+      "sha256": "ed4de009a8012ce4c1e69c90de98344bf955e09710d302cbb82d2354a3995ce6",
+      "crc32": "7b745837"
+    }
+  ],
+  "coordinate_contents_published": false
+}

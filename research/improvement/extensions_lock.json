@@ -1,0 +1,14 @@
+{
+  "fixed_before_new_site_test": true,
+  "files_sha256": {
+    "protocol.json": "18f2e8b7b3cf92e3cbc6e3dcf926ca4853adf3e80750351369ba7fa176a56b15",
+    "ensemble_protocol.json": "f1bb2ffd4990c30f229772ac47d9a9c9b2e203262d6d672f76fdf693537190a3",
+    "baseline_control_protocol.json": "a2c974271d1c8760e918a538c261aff85e668001f18a4498d3ffb211654db023",
+    "additional_test_protocol.json": "5c6c0beab9e940ade800e2a9c1bca69c2b8681a57f00b3ab21cfed3908bcaff0",
+    "prior_model_lock.json": "6e66effd5c9530a740da9379cf6413becfa1e8dc42e2455f05c5443ed3e636d2",
+    "input_integrity.json": "ebaba995d80b7c0ca35e15cac8d255960e1cd5b4e830126880af0eb03c6ab845",
+    "cofly_overlap_audit.json": "bbbfc8d71796bbe09851ea713f2e98dc8c836aae2d1a46b3a0e387ef60ba12ee",
+    "we3ds_overlap_audit.json": "e4318ec909c5cdd4734b4a15cf1ddb8205c0eb4a22370533235407cfa8728103"
+  },
+  "scope": "Supplemental controls,labels/site limitations and image-only leakage audits fixed before new-site inference. Checkpoint selection remains validation-only."
+}

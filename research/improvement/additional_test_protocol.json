@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "protocol_sha256": "18f2e8b7b3cf92e3cbc6e3dcf926ca4853adf3e80750351369ba7fa176a56b15",
+  "manifest_sha256": "f553e8937146633999a5afbfc4b892840f87595c618abd9af402579abc6573d4",
+  "model_names": [
+    "A",
+    "S256",
+    "S512",
+    "T256",
+    "T512"
+  ],
+  "images": 557,
+  "source": "weedmap",
+  "scope": "Retrospective aerial COLLECTION holdout,not a proven independent-site test for T:WeedMap and PhenoBench share a conservative Bonn-site component. All overlapping WeedMap maps remain one field. No A/S/T checkpoint trained on these images;source previously inspected during older research.",
+  "policy": "native",
+  "threshold": 0.5,
+  "reason": "Use already available published aerial masks as a secondary diagnostic without waiting for new human annotation. Fixed before new WE3DS2021 inference; model hashes inherited from main validation lock.",
+  "no_training_after_outcomes": true,
+  "independent_site_for_transfer": false,
+  "possible_shared_training_site": "PhenoBench and WeedMap:bonn-site-conservative"
+}
