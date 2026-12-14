@@ -1,5 +1,13 @@
 # Datasets, labels and access
 
+## December 13 existing-label follow-up
+
+The source-role table and December 9 sections below describe earlier study snapshots. The [current follow-up](EXISTING_LABEL_IMPROVEMENT.md) preserves WeedsGalore 104/26/26, adds WE3DS published expert labels, retires Carrot-Weed 39 and LCAS-carrots 20 into training, and uses CoFly 113/23/36 with 29 buffered exclusions. CoFly negative pixels supervise combined crop-or-soil probability; they do not invent crop/soil masks.
+
+WE3DS has 2,568 official RGB-D images and 19 indexed IDs (void, soil, seven crop and ten weed species). Only 811 RGB/mask pairs are extracted: 492 training and 63 validation images from 2020, with 380 buffer exclusions, and 256 date/hash-sampled test images from the complete withheld 2021 campaign. Camera is XIMEA MC023CG-SY/SonyIMX174, genuine RGB 1600×1144, nominal 0.4 mm/pixel with varying heights. The two acquisition sites are separated but share one Austrian experimental farm. This is ground-camera/site evidence, not independent-farm or Indiana aerial accuracy. [Official CC BY 4.0 release](https://zenodo.org/records/7457983).
+
+Selected members have CRC/size/SHA256 checks; full-archive MD5 is explicitly not claimed for selective streamed download. Source GPS metadata stays ignored. New checkpoints and all raw/private imagery remain local. The native WeedMap collection test is retrospective and may overlap PhenoBench's training site; prior D trained on WeedMap and cannot use it as a test. [All measured outcomes and failures](EXISTING_LABEL_RESULTS.md).
+
 This is the practical access guide for a new teammate. Detailed research remains in [DATASET_AUDIT.md](DATASET_AUDIT.md), [DATASET_DECISIONS.md](DATASET_DECISIONS.md) and [DATA_CARD.md](DATA_CARD.md). Private field identifiers, original filenames, geographic coordinates and source paths are intentionally omitted.
 
 | Collection | Used for | Available in a clone? | Labels and rights |

@@ -1,0 +1,8 @@
+{
+  "manifest_sha256": "c493625e6ae2f4da0ee3b840f2ef9e9b2d9108808a1f84883340e18989bb7ce9",
+  "images_verified": 2075,
+  "primary_images": 1518,
+  "secondary_images": 557,
+  "source_files_unchanged": true,
+  "method": "Exact byteSHA256;multi-bandWG composite matches original manifest;no imagery or coordinate export"
+}

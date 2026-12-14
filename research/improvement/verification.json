@@ -1,0 +1,18 @@
+{
+  "local_tests_passed": 147,
+  "local_test_log": "results/improvement_pytest_final.log",
+  "ruff_and_format": "passed;111Pythonfilesformatted",
+  "compileall": "passed",
+  "public_baseline_smoke": "passed",
+  "hosted_ui_smoke": "passed;privateviewblocked",
+  "methods_ci": {
+    "commit": "d22bbe7c2d2934732ece5318f015ec6eb5ee0ee9",
+    "run_id": 49177989702,
+    "status": "success",
+    "url": "https://github.com/Raghavaggarwal06/PestPredict/actions/runs/49177989702"
+  },
+  "new_expert_requested": false,
+  "new_model_deployed": false,
+  "private_imagery_or_coordinates_published": false,
+  "new_public_files_privacy_audit": "passed"
+}

@@ -1,0 +1,8 @@
+{
+  "model": "prior_D_native",
+  "policy": "native",
+  "threshold": 0.5,
+  "reason": "Report unchanged prior multi-source inference alongside global validation-optimized inference;global macro selection tradesWE3DSrecall forLCASperformance,so both controls are necessary.",
+  "fixed_before_fresh_test": true,
+  "training_after_test_forbidden": true
+}

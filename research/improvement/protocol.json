@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "objective": "Improve using existing published expert labels without requesting new human annotation. Preserve original model,metrics,raw/private imagery,and prior experimental evidence.",
+  "historical_tests": "WG official test,LCAS and Carrot-Weed/CoFly outcomes have already been inspected. They can support retrospective diagnosis but are not newly blind tests. Carrot-Weed and LCAS carrots are explicitly retired from test/validation and admitted to the new transfer training pool;their new training results must not be called held-out accuracy.",
+  "corn_specialist": {
+    "train": "WG official104scenes",
+    "validation": "WG official26scenes,fullnative",
+    "test": "WG original26scenes;legacy within-field spatial holdout",
+    "models": [
+      "S256:ImageNet ResNet18 U-Net,native256 crops",
+      "S512:samemodel,512context"
+    ],
+    "budget": "max40epochs,patience10,seed42,960samples/epoch,effectivebatch8,AdamW encoder0.0001 decoder0.001,cosine min0.00001,weightedCE+0.5weedDice,gradientclip5;encoderBNstatsfrozen;no initialprojectcheckpoint"
+  },
+  "transfer": {
+    "training_candidates": [
+      "WG officialtrain104",
+      "PhenoBench fixed300officialtrain",
+      "Carrot-Weed entire39collection",
+      "LCAS carrots entire20field",
+      "WE3DS2020 training spatialband",
+      "CoFly113spatialtrainingframes;oldwhole-sourceexternaltestretired"
+    ],
+    "validation": [
+      "WG officialval26:spatialnotindependentfield",
+      "LCAS onions entire20field:independentgroundfield",
+      "WE3DS2020 spatialvalidationband:withintrainingfield",
+      "CoFly23spatialvalidationframes;withinfieldnotindependent"
+    ],
+    "fresh_test": "WE3DS2021 complete acquisition component,deterministic256image subset balanced across acquisitiondates;wholecomponent excluded from training,validation and policyselection",
+    "models": [
+      "T256:ResNet18 U-Net with verified nominal GSD resampling",
+      "T512:same data/model with512context"
+    ],
+    "source_weights": {
+      "weedsgalore": 0.3,
+      "phenobench": 0.1,
+      "carrotweed": 0.1,
+      "lcas_carrots": 0.1,
+      "we3ds": 0.25,
+      "cofly": 0.15
+    },
+    "canonical_gsd_m": 0.0025,
+    "unknown_gsd_carrotweed": "fixed0.25appearance-scale during training,not claimed physical calibration;source paper gives only approximate cameraheight",
+    "budget": "same40epoch/960samples/effectivebatch8recipe as specialist;full validation per epoch;no center-only checkpointselection"
+  },
+  "we3ds_integrity": "Official Zenodo7457983 CC BY4.0. Retrieve selectedRGB/masks plus small metadata using strict byte ranges,verify each ZIPmemberCRC+size and saveSHA256. EntirearchiveMD5 cannot be claimed for a selective download. No depth or raw geocoordinates in Git.",
+  "we3ds_split": "Before model inference: assign complete2020 and2021 acquisitions to distinct conservative sitecomponents using originalGPS;verify componentseparation. Use2020 easting75thpercentile band boundary with5m exclusionbuffer eachside for spatialtrain/val;testall2021 component. Missing2021GPS stays with its completeheldout campaign,never assigned to training. Public manifests use imageIDs/groupIDs and contenthashes,not exactGPS.",
+  "we3ds_sampling": "All retained2020train/valimages;2021test choose256bydate-proportional largest-remainder quotas,then ascendingSHA256(42/date/filename),independent of predictions and mask density. No class-based testselection.",
+  "we3ds_classes": "Verify index encoding from officialclass_names/colors and actualmasks before use;voidignored,soilbackground,seven sourcecrop species mappedcrop,ten weed species mappedweed. Do not call singleplantplots natural commercialfarm prevalence.",
+  "evaluation": "Probabilitymaps restored to originalpixelgrid after scientificGSDresize;nativeexpertlabels remainunchanged. Primarythreshold0.5,hannblending,size256/overlap64 orsize512/overlap128asrecorded. ReportweedP/R/F1/IoU,crop/meanIoU,FPR/FNR,crop-to-weedFP,field/source/date/crop-presence strata,FP/FN,latency/memory. Keep same sourcepixelcoverage across methods.",
+  "inference_policies": [
+    "native:unchanged inputgrid",
+    "gsd:knownnominalsourceGSDto2.5mm",
+    "gsd_flip:samephysicalresize plus mirroredprobabilityaveraging"
+  ],
+  "selection": "Use full validation labels only. Specialist epochs by WGweedF1;transfer byequalmacroF1 overWG,LCASonions,WE3DSspatialvalidation,CoFlyspatialvalidation. Select source specialist and transfer model separately;report allruns. A candidate policy must improve validationweedF1 without reducing weedrecall bymore2pp or increasingcrop-to-weedFP bymore1pp against corresponding baseline,pervalidatedsource;otherwise markineligible. No thresholdfit:primary0.5 retained.",
+  "test_lock": "Freeze modelhashes,configs,manifest and chosen inference policies before any newWE3DS2021modelpredictions. Evaluate once after lock. If outcome fails,retain failure;do not restart experiments based on it.",
+  "limitations": "Two nearby Austrian farm sites and ground-camera imagery do not demonstrate independentfarm/aerial/Indiana generalization. WG singlefieldscore remains singlefieldscore. One seed exploratory;no pixelbootstrapconfidence intervals. Never train on predictedmasks as experttruth.",
+  "resources": "LocalM3Pro18GiBMPS;benchmark512batch8 before longruns,fall back tobatch4withgradientaccumulation2ifneeded and document. No paidcompute or private data transfer. Newweightsstaylocal;no automaticRenderdeployment.",
+  "private_data": "Dhyan original imagery remainsunchanged andunlabeled. No private imagery/coordinates inGit;no accuracy claim or private supervised training. A saved-region inference-onlycomparison may be prepared locally after validation selection,clearlyunverified.",
+  "cofly_spatial_split": {
+    "train": 113,
+    "val": 23,
+    "test": 36,
+    "excluded_buffer": 29,
+    "method": "Complete sourcealreadyinspected;retireitfromexternaltestrole. Long-axis60/80percentilebandswith10mbufferoneachsideoftwoboundaries. Minimumretainedtrain/valcenterdistance26.6m,val/test23.5m,train/test71.5m. Verifyimage-onlyoverlap beforetraining;publishIDsnotGPSfilenames.",
+    "test_scope": "Retrospectivewithin-fieldspatialholdout,notfreshindependentfield."
+  },
+  "partial_labels": "CoFlynegativepixels representallowedset{background,crop},encodedinternal3onlyformarginallikelihoodloss;positiveweed2. Nevertrainnegativepixelsasverifiedsoil/crop. SemanticcropIoU unavailablethere.",
+  "sampling": "Allnewrunsuseexpert-training-labelcenteredcrops:40%weed,30%crop(ifavailable),30%uniform;sourcebalancedscenes. Moderate sharedrotation/flips/gain/gamma;canonicaltransfertraining adds0.8..1.25apparent-scalejitter. Carrot-Weed unknownGSD uses0.125..0.5appearance-scaleaugmentation,notphysicalcalibration.",
+  "annotation_ignore": "PreserveRGBcontextatannotation-ignored/unknownplants;onlyphysicalpaddingiszeroed. Ignoremaskisnotaninputnodata mask.",
+  "acquisition_transport": "AfterHTTP429onmanysmallrequests,respectRetry-Afteranduse2streamedcontiguousRGB/annotationZIPspans,max8GiB;depthomitted;extractonlyselected811pairs."
+}

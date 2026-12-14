@@ -1,5 +1,7 @@
 # Dataset selection strategy
 
+**Study snapshot:** the later [existing-label follow-up](EXISTING_LABEL_IMPROVEMENT.md) adds WE3DS and new spatial/site splits. Its [measured results](EXISTING_LABEL_RESULTS.md) are separate. Carrot-Weed and LCAS carrots are training data in that follow-up; their original holdout results below remain historical evidence.
+
 Protocol frozen December 13, 2026, before new validation/test predictions. [Machine-readable protocol](../research/expansion/protocol.json) and [complete catalog](WEED_DATASET_MASTER_AUDIT.md).
 
 The objective is field transfer, not the largest patch count. The prior single-field improvement did not transfer to CoFly cotton: all existing models had less than 2% weed F1. Those CoFly outcomes have already been inspected and cannot become a new blind test merely by renaming a split.

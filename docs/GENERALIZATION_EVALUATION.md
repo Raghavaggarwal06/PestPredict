@@ -1,5 +1,7 @@
 # Generalization evaluation — December 13, 2026
 
+**Study snapshot:** the later [existing-label follow-up](EXISTING_LABEL_IMPROVEMENT.md) adds WE3DS and new spatial/site splits. Its [measured results](EXISTING_LABEL_RESULTS.md) are separate. Carrot-Weed and LCAS carrots are training data in that follow-up; their original holdout results below remain historical evidence.
+
 The preregistered **validation** rule selected ResNet18 + augmentation for research comparisons, with crop harm considered before test results. This is not an operational deployment approval. On the fresh Carrot-Weed ground collection, weed F1 is **1.47%**, versus **10.56%** for the existing WG-only model (-9.10 percentage points). On the previously inspected CoFly aerial diagnostic it is **2.30%**, versus **1.89%** (+0.42 points). These results do not establish Indiana corn/soybean accuracy or broad aerial generalization.
 
 [All models, including failed runs and crop harm](MODEL_BENCHMARKS.md) · [Complete scene/field confusion counts](../research/expansion/benchmark_summary.json) · [Density strata](../research/expansion/density_strata.json).

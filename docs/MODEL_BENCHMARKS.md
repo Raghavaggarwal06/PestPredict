@@ -1,5 +1,7 @@
 # Model benchmarks — December 13, 2026
 
+**Study snapshot:** the later [existing-label follow-up](EXISTING_LABEL_IMPROVEMENT.md) adds WE3DS and new spatial/site splits. Its [measured results](EXISTING_LABEL_RESULTS.md) are separate. Carrot-Weed and LCAS carrots are training data in that follow-up; their original holdout results below remain historical evidence.
+
 All values below are **measured**, with weed softmax threshold 0.5, native 256 px windows, 64 px overlap and Hanning probability blending. Three-class IoU uses argmax separately. FPR is FP/(TN+FP); FNR is FN/(TP+FN); crop→weed FP is threshold-positive pixels among reference crop pixels. No background-dominated overall accuracy is reported. Undefined or unavailable metrics are N/A.
 
 [Complete numerical evidence](../research/expansion/benchmark_summary.json) · [Model/data locks](../research/expansion/locked_models.json) · [Extra frozen comparators](../research/expansion/additional_locked_models.json) · [Dataset roles](DATASET_SELECTION_STRATEGY.md).

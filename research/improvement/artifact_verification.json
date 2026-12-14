@@ -1,0 +1,12 @@
+{
+  "private_prediction_outputs_checked": 50,
+  "all_crs_affines_masks_thresholds_preserved": true,
+  "geojson_pixel_roundtrip_tolerance": 0.001,
+  "maximum_symmetric_difference_pixel_area": 0.0005350112823592584,
+  "original_five_benchmark_model_config_hashes_unchanged": true,
+  "primary_six_model_native_gt_coverage_identical": true,
+  "private_accuracy_calculated": false,
+  "original_massive_orthomosaic_opened": false,
+  "imagery_or_coordinates_published": false,
+  "blinded_annotation_package_unchanged": true
+}

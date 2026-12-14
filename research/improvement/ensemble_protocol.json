@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-13",
+  "models": {
+    "E256": [
+      "A",
+      "S256"
+    ],
+    "E512": [
+      "A",
+      "S512"
+    ]
+  },
+  "probability_weights": [
+    0.5,
+    0.5
+  ],
+  "policy": "native per component at its own trained context size; probability mean on original pixel grid",
+  "threshold": 0.5,
+  "validation": "WG official26 full images only; compare toA native,requireF1increase/recalldrop<=2pp/cropFPincrease<=1pp",
+  "test": "Both fixed methods on WG official26 retrospective spatialholdout; no independent-field or freshsite claim for these corn-only ensembles",
+  "selection": "Freeze componenthashes and validation choice before ensembletest; no weightfit, thresholdfit or retries",
+  "cost": "Two models; research only; no deployment"
+}

@@ -1,0 +1,153 @@
+{
+  "by_source": {
+    "weedsgalore": {
+      "images": 26,
+      "precision": 0.7825678054063812,
+      "recall": 0.8718656734427918,
+      "f1": 0.8248068180412876,
+      "iou": 0.7018478584657627,
+      "weed_prevalence": 0.05312350427350428,
+      "predicted_coverage": 0.05918536324786325,
+      "valid_pixels": 9360000,
+      "confusion_matrix": [
+        [
+          8742312,
+          120452
+        ],
+        [
+          63713,
+          433523
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.013590794023173808,
+      "false_negative_rate": 0.12813432655720824,
+      "crop_pixels_predicted_weed": 27658,
+      "crop_to_weed_false_positive_rate": 0.1482327089530241,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            8525298,
+            50159,
+            100722
+          ],
+          [
+            9176,
+            148676,
+            28733
+          ],
+          [
+            41424,
+            15006,
+            440806
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.976912329279795,
+          "crop": 0.5905700099304866,
+          "weed": 0.7033865174384186
+        },
+        "mean_iou": 0.7569562855495668,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    },
+    "cofly": {
+      "images": 36,
+      "precision": 0.008500753194706495,
+      "recall": 0.13773061751923743,
+      "f1": 0.016013171198071968,
+      "iou": 0.008071208420139492,
+      "weed_prevalence": 0.031535343123070984,
+      "predicted_coverage": 0.510940875771605,
+      "valid_pixels": 33177600,
+      "confusion_matrix": [
+        [
+          15323644,
+          16807689
+        ],
+        [
+          902164,
+          144103
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.5230934241041292,
+      "false_negative_rate": 0.8622693824807626,
+      "crop_pixels_predicted_weed": 0,
+      "crop_to_weed_false_positive_rate": null,
+      "semantic": null
+    },
+    "we3ds": {
+      "images": 256,
+      "precision": 0.3138151203525822,
+      "recall": 0.4487966073374747,
+      "f1": 0.3693600720566954,
+      "iou": 0.22651234385175537,
+      "weed_prevalence": 0.008189040593708202,
+      "predicted_coverage": 0.011711397563240005,
+      "valid_pixels": 468465012,
+      "confusion_matrix": [
+        [
+          460864062,
+          3764671
+        ],
+        [
+          2114570,
+          1721709
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.0081025359230205,
+      "false_negative_rate": 0.5512033926625254,
+      "crop_pixels_predicted_weed": 3524155,
+      "crop_to_weed_false_positive_rate": 0.4059696805594578,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            455653964,
+            29758,
+            264178
+          ],
+          [
+            3454240,
+            1404389,
+            3822204
+          ],
+          [
+            2037652,
+            27934,
+            1770693
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.9874613587724571,
+          "crop": 0.16071236278433718,
+          "weed": 0.22349725679288815
+        },
+        "mean_iou": 0.4572236594498941,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    }
+  },
+  "macro_source_weed_f1": 0.40339335376535174,
+  "seconds": 35.87450199993327,
+  "policy": "gsd_flip",
+  "patch_size": 256,
+  "threshold": 0.5,
+  "scope": "Full native expert label grids; no center-only scoring",
+  "checkpoint_sha256": "5381b6407bce8239ef9221cbc96b5f4405b4451a0f87a54c5b1f3790dae5c404",
+  "scene_metrics_file": "research/improvement/metrics/test_prior_D.json"
+}

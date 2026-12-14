@@ -1,0 +1,27 @@
+{
+  "name": "S256",
+  "architecture": "resnet18_unet",
+  "in_channels": 3,
+  "num_classes": 3,
+  "base_channels": 24,
+  "bands": [
+    "R",
+    "G",
+    "B"
+  ],
+  "normalization": "dtype_max_then_imagenet_in_model",
+  "seed": 42,
+  "patch_size": 256,
+  "overlap": 64,
+  "threshold": 0.5,
+  "canonical": false,
+  "source_sampling_weights": {
+    "weedsgalore": 1.0
+  },
+  "epochs": 40,
+  "patience": 10,
+  "samples_per_epoch": 960,
+  "batch_size": 8,
+  "encoder_weights": "data/raw/resnet18-f37072fd.pth",
+  "output": "results/improvement_S256"
+}

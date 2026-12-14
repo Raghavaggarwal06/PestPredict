@@ -1,0 +1,3907 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "2023-06-15_0472",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "88966db9e0046e0f692f2d203271811aa3f573908af4c43404848d7875ded78b",
+      "labels_sha256": "99e0f0992f4ca62b579171e8f975413b35b5889904fee312ce7534801fcd0403",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        183385,
+        49571,
+        127044
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0763",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "590799292c8acbb3bc4add91f7fe9fb334f17d6e0df48fea0bbf744d9609dbe0",
+      "labels_sha256": "be72d1eb527d9886773bbcfd1008843f27741fdc1c2e67c2c3561684770bd0e8",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        166028,
+        40948,
+        153024
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0157",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8e7455380063a0a236be1f37ccc3b17a7014bc83341bbc3d1d6e241edee085aa",
+      "labels_sha256": "c13dc4c8cb37fc97f7df61dd228e50e62ba30f128d680476f7d852abf0bd6fca",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        301376,
+        12992,
+        45632
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_1056",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "645e73b2d910390007f2fcbeda71341aea727400edb56033741e312a96a71498",
+      "labels_sha256": "9263a42da6153d99f259988c7baee944e56b8fd2ca4de584f2b740d02ce85b93",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        187119,
+        51893,
+        120988
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0454",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "4f38f7daeb6a170990e2526ca12f73ba902114424cdd2655ece4bd746c17d153",
+      "labels_sha256": "17a62100d661396abfc7146faf1c54b613b9a616a562c939a4f64e2aac596b93",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        207381,
+        23238,
+        129381
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0728",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "50d1b35f701e218a41fde181023db45dd11fccc47b313b67ff4b274560453d8e",
+      "labels_sha256": "5177fa3080a5ca8fdcf52490a4aa2657a697fd865b58fe8604c3b2580120e765",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        227265,
+        49366,
+        83369
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0996",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "0921d345ffe70b8c097b0246647f506031cfdf40a26c4dd7693a4753ba7beb06",
+      "labels_sha256": "5cef18e80a7aca2ee09318b770642d9d13e733ab6eea62f9ea70b37ffb9ac27c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        165296,
+        44569,
+        150135
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0197",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "c103d3c04fad1968a89ab2591f08ef412f4bc05f3818c2bb029dedd1643282ad",
+      "labels_sha256": "9f212df5874f6544595c07a6cda4a8c393cd8992e0cf5053362731b201cd9734",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        338949,
+        13482,
+        7569
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0473",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "47bae27bfe7aa5168ee7fab832d5d9f80c42acfd0f71377fe25189268b322862",
+      "labels_sha256": "df3f7dea7a59aa2ab7b505dbe055eb3d8b4ad7cfce59fc507423be6facd95079",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        323777,
+        15984,
+        20239
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0760",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "735f2564e550f779418b46fd9f9eeaf1cc1e0f874e5ffe298df0cd762c46df63",
+      "labels_sha256": "f28acfbf3e6819ba2a13e6e1c058f5949c5137ecea74119b473a8ccb3e573446",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        312849,
+        15433,
+        31718
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0188",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "758cabd9392f97713169d0479d2d8fb0cd2fa51499103c12cd6f71a35c91d614",
+      "labels_sha256": "350394d0dedbf012baaecfbb7f8d2784fe942edf41889d05b7c9abb11f2082c8",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        345202,
+        6815,
+        7983
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_1048",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "56a2ec60b0927431a26bb4338df3d2d3f4a0d72405960b60fec0adb2b550605d",
+      "labels_sha256": "4ea465132d5134fd85ed788340c630296ca67cb2a225c50101c473c5b4c751cf",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        330580,
+        10601,
+        18819
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0455",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "ead412af60e3ffef4cbdc0d24e94201e86a391e8ab3733d3120c7f68020f6775",
+      "labels_sha256": "e5bed3aef60ed3ac94e290eb5b7ec21f07e4b205d19643c538772c6319c5195b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        333401,
+        7463,
+        19136
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0728",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d9cc7c96c5b8e3964087408fbe6c2a0eb47accfb04f8f7eda3bca56b7343cf09",
+      "labels_sha256": "e8fd4d66cbeba3516ab40b7a2735fe1c29c8e415af1b9267b731e6d9434b9c14",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        323837,
+        10081,
+        26082
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0989",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "74adccde66541bc0e2100b4f34cc3a71ec512dfe1e2f13074696951c4105f3d6",
+      "labels_sha256": "240ed91f142f6bd57da944ed5ba8850dbd69398cea857a990cb9c3d07845a86b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        318227,
+        12699,
+        29074
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0267",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "346d549871354f7c82fc0998dbd1985fe23c92436210b4272cd87419eaf86661",
+      "labels_sha256": "f4c77166fd675e08aa6eb66e2a6fb2fa15eb134a0cbf6ede8d29f6cdfa76a220",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        333352,
+        15745,
+        10903
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0353",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "6f937e54b828a3be0087b57fc369679c14d2c6a8170fbf1e3767fb77b8c53097",
+      "labels_sha256": "0c3c0b4c74152e71cf474ea9bb623ecfe8e739842cae52bebe2b2f7c444de864",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        333825,
+        13907,
+        12268
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0764",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "90c7429fb94807c6ab63e60a7c9af0bcbcbd87a4ad260dfdeab82b3f7f91a090",
+      "labels_sha256": "100381628ff1f19d603d9187120db8a535b479279d61c3aa0e9e087d29370299",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        304756,
+        20794,
+        34450
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0156",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a86e6cf5fb58372c22231c3b81305e9b8538f2d788a854b7fc8a26b402992173",
+      "labels_sha256": "dd8fc8085c9aed92c090cfde78379085e9bedf7aeb209a6a21ce4db52c230c96",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        345620,
+        10257,
+        4123
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_1052",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8c34eaf773cc6b650e8ff8f36f80d3aa1189de4f557c612962c5aa67eeb61b1e",
+      "labels_sha256": "f11bcd6b836982b050229ca515d090026c89fdb25f396dd3ce24cde9d0e9a566",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        328621,
+        10581,
+        20798
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0451",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "819eced67354a3ec113aaf077ebfdfca17825d1c55669f51d23a378dbeaaf5fe",
+      "labels_sha256": "2117b61913cb956a6201e8875ea4054135d65ceedc124d33837eb2c3208d898a",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        340263,
+        8683,
+        11054
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0725",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8471bc422f72755f59e69148a60a388cc1918a7b9f4558199528b8bd405219d0",
+      "labels_sha256": "4043f7d3dedf8a8deca777f17202dad55ee41c4e4b12cf9168caef6c6a229fab",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        339665,
+        4647,
+        15688
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0922",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "98b4d656f0b478032809f8e468380e2b87ae770b18bd7fa0747b213e86a21fe9",
+      "labels_sha256": "4298b322a8cafb44b737f75d2b978b0eb96314cd7dbfca768c5234faf72b487d",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        328515,
+        7172,
+        24313
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0200",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d0e2f3d24174b977d5ac509b9a15401b29743ad405c1142f041691606cf8eb95",
+      "labels_sha256": "86cbd207755cf7c5d44a8c9cdea87ab1d10b5782a640e34370d43b3cf7e5e9cc",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        343740,
+        5042,
+        11218
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0405",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "5636f6ba2f5463efe3d7766eb1ca8cf2df10092bbd7eb3fc8d74816d45f94b5e",
+      "labels_sha256": "463868e5fa716a526918be832cada53a4ffc9b1b77e4f3ed10afc39a10d8a912",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        329184,
+        13667,
+        17149
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0680",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "32b6bcf9cabcd26f8658cd5800ff281744e6bbeb695e62c95f1e71c9c2653dbb",
+      "labels_sha256": "3767052bd33f2b757f7ac1bcef146a7d89fa00081ab7e9ab2924afa4fe873a49",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        322591,
+        20691,
+        16718
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0225",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "1ee61aa7ebee1f1456c1dfb48963a81cec3145ac53550a7ab169334f47caaa74",
+      "labels_sha256": "f81b8b64e277de80f5229b4bd15a0af4f73a763a8563bea73d9a9bcfd62e5caf",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        344633,
+        9549,
+        5818
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0945",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "3c735d045feda5717dd650b21c6e9821b04fce0e5fd44b0399c5b56cb1f221cc",
+      "labels_sha256": "ff9c60e147443e3ebec8d7ee68f293a0d508b34d99599eca46fd31a65bbe33b5",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        323460,
+        15498,
+        21042
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0368",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d865df003f31bc93b31a077263cba551617b5d207b68967f6b927bbc3ea4df60",
+      "labels_sha256": "9bb41403acb5cef227068fb1103dc73bdc0415375c5e924725b3e95e7f6c5d3c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        335792,
+        7410,
+        16798
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0658",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "35b86363b84c19d14b5eafe36a72ea02567ac580e831c786cf9113c641a6c8b8",
+      "labels_sha256": "ff07783ac00b33545503c7a78d43420cd103bf47c6c30c3bbeb6048ebc12c4a5",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        314772,
+        5052,
+        40176
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0917",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "2935bbbe16af283696dae6093f68905360c2ba5880f3d75a7959aa40f23ab328",
+      "labels_sha256": "ca2b854fd61ecde73b9ab5ee905f52b92ea6767ca1474359b9e411e55c1b3a1b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        325652,
+        17791,
+        16557
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0264",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "0225a226b3ca83d43f081f6bd16e90e8741beba4afaf831028081fe7451922fe",
+      "labels_sha256": "db2f6ca58c0d8193e435b8a4df04e26bbae7fc0d05ddd4a1354b0a29b3fec307",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        328926,
+        14451,
+        16623
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0484",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "ae25bcd09c02485f75d8f91b83ff037865fca7abb7a95aa3e4e481d35a9ceb9b",
+      "labels_sha256": "bf4e237ad0ff30c5cb1df4be691d8728d705f4bb54446a01f79fb94cc47eb21e",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        316971,
+        14017,
+        29012
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0625",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a52e8ebbadab867e3253eb27e55562484e6467237de1447f10b22e340435a1c4",
+      "labels_sha256": "5d809a309570196d2eef5963cd382c3c0aa662fd373c63cff9044ffa834a51ba",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        298883,
+        24135,
+        36982
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0258",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "38c0c4a7a1a7f7b6320f981a448d3ffd57ccf251fcf3cfcbf00635a922198511",
+      "labels_sha256": "415fc54dba83f92fea869553b023e3bb581ce758cf834be072790bced158a1f5",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        331151,
+        17051,
+        11798
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0942",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "06beb8c4d88262118db7927f63e5198e98034949b3811a31c80688acce19ddc6",
+      "labels_sha256": "66b9bb48f86d36b10894a7bd03e9d1ea06585e159270e8c2dd32cec10d959bf3",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        324643,
+        14479,
+        20878
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0372",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a600967d98d5f6f448ff1012d187d7e2f04125be33467ac52b0985d18c406213",
+      "labels_sha256": "b4ccf6202767c0ae0d90d25d1313ea8433237671496de6326ad8bcd90b4029ab",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        346332,
+        5452,
+        8216
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0656",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "02cdfa6df7682d38a61887a8cb05804d769251221e3762d1ecd81a14c2d220dd",
+      "labels_sha256": "00d0b7c3830ec485f98e3599b1610274f9c6e7d1d5b3e450691b965f35d8255e",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        335112,
+        8835,
+        16053
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_1062",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "5ce0a13d3cc8ed6c24312e26d63b1ffda1265662c5cffb20079c28b2463c9922",
+      "labels_sha256": "bdba2e0239a123cbc116321f40e2cbb82f90c773f532e4dfaa8b8658821daf3f",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        329830,
+        6565,
+        23605
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0078",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "c90d92f9bfe07245997dce57da0e905e303d15cf04d16be0d3790426807ae93a",
+      "labels_sha256": "c0bd7b5a0b75766823171c115490a6080b3273f9652fc281baa33ff6954e5e1f",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356847,
+        2233,
+        920
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0432",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "e5e3953a526520605d029faf21069221f65667080875f17d22d9e73968ee6f5e",
+      "labels_sha256": "b7c84384c6f7ba51ce1418b9645ad41d0a7df90b85eded92a2bbda661e69c485",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        351431,
+        4397,
+        4172
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0760",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "4948e73886c0779e1a72ef1a33321871555818179fa46dfc88727a31df254190",
+      "labels_sha256": "96f1f4c93a4e72f3a1389e6929e4447ab5a7175be6be0f074bfa5d08e3d24aee",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        351246,
+        2092,
+        6662
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0086",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "eb398db5f993e477475ad2cba17599befd30f20ba2a67a708010dc9143a0242a",
+      "labels_sha256": "f73389ba3edb84458dfa76d568d83fc56391f80f8baa3d8d2c94343f647c7630",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356062,
+        2015,
+        1923
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_1025",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "409c45335a223d4e637f491ace0f676be33e5d555e08508168ab413399b0561e",
+      "labels_sha256": "cb47c517a0ebb6fe7472154a4346d6faf154de77d7273aca05b6d0536861b2e7",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        351226,
+        5806,
+        2968
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0450",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "58d40fe0880fecbea52b68a1c230abfa2b28c07bbdf187c3833a5a2c70818c3a",
+      "labels_sha256": "e50ac5ca0e014e6bcffc7fe3962abcdab627ccd033e624cd0dcc2a6f8a96f091",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        354135,
+        2630,
+        3235
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0727",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "546265fc142e4026b1456bf4497b57e4ea33226b5947a03e14420d632c2451aa",
+      "labels_sha256": "cb0cfa5f191a352a56be8274689bdcf0611c0d159e702e712d45677cee193585",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353234,
+        2296,
+        4470
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0945",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "74c8b7ee34b2c16b72a7cb84d707991515d91ddfd436a9785e685d3477ae09f0",
+      "labels_sha256": "283a0e852269f6d1013023343d5f8377402d81c746eb2bed6eb58978f47a56cf",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        350742,
+        4765,
+        4493
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0147",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "1fce072de775783cc3e935d084ece647ad48319421cdde9dd6ae381ba44ffd88",
+      "labels_sha256": "43d06c1db1ad2e03c6288bc2971d7f867ceb78f3f64b33223a88f26efc23be4c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        352046,
+        6338,
+        1616
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0340",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "7324eda90c447f259aa1b295e2e7ab249e4cb414c961f68473baeb9248eb60db",
+      "labels_sha256": "9bc65243a657b5364c3301500b0a0a79b01e27def490283ce8e8a6f6b43a7bf1",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355350,
+        3353,
+        1297
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0756",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "76b0865d9526cb15d26f498644d67fd01b373b31a0e4dffb7fffdae65bf7015f",
+      "labels_sha256": "2d996be72d50d33e4d30c3dd19f57870409e29a3ba6b089dadfd68a8a71e1f29",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        347939,
+        6605,
+        5456
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0049",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "650a53e48506e9d8352f2b58a5e82986236676a1adfa30a9f2af2e428d5aa621",
+      "labels_sha256": "3177ab103f76fe2b6da0239e77e22edea9123d066ec996ff6d2c74984ac17051",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        354635,
+        4145,
+        1220
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_1021",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "46b59fbca46fc8ab9183b978d930e08c4e7f83400b5416e0565c119b9a3d7885",
+      "labels_sha256": "c8202e20980bb4998de22d88d29088d22c5f0b43293fe77819b3bfe3c42b581b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349310,
+        5474,
+        5216
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0454",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "0f678ebb327a3dad88536fa451add1f5bfd4a77fc4175a0df33658d913d8c0bd",
+      "labels_sha256": "f53be442d6f1c55baab4df020f900441fc37e2ed2d90a469e391a47e9403eed2",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        354204,
+        3842,
+        1954
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0730",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "559f54522eb5e52827be6962905e607d651083789d4c3ef6dafea3c8f8b977a0",
+      "labels_sha256": "042b5dc33a6ecfea942633073609a2163ed0c30ca1992fc9ef413459700438d0",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355792,
+        2201,
+        2007
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0875",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d3894298f400c61fb4a74408968f7adcc7249ad8d413c9997c4c30e728322086",
+      "labels_sha256": "efd71290a0be00e4a5058ba6e8d3baafa736479408db4cc67cfab6f86693f96b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        350822,
+        4970,
+        4208
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0075",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "046c44eeba049a21aa35867a4ea35281087748fe0be20b8401921c717677f60c",
+      "labels_sha256": "bd95dffc3c7a61ba880ed9e17b714167265a9deb1fe8f02f25100639d66943c1",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357335,
+        1643,
+        1022
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0360",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "1d344b61532c0eaa54f4d28704d5ca99662d56d570489466edfec287a121fbd0",
+      "labels_sha256": "a10e127a40228b742681e8f1d046d615e641d992e8e9cbb65db98dc265bee915",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349668,
+        8751,
+        1581
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0639",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "ac5f8c5dc40dfedac6f99a902951e422ce33a5d4dde5c7dccbce1219640f54d3",
+      "labels_sha256": "4b991852a70bcd39c478cb9362f4fe03e80ec5361f91a85064b77ec202391117",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353323,
+        4784,
+        1893
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0120",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "5bf4bfc4f5d731ec1a01da2865d0d4fa2457dfe84b2e745a7db1d6beafa24ee2",
+      "labels_sha256": "3186d106b2e31f4aefc002e1e5b4b5aa4fa774cac72c3d186c7738ab224df5b2",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355288,
+        4024,
+        688
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0923",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a2079e6405efcd076111743466b80199ebd8c5939b3ad563c99a176c3ab1fe72",
+      "labels_sha256": "29f60fdf86a2f1b5ab04c7c59c81adfb4cd946a00d4d7c9381b9cf4c96e896ea",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        351825,
+        4414,
+        3761
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0325",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "cb0bbb740296f3c6add4f8c7fd5da8b76ab65f22a48ee7e15bc9f1dc3d232779",
+      "labels_sha256": "f531d0ba3452bc9a5d7f0df22e0b2dafd392910c52525afadcc2e312cc5b81e3",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        351122,
+        6066,
+        2812
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0661",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "fc24c819ac6d476bfc82a3876e001e343b46573cdfd7a3c89f098511216694ac",
+      "labels_sha256": "63491ef5540700c593ab06777b88ec5ffa3696a79016ed93118d5f67b62ffc0d",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349935,
+        4381,
+        5684
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0880",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "dd8f08c11077cccb9294c96dbc5a6cd683ad265b914e69b2147e8d78e636389c",
+      "labels_sha256": "1b9cfef2c4a0cfb4c6281c4594cfa045c3fc7a4e53e69d43d2c83ffca2e89f8a",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353374,
+        4336,
+        2290
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0150",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "adfcc2db12c3e13da7837107f0b22642f3bfeab5a1cabb8ea94885580408a164",
+      "labels_sha256": "7b02abe5538bd7b4f2dcc06852b224c978d74a3d1814470d1eb1f2013f2eb4e6",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353907,
+        5043,
+        1050
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0487",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "3591ac38703e818af3fa42d8416a0d81b73c5f1b33dc2a1b04b33e277a258a58",
+      "labels_sha256": "16f65156defb0047d96f75c25dfb99e38bf8838cc52f5329a0585164369d71eb",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349973,
+        3915,
+        6112
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0621",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "dea4ee2bef90443441d3abe7b4716783063bf9293b53b9ee46e5a13734143198",
+      "labels_sha256": "9c763b86d2bd710f9ef30868c15d5c7ee05269ec91a39bf8b0f8ac9375a81a2c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        350393,
+        3202,
+        6405
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0155",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "188c83f833bf9f4e22915e932c222baaaf2893788d05e4ef8c17040f5eb1ad72",
+      "labels_sha256": "7e7c35f8b8327cc1a60816d7106f30e69adca1105b745e05efa314c54aa6909b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355239,
+        3768,
+        993
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0927",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "f2f8efe702778d48ed73aea9d22dd8115c21e5233d5fcd7732661323ef6c5d39",
+      "labels_sha256": "83ff08a52dced72af156b395fee35052d7a7787c80fc89a4eae1c9f4552ee026",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349783,
+        5766,
+        4451
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0321",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "516627388ff8a95f77c2f157ca60cf7c015cea1e29b2e69ead276bc38404ed21",
+      "labels_sha256": "5cec7740bd7d5dc64fcc85494e3bf6d95f3e2acd10e1fb4b6e132c8b349cad0b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355463,
+        3644,
+        893
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0663",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "ed19de2d323d2accd6ac239f9ef6e39e2612d2dc92edd982237eeb63c8a8f744",
+      "labels_sha256": "ca1c849b4d4f8b68f2e61ff93fd0db6dbdcc71f0b7b774bacc263d65541427ed",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349695,
+        6236,
+        4069
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_1011",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "f7851e0a70a526101c6128fd8a191d6e561c951e641c22d7f96ce615d55bdf15",
+      "labels_sha256": "c8f36fc123748216d68b7a8799ce72ca830813d45ba153e1a18a05001c8a7bd4",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        351424,
+        3107,
+        5469
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0150",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "44b633b62f3375fafde15a67487e5e0ff8a9e5608e1076c5f92ceb76a0fb38d4",
+      "labels_sha256": "7c4ddb97c52080a2512f295eafacc3f46349abb25f574c880d27f8c53a166787",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        358364,
+        1200,
+        436
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0486",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "83c5740ac2dd541c2214da34fdc5f9b7ab7ac6a5a63f0d848e31374f91ced5b1",
+      "labels_sha256": "76000ee70cfad7f873232d91983eef6db6b12694e0be1ae622c9a311849a8aaf",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355445,
+        3422,
+        1133
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0776",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "ff9b03c7cd2f6d287ece9045d6e50fac7a943076fa707e0c31a4114f3ee67131",
+      "labels_sha256": "95f3813940558928a0441e359560425aaf1b9368117192afe0efaa2a4363df5b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355948,
+        2658,
+        1394
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0158",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "c62bade5b65e002eaaec0c03f8f73530bf6ef61aba570464c828aa7fb5b05c6a",
+      "labels_sha256": "123485ad32553fbdaf422c1527e3ee28e61124834c6f06c02ecd43475088cbd5",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        358426,
+        1074,
+        500
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_1060",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "369a5c1aed11c5ec37ee1d3cba6f149e934eaecf406b677146bf2c2c660fa9e6",
+      "labels_sha256": "f6d976e615899e5d2a005841d939adffaeb2a3ebbd69c454cbd25bc701d0ad4c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355443,
+        4015,
+        542
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0468",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "bd44cfb6c1423b7e1eb8b756281d22ad7735ccaff87ae4f5c56fe0a4a1f10667",
+      "labels_sha256": "2334f03f132de9b3dbadb1969872df9bd13b41071479eae237396d9dd86a4545",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357427,
+        1521,
+        1052
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0743",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "639d4e93f01d0fc9c9b9b85ec3ab172cacdee913f9d2790ceb0715ee0e79c806",
+      "labels_sha256": "745569d759bdeb6abc94546c0c78dd5de10f5ababe190e61365f34420ab1dced",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356305,
+        2823,
+        872
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_1002",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "818d3c50b9f3badb72ff5765a5453c37f0e07e3d5520589d56b5ecda7626c7c6",
+      "labels_sha256": "6055cb55b019aedc303a0ad8acb9ccd86fee2d0b3032a7f752dca36f587efb37",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356223,
+        3190,
+        587
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0219",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "c245cfc3c66a42fee71313a4c3210d71d76d024809e91d2efdf274ba1bbb033a",
+      "labels_sha256": "85b6bb6ab5ae3fe9e61c1c9e931b1c2d61b829cbee1bda02eab910e32bb7347d",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357616,
+        1830,
+        554
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0363",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "84d6e3777c3f18a6097a52dcde011c741c391278821a0e5ac154f4d4df6da0d3",
+      "labels_sha256": "51a131ee6e8d2ccbe9b75d6194867c32c45f950e47021f43aa18992f43861633",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357327,
+        2011,
+        662
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0780",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "b363ef6a837052f0b4db3a320049cf0131b0cded7090b29e32ecbcecbfc6ac05",
+      "labels_sha256": "274ff8265e9e07b3cb06b8e10172bfc6c039b11b716914c74487b055d54e125e",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353795,
+        4651,
+        1554
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0119",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8de0fb9931f4d33b29b011396bd2d5207754454f70d6fc88c1978a7dae5df250",
+      "labels_sha256": "eef5ffd413786ae2a25622ed734f5d8e1a448ad023f94e26f742594cd9f8b8ed",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357697,
+        2203,
+        100
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_1064",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "e863fcf7ddc6590f821e01505cce26d50250bf9a9b4efcf730bd025cc0df6287",
+      "labels_sha256": "c1ec29b5bcaccf77485202c9d36d42935728959e270e2e4fb77f96cb2f3a21fc",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355482,
+        3245,
+        1273
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0463",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "fbe00fc19748dbb3c87d62d56c1877dd5fd56d20f35149f4d002e03db076139f",
+      "labels_sha256": "95f7ed1258d3c17449d34d649b0a298be67405095d2db0c3215c185448271d34",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357760,
+        1534,
+        706
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0740",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8efad88ce36ea27f587b6d5fff3283285798e11de7ae4302f1fd73e227d2ec23",
+      "labels_sha256": "15603f1003415c37582b2e737ae2966bd0d9308553181661e4b17ee86e25110c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357859,
+        1699,
+        442
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0937",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "b30cc2b772a075b3d094a4c1dfcae43304a1f0d47429080f82fd61692ca1ae64",
+      "labels_sha256": "4262c03a73011a821a6a99633ff909e530407d0cf81d0dd8cf482ba5ff8a8d18",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356398,
+        2789,
+        813
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0147",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "4e9b88fbdf7485bd99ee51b25cb34d0f67c31db8c7e39a6c474fe68a969f64f2",
+      "labels_sha256": "6bb6a169a8729d441b1bd308761fa0262d135f0e593ae85edebbccf0764ff089",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        358171,
+        1294,
+        535
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0416",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "dd83f9674d5488a11a49adc277b9226e426cd94a22332e2e579989c16a967dbf",
+      "labels_sha256": "7eacb75fcc63030a5f4ce19aff60e7060568402a8d271dbbfebccfa2d585eba2",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357829,
+        1924,
+        247
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0695",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "79c5785a8a509b60fe4707fbc221a96cd5c603149c4da8a65d2f1e06199cf1fd",
+      "labels_sha256": "3b35f22dc1355f6cf31a0c9b3888f4cb9f81608e919f537317f2f670b4092230",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357026,
+        2338,
+        636
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0189",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "f882d7db456b04f75c6485f5fdfacca076b7b560b2c1abc4e6654ed86dc3b105",
+      "labels_sha256": "71f75383372c355b5d66900bacdcfa11dad7c9bc451d7cedbf375d5d47c06da2",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        358494,
+        1340,
+        166
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0958",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d8e13fa3aeb98bb96ddaea117e46fb153908b7b15e40afe2f216f03b555d3b60",
+      "labels_sha256": "b849dff4dfb3a2480af96fb18d5e89a6b15325bfb04c17dc8bed5d5892e96ccb",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356038,
+        2800,
+        1162
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0379",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "3ea3a766398f1253d70ec07e2bdaca16603fcf877b022350d318750a0f2ee913",
+      "labels_sha256": "da9d78163700ace9898198fbda8beb1d87a72d45d0a6ea6d88ddcc7427a39360",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356107,
+        3156,
+        737
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0672",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "7c79cf7b14d37a1a0bcf9f772993725b82f2b387ffe184e9d1b8eb3a99f51f9d",
+      "labels_sha256": "e35b5b76637e548577caf822df610d8b4720d9cbd8573bde414b9043b51c079e",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356677,
+        2768,
+        555
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0932",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d178201870850c9ce39bb20f42834bd185874279403094574ffcb3d35b991ab3",
+      "labels_sha256": "197a51d36330863d13d988148f81133c7fd772574dbfb967ce491358338366f1",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355539,
+        3805,
+        656
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0222",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "fe79ebb06c202e48e4977c858bfa42314c7e13ef382c28f08ff90ca49164b6de",
+      "labels_sha256": "58d79cedf4b9f4c1cc19ea10775c8983c53f7927f71d320e9b0100ef4635b86c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356968,
+        2279,
+        753
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0500",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "34e2b645479b11a14124deecd08b1830c837e9945b6a89ae8c4ae060abadfc41",
+      "labels_sha256": "236640f826bfa53e8f4d9779b3969d6fc03082d032bcd62f33036ab5f0bac854",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356945,
+        1910,
+        1145
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0640",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "fc6c861bc58ee9dedb3cc51dc800db8e4b7825ba868405b69cc443636ee4d520",
+      "labels_sha256": "58ff1ac771943ed056abbaf79a2e4ed7c41ca78b606f951bd9df0fa18b5f321b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355090,
+        3392,
+        1518
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0228",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "eb310a1db0d6035050675a72d4b4c645db5d0302be8cddb7f31329d70aee5054",
+      "labels_sha256": "4a9e15ed85eb950516d965450c1a67e9f15e2db5d92d025222761611bf3d7ae3",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357010,
+        2614,
+        376
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0955",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a72bf1496e79d037712532e213c13eead82970c9c7087c333a49bc5e66598300",
+      "labels_sha256": "102464f36f96a50a6ffb64df6e6ef5dbdb3cd4bb1c332bf8a091b5b57e128a98",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355786,
+        2965,
+        1249
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0383",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "0a11eb115bb9620408798cea279a77ad3f13ebd5bd5086aa7c2deeeeb9e12a15",
+      "labels_sha256": "4ad851b59657d66b23a3b08eb2eac267216d3d19090cd095f6bc981ae2e3672c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356674,
+        2433,
+        893
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0670",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "125abd7747f5ae7c599609d9f78304c9433004767a47aeb49c839a682f6f7eba",
+      "labels_sha256": "e8540bee70c51234f1d1f9308b659570c1f9ed834f98c04ef5ab2ecd91c75e2c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356571,
+        2982,
+        447
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_1074",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d0e67329a8d785d5381580c48a3250b43eef888b02f747fbccbfdeab40ba8b1e",
+      "labels_sha256": "ee7ed1da910da92e51c8fb5d48c4b97425e41e0745b172d6acea9c9f4fc1bd68",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356142,
+        2317,
+        1541
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0149",
+      "source": "weedsgalore",
+      "split": "train",
+      "group": "official-spatial-train",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "e42d24418cb7c96bfaab8d5e18f649c3534c9cc4b173f376624a994f336bd522",
+      "labels_sha256": "1155d7b9c0f3ac0f461dc233858ab2deb150ca5835f3e9197d3c63050b638e7f",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        282621,
+        42429,
+        34950
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-train",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0956",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a31d4a7618751c3b77debce42e8417a403882a164a6805aaa4ef4be5a820e30e",
+      "labels_sha256": "25d04935cf1326598da540b6c5df31ebd648e9858d9f39b05a55559c4a681041",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        198334,
+        53590,
+        108076
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0953",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "4b19d6c4c043c7a2a9c79363b7666f62189d311423dff0c6141e84c581165aae",
+      "labels_sha256": "baf6051671d435c987cecca0434c6636ba6e4ee1a1a619ba7a293f808bb727eb",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        328722,
+        14714,
+        16564
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0915",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "cbea84fc54629b7771d121a2baa3cf6e8fcf1a9951aa78f427fb72d1d2a1e1fb",
+      "labels_sha256": "e9c3cae9d8e6610a7fba8f56a82e43e9d958a0413f62e1434fe128954aa72c6f",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349631,
+        6786,
+        3583
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0966",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "9f114029e4b34bca0d034521749bb2010b7f0615cf811ef008b24b377c9b473d",
+      "labels_sha256": "219af952f72fb93bbf6aa60e3ed673195a2133cd76fa10df12ad53d72d88649c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356257,
+        3083,
+        660
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_1043",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "cd406fdcd9bad8cc72ae9b5a7a2868f93a6487f5a34102e6822b3c13a4210252",
+      "labels_sha256": "dc1a03e2f72b1943ca7017595edf099c6622117edf5e064581403d4d6eb882d3",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        331365,
+        13695,
+        14940
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_1030",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "f168ad5c39c1a47e1b3efb6e53cfe21c8282649efdacca382bf661b97f66c262",
+      "labels_sha256": "8da225da5dd1141653d7307c0f8bfbb3183bf52eb25cccecc2678cb50d1c053a",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353615,
+        4739,
+        1646
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_1055",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "e5e3aae63eeb989361056060c11e0d3eb5cadfe76b8ab2fec633781bfebc564a",
+      "labels_sha256": "f23cc72e87f61f87cb31bbc53946fd0a21445d40366b7f6b648e29bdab127a22",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356801,
+        2623,
+        576
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_1039",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "df27743ddc54bacca5fa7ca439c9729b49363e478bce5bcde1ec47f73d76d512",
+      "labels_sha256": "b6a78c15b0847a1961c63cbd435ac658911655a6c592766313e4b492b935fa70",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        329393,
+        12332,
+        18275
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_1034",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "577e0ee4524fd1752434cc581a851197bc1a6b65e66f1484b9d520e133a2389d",
+      "labels_sha256": "530740b87559bdbe0f82dd02bb6914247fe6a914ca0d72e70cafe4e1a38fe686",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        354545,
+        3790,
+        1665
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_1051",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "59597953ccec2dec6cfaf8d5f38c928598a4706ce0bd163e1d9dee08467f82aa",
+      "labels_sha256": "ecc2325053210eef6d36a3c6252cd9b0a4fcdd15712b2f6c38bc21d56d1508d5",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357044,
+        2779,
+        177
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0912",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "51de685b072d6a9668a923c626dd074501f45875b72095a2bb1291b1760a0f6e",
+      "labels_sha256": "ee2743f0cd69b2785fd57b1d8972f5d73bfd18a38ee6a2866ac922c6007841d3",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        350665,
+        5844,
+        3491
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0969",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "f7ad872e6d889f1b915aecb0bffd17752dd4f927c9cdc2e85cae3fb5f1d27c7c",
+      "labels_sha256": "a7256e27b06a853fdd6a06b5e9db0352dd25899822825c994831a85938edcc36",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356902,
+        2155,
+        943
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0462",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "6caabc5029bd7d5939bc9f3bd9ab7304a6269162e196de9c89dfc44f7adc4b96",
+      "labels_sha256": "9dc40b703031384e127c47253bf2ed0e9f657e8dd3ed6ff0bc73c021c3715778",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        163183,
+        50180,
+        146637
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0463",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "0522c2ec7f527dbc3c5ced1a9d72b0649175206007afbff7431656accfd1bde4",
+      "labels_sha256": "1bc2e0faf0051ea4e385da2a0c968083ce7a7aea67a2330b1ba3f74cb1ac728f",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        317999,
+        11707,
+        30294
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0442",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "a8b414134254df54ea4047a8bb52e9dd8086d8c7fd81aa459fe2326f4da710e7",
+      "labels_sha256": "1acc615ddf7822d1e256b068e1a25a10d8ce7466020afe4f3a758c9ab3e97fb1",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        348108,
+        6172,
+        5720
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0476",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "86499073992cea4a882e7f2e01786621143907cf3b27ddb526e9c0e464013f95",
+      "labels_sha256": "b7acabf77be9883e2ebd4ea27d87c275b612c01448de557f0651b9188eac10bd",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356167,
+        2312,
+        1521
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0391",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d6753510eb662b0356314a82171f63d13de9056c166d708bc2c3edc0af17bfeb",
+      "labels_sha256": "1c22326c4768945203b233888044bec22743e3e9ffd99828e88c26baf3e9f9b3",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        335509,
+        11875,
+        12616
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0374",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "794ba2ac1c644732d47b2cd27dc82c81bdc7caf4ef367caa9fc36755be1fbcf9",
+      "labels_sha256": "b5195619298c698274701d8fe775b984220157c18c1510c8ae30c2d2a3967430",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355104,
+        2434,
+        2462
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0402",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "1f460adcd3ce40828154615be39896c4568a4218d5872c7cc9a06b9d17acfcfa",
+      "labels_sha256": "383f569a38d240a3efb31e6ff3a579701fec0b4f4bdf089cdc0d7aab0ff14a63",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357299,
+        2099,
+        602
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0395",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "d3a3474faa7ff004f746c38686a9b91e8edf957dbff9f34a84dbcda3ea6a36fb",
+      "labels_sha256": "0361e4d35bc5f9251c4fcdc61768291b11c2b8252da32d42e97b47a0a0e56d3b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        331656,
+        14381,
+        13963
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0370",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "80658b56d4b762d9f33850cb3e4e57e3ece1a76dab002a5914aee364df2a1480",
+      "labels_sha256": "56514b6dc1f1b64551a53ab98551816f073e3a54bdf9ddf10a815dbbd9062b39",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        352955,
+        3720,
+        3325
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0406",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8038008b0ebf7750f2d6868537d28e14487f38c05d95315a4486bed1a02dcada",
+      "labels_sha256": "ebb606d5f9d8b55e6d44cf0dc5088e7743d93eb0719c44dd4a9a89b1a2987f52",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357173,
+        2109,
+        718
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0460",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "60525bd510af47865a8a10d3b4505c96f8329d0585f6049bbafca197869e19d1",
+      "labels_sha256": "af1c1284ab48e8b3388f8c0b03aef1a558fa9de0371d5253c44c4288c35c4982",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        321402,
+        15089,
+        23509
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0445",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "63ac5b7f5fe315deaf2ee91ec6034ccebb71b29d2a859588d2f734906b7fdf43",
+      "labels_sha256": "97f2dd6d223722ec0498af244553a8160ca19c650f6e80aac96bca9bdca76bc1",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349644,
+        5768,
+        4588
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0473",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "4c80086737b563ef44aa4696effe262e930c8efd54d4b07abd8df71b0167c59a",
+      "labels_sha256": "0b8054e471ff5aecabac7caf342f2e362d30bf92d8d6cc6da21477fe57073482",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357370,
+        1343,
+        1287
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0956",
+      "source": "weedsgalore",
+      "split": "val",
+      "group": "official-spatial-val",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "aa457432c0ae161e7a7d94200a7386f37bd168393ca8a053c4746eb7e4f4fa01",
+      "labels_sha256": "3a09cb7a737b0635a5d539d32bd1724ecfc086c0897462bab3995faa4f702eba",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        325765,
+        11478,
+        22757
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-val",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0735",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "2635357b2fec1395b9a7fddace4399b3d855aab2b25de714154fbfc164724157",
+      "labels_sha256": "f78f1f79bfc98648c0e23a2366519b31d9d4fd29cbae3114aaae33a83d8e7fab",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        157651,
+        32122,
+        170227
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0736",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "5c72bd90f38294fc542dce93345af3d0af9a725acaebf75bae8e40d2cda162c2",
+      "labels_sha256": "0a642a000c1b2245f11684893d95d5a12dc740d92b76d3b39d94f7d8697e7de6",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        310121,
+        16351,
+        33528
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0720",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "f26d846b43ca0f617114bc9790b291cb84349ad76d81e7145c9d11bb72e70353",
+      "labels_sha256": "ecfe90859fe678a6261de902af7ab93c8d3e675851116c448eefaa6d3957f511",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        349476,
+        5742,
+        4782
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0750",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "14a003a5df3b2799899b34a3b6cde16a4bc35f70d8e1b86a4c4f8f3fa6db46cc",
+      "labels_sha256": "1186043ec7ae4e489ba02f94ed5a937b2bada6628721de1e937112c91351d188",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355455,
+        2335,
+        2210
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0770",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "732e5250859001d61365074caa559164032429fcd0462d13e73260e43e934904",
+      "labels_sha256": "0474c08948841e62ed265f0687d7047a34dcfe98c1076c8ca3cdfc0d08b4976b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        313244,
+        13310,
+        33446
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0750",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "99a152692169bb24c44ea3743ace4f3f6fd96d922a7bff911102cd09003accf3",
+      "labels_sha256": "ca6c0515768c047f0da60b0ed9687088e1689abc3772d938ae3f16925f061d9b",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        345706,
+        7557,
+        6737
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0786",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "6d37a1e1ac6b2c5915d696762ce6c54b0ea20991beb4d17a8910d2833a519109",
+      "labels_sha256": "5fa0eaf386f5e787f330776a16a32bc3a5368a912da52e4897098abd267f4c60",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353674,
+        4063,
+        2263
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0670",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "40472db4f9156feeb6b76ea8ba89c21142563cb251287e236093498f281c8f8b",
+      "labels_sha256": "d998184e14a6633fe2f4bc0beb074b5e59894a1267c87ff7213cb14f3e7c1f68",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        307979,
+        16233,
+        35788
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0649",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "e1bf7641373011fab8600210aec3c35ce0f1400e52ac622fb00aad1495f52c1a",
+      "labels_sha256": "94cff6d4e6a8bdf1ada0b949ec2d9c753a5f15cacfefec1d4b9555492cad4d76",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        345871,
+        4133,
+        9996
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0685",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "397fc454380eb6164e9d71ed939e2e96172c73c0b018c3ed6befdc8c83961f8e",
+      "labels_sha256": "2082d92901df35f59cc1d151aad93fb0d9376dc9cf30847bdb7e9cb2a54510d7",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355015,
+        2693,
+        2292
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0667",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "b137d8078f47ade6be68a39efdc77b6a280623286001e036009066e185c3a9da",
+      "labels_sha256": "5c269fa282cda2f59fcbb77685948876a516de63432e69f364a2a96c5d53d817",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        298770,
+        19999,
+        41231
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0652",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "5e80125ed4bc80a77b6bbee65bd51ee57865cfe23a82a73a3fdbe68d470781d2",
+      "labels_sha256": "7bc0c88ea50111aac2bc85257fc54a45302e3696d63b9c5c0ee7873dc3063ed4",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        352752,
+        2688,
+        4560
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0681",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "ee850e097b3ecaab7574096d220893268d7821c46d755f650e4437a1cfb65aef",
+      "labels_sha256": "510e82e4edc8dc2f7a7f54d701ce88ba6d8399fd9e036a80a218d120e280392d",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        355039,
+        3316,
+        1645
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-15_0169",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "974deb1b0caeb16840fcbdbbffc1c265290756ee0747e788ee99c0337015088e",
+      "labels_sha256": "a7a8be8c8102f67c92217ec9802d31da23eb1ae8a812752491fb0109f65726be",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        258346,
+        20610,
+        81044
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0176",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "1f71431b16f6547f8c64a61da2dec069edfe2c19c06c94477a5d7ac209938554",
+      "labels_sha256": "23333e99a08d037845e90659c111d5e5589d0e4c793ae44186fd2209eaf7977e",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        335856,
+        5239,
+        18905
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0099",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "cc4932c9d23114fe6562945a94a34def8fbc7f3a4cdae8ec2242589f1c7d3a8d",
+      "labels_sha256": "ba16c303f0634d74532bb257396ccd27501b0674b55bb67d887d5a916ae501d1",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356406,
+        116,
+        3478
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0170",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "cb4ac45f3e46cf8fcc08632790e843b9477e049ebc456042d3fe2814a27486cd",
+      "labels_sha256": "3c84ffd12cc6e7c36e12dc3e482fc9ce75a819f76ed9847affb3c348bb788b6a",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        358267,
+        1388,
+        345
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0161",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "3aa9a019a413a194df939c3f80c94d85ad3996564771db229fe83b79cf407cb2",
+      "labels_sha256": "c532a4194302c8398497599260bb90466b728bcb5c550d8176e19aa0c2ebb612",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        334927,
+        8956,
+        16117
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0044",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "8239daf880ec356abf3535adb95de30a73c4ee4f673ae8d7f7fb9f2ed09ba0eb",
+      "labels_sha256": "bdeca152fe3382f7de75519c628f9c2a9a9fdc49ee7c12b41c1b276dfa7835e5",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        353950,
+        3397,
+        2653
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0114",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "634be341c1a60dc821a9f50a7fa56c2cad55fb3d967a94d331db03c357d4c05f",
+      "labels_sha256": "68cfc83fdc29f4e57acdf25937aabb089dfd7b38ca7b90b35f2f1935055c9c29",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357486,
+        1830,
+        684
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0231",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "608445debc8a52b1f9f91d018fed2df7627d49910f640519071780d1cfbb2370",
+      "labels_sha256": "9efd82ccdf2cda237c4f2ef4e079e2e3ba5017887a4ad3bffc33456efb557915",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        338593,
+        10815,
+        10592
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0114",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "bba0eb6b58ee9990d37e3b816335974a87b6093851c0558fd8fd900247408abc",
+      "labels_sha256": "f3016e9a0ba5d1edb9f6c88285fa6b21447efd78d8fbfbeb555e771ce5614f38",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        356104,
+        1732,
+        2164
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0183",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "85ddf37bd6a0b33d7790fa8be98f7629b546cf6a21641432e4bb24b7d3b3e8e2",
+      "labels_sha256": "4cf8049352620e324ea83e7e9d39b2942ab2b9db07fb9d3f1ebb817373487a7c",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        358304,
+        1492,
+        204
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-06-06_0166",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "c05ceabdf813d916cc0bd27acbeafcc32febaa440f1b30423827535c512ba0db",
+      "labels_sha256": "bf5df465e9ffeaffc05a2e6d74b71f1ac0f879e9f7211fe31d0225e86af150c0",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        350328,
+        0,
+        9672
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-30_0039",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "4983c1a6d02d447982ad1629aa7cc8411f223cffaa92b4fc54cd4ee69d9ae0cb",
+      "labels_sha256": "4fb5916bad8ea96dd2328ae2d88255d71c8982ff285fca1dd0d8d8439234fb6f",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        357834,
+        0,
+        2166
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    },
+    {
+      "id": "2023-05-25_0109",
+      "source": "weedsgalore",
+      "split": "test",
+      "group": "official-spatial-test",
+      "bands": [
+        "R",
+        "G",
+        "B"
+      ],
+      "gsd_m": 0.0025,
+      "content_sha256": "9f23bd839baf24ba0faa5289e144de6eab4ee7f1afd210fc4eb3426b56b37c73",
+      "labels_sha256": "fdff1823fe406eff8f92504346c52f0f9063a365841b8b2a347acc09feae386a",
+      "height": 600,
+      "width": 600,
+      "class_pixels": [
+        359025,
+        468,
+        507
+      ],
+      "field_group": "potsdam-maize",
+      "spatial_unit": "WG-official-test",
+      "split_kind": "official_within_field_spatial",
+      "task": "semantic"
+    }
+  ],
+  "protocol_sha256": "18f2e8b7b3cf92e3cbc6e3dcf926ca4853adf3e80750351369ba7fa176a56b15",
+  "source_roles": "Spatial within-field WG/CoFly/WE2020;whole LCASonion validation;whole WE2021heldoutsite. Historicaltestroles explicitly retired where reused for training."
+}
