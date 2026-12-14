@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "protocol_sha256": "18f2e8b7b3cf92e3cbc6e3dcf926ca4853adf3e80750351369ba7fa176a56b15",
+  "manifest_sha256": "c493625e6ae2f4da0ee3b840f2ef9e9b2d9108808a1f84883340e18989bb7ce9",
+  "models": {
+    "A": {
+      "path": "results/multidata_B_v1/best.pt",
+      "sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38",
+      "patch_size": 256,
+      "policy": "native"
+    },
+    "S256": {
+      "path": "results/improvement_S256/best.pt",
+      "sha256": "6292059382cc1e2efba54c16dae7013d1aba4dcae5eca65f5411e7bdfbd58c6d",
+      "patch_size": 256,
+      "policy": "gsd_flip"
+    },
+    "S512": {
+      "path": "results/improvement_S512/best.pt",
+      "sha256": "0c15fb0614fdc36e1e61e49b59fd988570fc13a4057d31be0f32ca57d530e350",
+      "patch_size": 512,
+      "policy": "gsd_flip"
+    },
+    "T256": {
+      "path": "results/improvement_T256/best.pt",
+      "sha256": "cc336b27a07c0ad4f57a2ab0de20e13f2b43b963f933414e943d46367f2ebcdd",
+      "patch_size": 256,
+      "policy": "gsd"
+    },
+    "T512": {
+      "path": "results/improvement_T512/best.pt",
+      "sha256": "8f689c099255199e1c4a74f5395cee1c8d129c1965693d51ebd85dab4f020d19",
+      "patch_size": 512,
+      "policy": "gsd_flip"
+    },
+    "A_native": {
+      "path": "results/multidata_B_v1/best.pt",
+      "sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38",
+      "patch_size": 256,
+      "policy": "native"
+    }
+  },
+  "validation_status": {
+    "A": {
+      "native": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "lcas_onions:F1 does not improve",
+          "cofly:F1 does not improve",
+          "we3ds:F1 does not improve"
+        ],
+        "selection_score": 0.3493398500022384
+      },
+      "gsd": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "lcas_onions:recall drops >2pp",
+          "lcas_onions:crop/nonweed false positives increase >1pp",
+          "cofly:F1 does not improve",
+          "cofly:crop/nonweed false positives increase >1pp",
+          "we3ds:F1 does not improve",
+          "we3ds:recall drops >2pp"
+        ],
+        "selection_score": 0.2956833873521037
+      },
+      "gsd_flip": {
+        "eligible": false,
+        "failures": [
+          "lcas_onions:recall drops >2pp",
+          "cofly:F1 does not improve",
+          "cofly:crop/nonweed false positives increase >1pp",
+          "we3ds:F1 does not improve",
+          "we3ds:recall drops >2pp"
+        ],
+        "selection_score": 0.2956051880620027
+      }
+    },
+    "S256": {
+      "native": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:recall drops >2pp"
+        ],
+        "selection_score": 0.8340808521178031
+      },
+      "gsd": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:recall drops >2pp"
+        ],
+        "selection_score": 0.8340808521178031
+      },
+      "gsd_flip": {
+        "eligible": true,
+        "failures": [],
+        "selection_score": 0.8349425474644023
+      }
+    },
+    "S512": {
+      "native": {
+        "eligible": true,
+        "failures": [],
+        "selection_score": 0.8427488653122154
+      },
+      "gsd": {
+        "eligible": true,
+        "failures": [],
+        "selection_score": 0.8427488653122154
+      },
+      "gsd_flip": {
+        "eligible": true,
+        "failures": [],
+        "selection_score": 0.8428170400229921
+      }
+    },
+    "T256": {
+      "native": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "weedsgalore:crop/nonweed false positives increase >1pp",
+          "we3ds:recall drops >2pp"
+        ],
+        "selection_score": 0.4955162733719781
+      },
+      "gsd": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "weedsgalore:crop/nonweed false positives increase >1pp",
+          "lcas_onions:crop/nonweed false positives increase >1pp"
+        ],
+        "selection_score": 0.584266820054211
+      },
+      "gsd_flip": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "weedsgalore:crop/nonweed false positives increase >1pp",
+          "lcas_onions:crop/nonweed false positives increase >1pp"
+        ],
+        "selection_score": 0.5828921819535939
+      }
+    },
+    "T512": {
+      "native": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "weedsgalore:crop/nonweed false positives increase >1pp",
+          "lcas_onions:crop/nonweed false positives increase >1pp",
+          "we3ds:F1 does not improve",
+          "we3ds:recall drops >2pp"
+        ],
+        "selection_score": 0.5030483129247608
+      },
+      "gsd": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "weedsgalore:crop/nonweed false positives increase >1pp",
+          "lcas_onions:crop/nonweed false positives increase >1pp"
+        ],
+        "selection_score": 0.5739384124553268
+      },
+      "gsd_flip": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "weedsgalore:crop/nonweed false positives increase >1pp",
+          "lcas_onions:crop/nonweed false positives increase >1pp"
+        ],
+        "selection_score": 0.5779799367027729
+      }
+    },
+    "A_native": {
+      "native": {
+        "eligible": false,
+        "failures": [
+          "weedsgalore:F1 does not improve",
+          "lcas_onions:F1 does not improve",
+          "cofly:F1 does not improve",
+          "we3ds:F1 does not improve"
+        ],
+        "selection_score": 0.3493398500022384
+      }
+    }
+  },
+  "corn_choice": "S512",
+  "transfer_choice": "T256",
+  "threshold": 0.5,
+  "test_policy": "One pass after this file is created. No training or policy revision after fresh-site results.",
+  "scope": "Selected means best validation diagnostic unless eligibility is true. No automatic operational deployment."
+}

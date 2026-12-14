@@ -1,0 +1,79 @@
+{
+  "by_source": {
+    "weedmap": {
+      "images": 557,
+      "precision": 0.2070276148938794,
+      "recall": 0.5388525883782367,
+      "f1": 0.2991294464230223,
+      "iou": 0.1758684373681141,
+      "weed_prevalence": 0.03437246809463757,
+      "predicted_coverage": 0.08946484463552301,
+      "valid_pixels": 73773492,
+      "confusion_matrix": [
+        [
+          66003991,
+          5233724
+        ],
+        [
+          1169367,
+          1366410
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero",
+      "false_positive_rate": 0.07346844294486425,
+      "false_negative_rate": 0.46114741162176326,
+      "crop_pixels_predicted_weed": 827901,
+      "crop_to_weed_false_positive_rate": 0.25302079694578383,
+      "semantic": {
+        "confusion_matrix": [
+          [
+            61245213,
+            2026375,
+            4694060
+          ],
+          [
+            100753,
+            2324601,
+            846713
+          ],
+          [
+            161813,
+            981953,
+            1392011
+          ]
+        ],
+        "order": [
+          "background",
+          "crop",
+          "weed"
+        ],
+        "per_class_iou": {
+          "background": 0.8976522967463284,
+          "crop": 0.3701361140501513,
+          "weed": 0.17235218007688927
+        },
+        "mean_iou": 0.4800468636244563,
+        "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+      }
+    }
+  },
+  "macro_source_weed_f1": 0.2991294464230223,
+  "seconds": 192.89014491718262,
+  "policy": "gsd",
+  "patch_size": 256,
+  "threshold": 0.5,
+  "scope": "Full native expert label grids; no center-only scoring",
+  "plan": {
+    "name": "T256",
+    "checkpoint_sha256": "cc336b27a07c0ad4f57a2ab0de20e13f2b43b963f933414e943d46367f2ebcdd",
+    "policy": "gsd",
+    "patch_size": 256,
+    "threshold": 0.5,
+    "gsd_rule": "Original nominal sourceGSD/0.0025,already implemented and locked before primary testing;no factor fitting",
+    "scope": "POST-HOC compatibility check prompted by native-policy failure. Not new blind evidence or model selection. WeedMap may share a site with PhenoBench training. Native failure and all primary results retained.",
+    "model_lock_sha256": "7bd52c032a74049d8efe40237be006a977c50c43e2f7b32c674bc9c57805c3eb",
+    "manifest_sha256": "f553e8937146633999a5afbfc4b892840f87595c618abd9af402579abc6573d4"
+  },
+  "scene_metrics_file": "research/improvement/metrics/posthoc_weedmap_T256.json"
+}

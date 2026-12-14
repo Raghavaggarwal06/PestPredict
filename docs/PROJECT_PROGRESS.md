@@ -1,10 +1,22 @@
-# Project progress — December 9, 2026
+# Project progress — December 13, 2026
+
+## December 13 follow-up — training with existing expert labels
+
+Completed four seeded local runs using published expert masks, without requesting new annotation: corn-only ResNet18 U-Nets with 256/512 context, plus two six-source transfer runs. Full-image validation, fixed 0.5 thresholds, buffered spatial regions, image-overlap audits and a reserved WE3DS 2021 acquisition site replace the earlier central-only selection shortcut. Methods were pushed as `d22bbe7` before that site was scored. Training took **86.8 minutes on M3 Pro MPS**, with no paid compute.
+
+The validation-selected fixed corn ensemble reaches **86.54% F1 / 76.27% IoU**, versus **85.35% / 74.45%** for the previous corn-only model, with **85,419 FP / 52,836 FN pixels**. This is a retrospective spatial holdout within one German field. The selected transfer diagnostic scores **65.66% F1** on the reserved same-farm ground-camera site versus **27.43%**, but crop→weed FP remains **13.02%**. Secondary T512 scores 69.81% there; it was not selected by validation. Both mixtures fail the full validation crop-harm constraints.
+
+The native WeedMap aerial collection diagnostic regresses (**33.30% vs 50.00% F1**); an explicitly post-hoc replay of the already-locked GSD policy also regresses (**29.91%**). All failures remain reported. Possible WeedMap/PhenoBench site overlap prevents calling that transfer test independent-site evidence. Carrot-Weed/LCAS carrots are now training data; their old holdout roles are retired, and CoFly uses buffered within-field splits.
+
+**147 local tests pass**, alongside the methods commit's Linux CI, original inference/GIS and hosted UI smoke checks. Original benchmark/model/config hashes remain unchanged. A separate local-only gallery compares the existing research baseline and selected corn ensemble on the 25 saved private crops; 50 probability/mask/GeoJSON outputs pass geography/validity checks, and the blinded annotation package is unchanged. Private predictions remain unverified, with no accuracy claim, imagery/coordinate upload or model deployment.
+
+[Methods and commands](EXISTING_LABEL_IMPROVEMENT.md) · [Complete results and limits](EXISTING_LABEL_RESULTS.md) · [Numerical evidence](../research/improvement/summary.json). Further research should address aerial sensor/crop domain shift using published labels and validation-only decisions, reserving a new public labeled site before fitting. New human annotation is not a prerequisite for that research; private-field accuracy still has no reference labels.
 
 ## December 13 — AgriGuard research expansion
 
 The [complete survey audit](WEED_DATASET_MASTER_AUDIT.md) and109-row reference catalog cover every supplied entry plus the current linked aggregate and a separate inaccessible rice fallback. Three-source UAV training, a pretrained ResNet18 U-Net and one validation-triggered augmentation experiment were executed locally. Training consumed35.3 minutes on M3 Pro MPS with no paid compute. The newly held-out ground collection exposes a clear failure: selected research D weedF1 is1.47%, versus10.56% for the previous WG-only model. All new models underperform that model on this collection. Full-image validation also exposes crop harm that the central-crop rule missed.
 
-[All model/field results](MODEL_BENCHMARKS.md) and [limitations](GENERALIZATION_EVALUATION.md) retain the failures. The [deployment decision](MODEL_DEPLOYMENT_DECISION.md) keeps the original default and existing live app unchanged; no new weights, raw data or coordinates are uploaded. Next priority is permissioned blinded expert labels on genuinely separate Indiana corn/soybean fields, not another architecture search against these inspected tests.
+[All model/field results](MODEL_BENCHMARKS.md) and [limitations](GENERALIZATION_EVALUATION.md) retain the failures. The [deployment decision](MODEL_DEPLOYMENT_DECISION.md) keeps the original default and existing live app unchanged; no new weights, raw data or coordinates are uploaded. That earlier study identified the need for stronger independent-field evidence. The follow-up above proceeds with published labels while private annotation remains unavailable.
 
 
 This inventory records implemented behavior, not planned product claims. The complete product is on `feature/competition-ready-mvp` in [PR #1](https://github.com/Raghavaggarwal06/PestPredict/pull/1). The initial main branch contains policy files pending review/merge. No teammate commits were replaced during the handoff.

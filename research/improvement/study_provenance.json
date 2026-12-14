@@ -1,0 +1,17 @@
+{
+  "methods_commit": "d22bbe7c2d2934732ece5318f015ec6eb5ee0ee9",
+  "base_commit": "9e3f85a1a143bc866998041a2891c05a0a3cf055",
+  "python": "3.13.2",
+  "machine": "arm64",
+  "os": "macOS 15.7.4",
+  "package_versions": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "rasterio": "1.5.2",
+    "opencv-python-headless": "4.14.0.94"
+  },
+  "training_device": "MPS verified in per-run provenance",
+  "split_seed": 42,
+  "scope": "Methods committed before reserved WE3DS2021 inference. Original checkpoint and benchmark hashes preserved. No claim of cross-device bitwise training reproducibility."
+}

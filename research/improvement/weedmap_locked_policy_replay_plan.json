@@ -1,0 +1,11 @@
+{
+  "name": "T256",
+  "checkpoint_sha256": "cc336b27a07c0ad4f57a2ab0de20e13f2b43b963f933414e943d46367f2ebcdd",
+  "policy": "gsd",
+  "patch_size": 256,
+  "threshold": 0.5,
+  "gsd_rule": "Original nominal sourceGSD/0.0025,already implemented and locked before primary testing;no factor fitting",
+  "scope": "POST-HOC compatibility check prompted by native-policy failure. Not new blind evidence or model selection. WeedMap may share a site with PhenoBench training. Native failure and all primary results retained.",
+  "model_lock_sha256": "7bd52c032a74049d8efe40237be006a977c50c43e2f7b32c674bc9c57805c3eb",
+  "manifest_sha256": "f553e8937146633999a5afbfc4b892840f87595c618abd9af402579abc6573d4"
+}

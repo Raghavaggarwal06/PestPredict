@@ -78,6 +78,16 @@ The new **`feature/agriguard-dataset-expansion`** branch audits every entry in t
 
 Raw datasets, collaborator imagery, coordinates and new weights remain outside Git. PhenoBench's archive/site license conflict and other noncommercial terms require restriction of the experimental artifacts. The research branch does not deploy to Render or change the public model menu.
 
+## Improving with existing labels · December 13 follow-up
+
+The **`feature/agriguard-existing-labels`** study reuses published expert labels without waiting for a new agronomist. It preserves the original 104/26/26-scene corn split, adds buffered spatial splits and a reserved WE3DS 2021 acquisition site, and tests image scale, 512-pixel context, mirror averaging and fixed corn ensembles. Previously inspected Carrot-Weed/LCAS carrots are explicitly retired from their earlier holdout roles and used for transfer training.
+
+**Measured corn result:** the validation-selected fixed ensemble reaches **86.54% weed F1 / 76.27% IoU**, compared with **85.35% / 74.45%** for the previous corn-only research model. It has **85,419 false-positive pixels and 52,836 missed-weed pixels** on the same 26 held-out scenes. This remains a retrospective, within-one-field result. The original bundled benchmark remains separately reported.
+
+**Transfer result:** the validation-selected mixed-source model reaches **65.66% weed F1** on the reserved WE3DS 2021 ground-camera site, versus **27.43%** for the existing corn-only model. Crop→weed FP remains **13.02%**, and both mixed-source candidates fail the full validation constraints. The fixed native-input aerial collection diagnostic regresses (**33.30% vs 50.00%**); a separately marked post-hoc replay checks the already-locked GSD preprocessing. These are research findings, not Indiana/private-field accuracy or a model promotion.
+
+[Methods and exact commands](docs/EXISTING_LABEL_IMPROVEMENT.md) · [Complete results, crop harm and failures](docs/EXISTING_LABEL_RESULTS.md) · [Frozen protocol](research/improvement/protocol.json). The broader model is evaluated separately on published labels; no accuracy is assigned to Dhyan's unlabeled imagery. New checkpoints and private saved-crop previews stay local, and this research does not automatically update the public application.
+
 ## Financial calculators
 
 **Redesigned, live and verified December 6, 2026:** open [the existing Render website](https://pestpredict-team-demo.onrender.com/) and choose **Farmer Savings** or **Operator Economics**. The deployed runtime is `dc450db` from `feature/competition-ready-mvp`, integrated through PRs #4 and #5; [live verification details](docs/DEPLOYMENT.md#verification-record).

@@ -1,5 +1,7 @@
 # Weed dataset master audit
 
+**Study snapshot:** the later [existing-label follow-up](EXISTING_LABEL_IMPROVEMENT.md) adds WE3DS and new spatial/site splits. Its [measured results](EXISTING_LABEL_RESULTS.md) are separate. Carrot-Weed and LCAS carrots are training data in that follow-up; their original holdout results below remain historical evidence.
+
 Audited December 13, 2026 for AgriGuard (formerly PestPredict.AI). This is a source and payload audit, not a claim that every paper's data were downloaded or every license cleared for commercialization.
 
 ## Coverage and counting

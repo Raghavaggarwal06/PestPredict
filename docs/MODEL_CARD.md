@@ -37,3 +37,17 @@ Checkpoint selection used central 1024 px crops from all 20 images in each indep
 There is no fresh independent aerial test in this executed study and no Indiana corn/soybean reference label. Too few field units and one seed preclude a reliable field-level uncertainty interval. Ground-camera transfer and within-field spatial scores are not universal aerial accuracy. No model prediction, green vegetation rule, crop-row assumption or private collaborator region was used as training truth.
 
 PhenoBench archive/current-web license notices conflict; stricter noncommercial terms are retained. Other noncommercial/restricted source and encoder rights are not commercially cleared. New checkpoints stay local in`results/expansion_B_v1`, `results/expansion_C_v1`, and`results/expansion_D_v1`. Only numerical results/charts, configs, manifests and tests are published. The original code/weight license remains undecided, and the software remains a research decision-support prototype requiring operator review.
+
+
+## Existing-label follow-up — December 13, 2026
+
+[Methods](EXISTING_LABEL_IMPROVEMENT.md) and [measured results](EXISTING_LABEL_RESULTS.md) document four additional ResNet18 U-Net runs, 256/512-pixel context, canonical image scale, source-balanced/partial-label training and fixed probability ensembles. Training uses existing published expert masks; no new agronomist or private annotation was required. Full native expert grids select epochs and score tests at threshold 0.5.
+
+The validation-selected corn ensemble reaches **86.54% F1, 76.27% IoU, 83.88% precision and 89.37% recall**, with **85,419 FP and 52,836 FN pixels** on the existing 26-scene spatial holdout. This is a retrospective within-field result. The previous strongest combined C2 recorded 85.39% F1 / 74.50% IoU in the earlier study; the corn-only reference recorded 85.35% / 74.45%. These are one-seed research comparisons, not confidence bounds or Indiana aerial accuracy. No old benchmark/model file was replaced.
+
+Transfer models admit all 39 Carrot-Weed and 20 LCAS-carrot images to training, retire their former holdout roles, and use buffered CoFly/WE3DS2020 regions. WE3DS2021 supplies a reserved site/year test on the same experimental farm using ground-camera imagery. WeedMap's retrospective aerial collection test has possible site overlap with PhenoBench training for transfer models. Source-specific crop harm, failed gates and both unchanged/optimized existing-model controls are retained in the results report.
+
+No private collaborator image, crop-row guess or model-generated mask supplies training truth. Private saved-region comparisons remain unverified and local. New weights, imagery and geographic coordinates remain outside Git; the application's bundled default and model menu are not promoted by a within-field gain.
+
+
+The validation-selected transfer diagnostic T256 measures **65.66% weed F1 / 48.87% IoU** on the reserved WE3DS 2021 acquisition site (same farm, ground camera), compared with **27.43% / 15.90%** for the existing corn-only baseline. Its **13.02% crop→weed FP** remains high. Secondary T512 reaches 69.81% F1 there but was not selected by validation. Both mixtures fail the corn/onion validation constraints; the native WeedMap collection diagnostic also regresses. The report separately marks any post-hoc replay of the already-locked GSD policy, retaining every preregistered failure and selection. No new expert was requested, and no private accuracy was manufactured.

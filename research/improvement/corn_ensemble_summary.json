@@ -1,0 +1,108 @@
+{
+  "selected_by_validation": "E512",
+  "validation_eligible": true,
+  "threshold": 0.5,
+  "original_bundled": {
+    "precision": 0.7632726533388019,
+    "recall": 0.8757873524845345,
+    "f1": 0.8156681682384783,
+    "iou": 0.6887159040767235,
+    "weed_prevalence": 0.05312350427350428,
+    "predicted_coverage": 0.06095448717948718,
+    "valid_pixels": 9360000,
+    "confusion_matrix": [
+      [
+        8727703,
+        135061
+      ],
+      [
+        61763,
+        435473
+      ]
+    ],
+    "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+    "undefined_metrics": "null when denominator is zero"
+  },
+  "ensemble_test": {
+    "images": 26,
+    "precision": 0.8387770163017936,
+    "recall": 0.8937405980258871,
+    "f1": 0.8653869559079115,
+    "iou": 0.7627155005964078,
+    "weed_prevalence": 0.05312350427350428,
+    "predicted_coverage": 0.056604594017094015,
+    "valid_pixels": 9360000,
+    "confusion_matrix": [
+      [
+        8777345,
+        85419
+      ],
+      [
+        52836,
+        444400
+      ]
+    ],
+    "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+    "undefined_metrics": "null when denominator is zero",
+    "false_positive_rate": 0.009637963957970674,
+    "false_negative_rate": 0.10625940197411289,
+    "crop_pixels_predicted_weed": 6185,
+    "crop_to_weed_false_positive_rate": 0.03314843100999544,
+    "semantic": {
+      "confusion_matrix": [
+        [
+          8536309,
+          58083,
+          81787
+        ],
+        [
+          4205,
+          175552,
+          6828
+        ],
+        [
+          39728,
+          10786,
+          446722
+        ]
+      ],
+      "order": [
+        "background",
+        "crop",
+        "weed"
+      ],
+      "per_class_iou": {
+        "background": 0.978921945039238,
+        "crop": 0.6872157022399336,
+        "weed": 0.7625181146742089
+      },
+      "mean_iou": 0.8095519206511268,
+      "rule": "Argmax of three blended softmax channels; separate from binary weed threshold 0.5."
+    }
+  },
+  "delta_vs_original_pp": {
+    "precision": 7.550436296299168,
+    "recall": 1.795324554135258,
+    "f1": 4.971878766943316,
+    "iou": 7.399959651968436
+  },
+  "fp_reduction_pixels": 49642,
+  "fn_reduction_pixels": 8927,
+  "fp_reduction_fraction": 0.36755243926818254,
+  "fn_reduction_fraction": 0.144536372909347,
+  "scope": "Existing26scene WG spatialholdout;retrospective within one field,one seed. Not Indiana/private-field accuracy. Original benchmark remains unchanged.",
+  "components": {
+    "A": {
+      "path": "results/multidata_B_v1/best.pt",
+      "sha256": "52ddc216b396f5d4a560d0d51865bf9edb689749766e8183c916ee6a2cdcae38"
+    },
+    "S256": {
+      "path": "results/improvement_S256/best.pt",
+      "sha256": "6292059382cc1e2efba54c16dae7013d1aba4dcae5eca65f5411e7bdfbd58c6d"
+    },
+    "S512": {
+      "path": "results/improvement_S512/best.pt",
+      "sha256": "0c15fb0614fdc36e1e61e49b59fd988570fc13a4057d31be0f32ca57d530e350"
+    }
+  }
+}

@@ -26,7 +26,15 @@ def compact(result, filename):
     if "scenes" in result:
         dest = ROOT / "metrics" / filename
         dest.parent.mkdir(exist_ok=True)
-        save(dest, result.pop("scenes"))
+        rows = result.pop("scenes")
+        # Valid JSON array, one complete scene per line for reviewable numeric evidence.
+        dest.write_text(
+            "[\n"
+            + ",\n".join(
+                json.dumps(row, separators=(",", ":"), ensure_ascii=False, allow_nan=False) for row in rows
+            )
+            + "\n]\n"
+        )
         result["scene_metrics_file"] = str(dest)
 
 
@@ -104,6 +112,13 @@ def main():
             "policy": "native",
             "by_source": prior_native["by_source"],
             "checkpoint_sha256": prior_native["checkpoint_sha256"],
+        }
+    if (ROOT / "weedmap_locked_policy_replay.json").exists():
+        replay = load(ROOT / "weedmap_locked_policy_replay.json")
+        summary["posthoc_locked_policy_replay"] = {
+            "by_source": replay["by_source"],
+            "plan": replay["plan"],
+            "seconds": replay["seconds"],
         }
     save(ROOT / "summary.json", summary)
     save(ROOT / "test_strata.json", {name: strata(r) for name, r in tests.items()})
@@ -249,12 +264,27 @@ def main():
     total = sum(r["seconds"] for r in runs.values())
     lines += [
         "",
-        f"The four model runs totaled{total / 60:.1f}minutes on the local Mac M3 Pro/MPS, with no paid compute. Runtime excludes download, final comparison and private previews. RSS is the process high-water mark and can include preceding runs in that process; ending MPS driver allocation is not peak GPU memory. Checkpoint hashes, source roles, train/validation IDs, loss weights, environment and full histories are saved as numerical artifacts. Weights remain ignored locally.",
+        f"The four model runs totaled {total / 60:.1f} minutes on the local Mac M3 Pro/MPS, with no paid compute. Runtime excludes download, final comparison and private previews. RSS is the process high-water mark and can include preceding runs in that process; ending MPS driver allocation is not peak GPU memory. Checkpoint hashes, source roles, train/validation IDs, loss weights, environment and full histories are saved as numerical artifacts. Weights remain ignored locally.",
         "",
         "[Method, sources, limitations and exact commands](EXISTING_LABEL_IMPROVEMENT.md). [Numeric summary](../research/improvement/summary.json). [Comparison plot](../research/improvement/comparison.png).",
         "",
         "No new model is automatically deployed. Rights and independent aerial safety/performance requirements remain unresolved. A same-farm ground-site improvement or within-field corn improvement must not be advertised as verified weed detection on Dhyan’s unlabeled field.",
     ]
+    if "posthoc_locked_policy_replay" in summary:
+        replay = summary["posthoc_locked_policy_replay"]
+        m = replay["by_source"]["weedmap"]
+        lines += [
+            "",
+            "## Post-hoc check of the already-locked aerial preprocessing",
+            "",
+            "The preregistered WeedMap comparison above deliberately used native input for every model. After observing that failure, this additional compatibility check applies T256's already-locked GSD policy to all 557 images. Source nominal GSD is 9.4–10.7 mm/pixel; the frozen rule upsamples to nominal 2.5 mm/pixel and restores probabilities to the unchanged native expert grid. No model, threshold, scale factor, selection rule or primary test result changes.",
+            "",
+            "This is **post hoc**, prompted by the native failure: it is not a new blind test or a basis for model selection. Possible PhenoBench training-site overlap also remains. The native failure is retained in the table and figure.",
+            "",
+            f"T256 native F1 **{pct(summary['models']['T256']['sources']['weedmap']['f1'])}%**; locked-policy replay F1 **{pct(m['f1'])}%**, IoU **{pct(m['iou'])}%**, recall **{pct(m['recall'])}%**, crop→weed FP **{pct(m['crop_to_weed_false_positive_rate'])}%**. Existing native reference A is **{pct(summary['models']['A']['sources']['weedmap']['f1'])}% F1**.",
+            "",
+            "[Replay plan](../research/improvement/weedmap_locked_policy_replay_plan.json) and [complete numerical evidence](../research/improvement/weedmap_locked_policy_replay.json) are separate from the preregistered comparison.",
+        ]
     Path("docs/EXISTING_LABEL_RESULTS.md").write_text("\n".join(lines) + "\n")
     import matplotlib
 
@@ -293,7 +323,7 @@ def main():
     fig.text(
         0.5,
         0.02,
-        "Threshold0.5. Policies fixed using validation; scope differs by panel. Original benchmark unchanged.",
+        "Threshold 0.5. Policies fixed using validation; scope differs by panel. Original benchmark unchanged.",
         ha="center",
         fontsize=9,
     )
@@ -316,6 +346,10 @@ def main():
         prior_native = load(ROOT / "prior_model_test_native.json")
         compact(prior_native, "test_prior_D_native.json")
         save(ROOT / "prior_model_test_native.json", prior_native)
+    if (ROOT / "weedmap_locked_policy_replay.json").exists():
+        replay = load(ROOT / "weedmap_locked_policy_replay.json")
+        compact(replay, "posthoc_weedmap_T256.json")
+        save(ROOT / "weedmap_locked_policy_replay.json", replay)
     save(ROOT / "validation_comparison.json", validation)
     save(ROOT / "test_comparison.json", tests)
     save(ROOT / "weedmap_test_comparison.json", aerial)
