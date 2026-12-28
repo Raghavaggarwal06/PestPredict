@@ -1,0 +1,13 @@
+{
+  "production": false,
+  "landing": "http://127.0.0.1:8765/",
+  "mvp": "http://127.0.0.1:8502/",
+  "landing_browser": "passed",
+  "landing_console_errors": [],
+  "mvp_backlink_present": true,
+  "mvp_inference": "passed",
+  "synthetic_gis_export": "passed",
+  "calculators": "passed",
+  "private_navigation_hidden": true,
+  "javascript_errors": []
+}
