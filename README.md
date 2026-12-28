@@ -1,6 +1,8 @@
-# PestPredict.AI
+# AgriGuard (formerly PestPredict.AI)
 
 **Automatic UAV weed segmentation. Geographic candidates. Human review.**
+
+**[AgriGuard website](https://agriguard-ai.raghavaggarwal7606.chatgpt.site/)** · **[Working MVP](https://pestpredict-team-demo.onrender.com/)** — two independent public links for the YC company website and product demo. The landing page runs on ChatGPT Sites / Cloudflare; the existing MVP stays on free Render. [Deployment verification and screenshots](docs/LANDING_DEPLOYMENT.md) · [Landing-page development and maintenance](landing/README.md).
 
 **[Open the free teammate demo](https://pestpredict-team-demo.onrender.com/)** — no local installation required. The current model identifies potential weeds already visible in an image; it does **not** forecast future weed emergence or growth. In ML, “prediction” here means a pixel classification.
 

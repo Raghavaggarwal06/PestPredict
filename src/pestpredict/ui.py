@@ -27,6 +27,10 @@ h1,h2,h3{letter-spacing:-.035em;color:#16352b}h1{font-weight:750}p{line-height:1
 [data-testid="stSidebar"]{background:#112d24}
 [data-testid="stSidebar"] *{color:#e8efe8}
 [data-testid="stSidebar"] [data-testid="stCaptionContainer"]{color:#b8cbbb}
+[data-testid="stSidebar"] [data-testid="stLinkButton"] a,
+[data-testid="stSidebar"] [data-testid="stLinkButton"] a *,
+[data-testid="stSidebar"] .stButton button,
+[data-testid="stSidebar"] .stButton button *{background:#e8efe8;color:#112d24}
 [data-testid="stMetric"]{background:white;border:1px solid #dce5d8;border-radius:12px;padding:18px}
 [data-testid="stMetricLabel"]{font-size:.82rem;color:#496353}
 [data-testid="stMetricValue"]{font-size:1.9rem;font-weight:650;color:#163c2d}
@@ -496,7 +500,7 @@ def research():
 
 
 def main():
-    st.set_page_config(page_title="PestPredict.AI · Field review", page_icon="🌱", layout="wide")
+    st.set_page_config(page_title="AgriGuard · Field review", page_icon="🌱", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
     catalog = read_json(SAMPLES / "catalog.json")
     if "active_project" not in st.session_state:
@@ -517,8 +521,9 @@ def main():
     if "next_page" in st.session_state:
         st.session_state["page"] = st.session_state.pop("next_page")
     with st.sidebar:
-        st.markdown('## PestPredict<span style="color:#c8e990">.AI</span>', unsafe_allow_html=True)
+        st.markdown("## AgriGuard", unsafe_allow_html=True)
         st.caption("FIELD REVIEW WORKSPACE")
+        st.link_button("AgriGuard website", "https://agriguard-ai.raghavaggarwal7606.chatgpt.site/")
         st.divider()
         page = st.radio("Workspace", pages, key="page", label_visibility="collapsed")
         st.divider()

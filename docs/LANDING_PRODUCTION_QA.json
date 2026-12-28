@@ -1,0 +1,14 @@
+{
+  "production": true,
+  "landing": "https://agriguard-ai.raghavaggarwal7606.chatgpt.site/",
+  "mvp": "https://pestpredict-team-demo.onrender.com/",
+  "landing_browser": "passed",
+  "landing_console_errors": [],
+  "mvp_backlink_present": false,
+  "mvp_inference": "passed",
+  "synthetic_gis_export": "passed",
+  "calculators": "passed",
+  "private_navigation_hidden": true,
+  "javascript_errors": [],
+  "mvp_console_errors": []
+}
