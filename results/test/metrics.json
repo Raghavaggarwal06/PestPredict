@@ -1,0 +1,649 @@
+{
+  "dataset": "WeedsGalore",
+  "split": "test",
+  "scene_count": 26,
+  "split_strategy": "authors spatial patches; repeat locations stay in one split; single field",
+  "checkpoint_epoch": 19,
+  "model_identifier": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+  "threshold": 0.5,
+  "model": {
+    "precision": 0.7632726533388019,
+    "recall": 0.8757873524845345,
+    "f1": 0.8156681682384783,
+    "iou": 0.6887159040767235,
+    "weed_prevalence": 0.05312350427350428,
+    "predicted_coverage": 0.06095448717948718,
+    "valid_pixels": 9360000,
+    "confusion_matrix": [
+      [
+        8727703,
+        135061
+      ],
+      [
+        61763,
+        435473
+      ]
+    ],
+    "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+    "undefined_metrics": "null when denominator is zero"
+  },
+  "vegetation_baseline": {
+    "precision": 0.32129037189178816,
+    "recall": 0.7946689298441786,
+    "f1": 0.45757847190899337,
+    "iou": 0.29666239972371233,
+    "weed_prevalence": 0.05312350427350428,
+    "predicted_coverage": 0.13139391025641026,
+    "valid_pixels": 9360000,
+    "confusion_matrix": [
+      [
+        8028055,
+        834709
+      ],
+      [
+        102098,
+        395138
+      ]
+    ],
+    "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+    "undefined_metrics": "null when denominator is zero"
+  },
+  "baseline_definition": "normalized excess green (2G-R-B)/(R+G+B)>0.1; vegetation, NOT crop/weed classification",
+  "scene_metrics": [
+    {
+      "scene": "2023-06-15_0735",
+      "precision": 0.8279509389937951,
+      "recall": 0.9422065829744988,
+      "f1": 0.8813914190330957,
+      "iou": 0.7879355066910334,
+      "weed_prevalence": 0.4728527777777778,
+      "predicted_coverage": 0.5381055555555555,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          156444,
+          33329
+        ],
+        [
+          9838,
+          160389
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0736",
+      "precision": 0.8168406658426908,
+      "recall": 0.9264495347172512,
+      "f1": 0.868199287261547,
+      "iou": 0.7670955473785592,
+      "weed_prevalence": 0.09313333333333333,
+      "predicted_coverage": 0.10563055555555556,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          319507,
+          6965
+        ],
+        [
+          2466,
+          31062
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0720",
+      "precision": 0.7463120714730938,
+      "recall": 0.7511501463822668,
+      "f1": 0.7487232933819697,
+      "iou": 0.598367482925204,
+      "weed_prevalence": 0.013283333333333333,
+      "predicted_coverage": 0.013369444444444444,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          353997,
+          1221
+        ],
+        [
+          1190,
+          3592
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0750",
+      "precision": 0.5870406189555126,
+      "recall": 0.2746606334841629,
+      "f1": 0.37422934648581996,
+      "iou": 0.23018581721653394,
+      "weed_prevalence": 0.006138888888888889,
+      "predicted_coverage": 0.002872222222222222,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          357363,
+          427
+        ],
+        [
+          1603,
+          607
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0770",
+      "precision": 0.7989850357839948,
+      "recall": 0.91792740536985,
+      "f1": 0.8543362413212562,
+      "iou": 0.7457128977410736,
+      "weed_prevalence": 0.09290555555555556,
+      "predicted_coverage": 0.10673611111111111,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          318830,
+          7724
+        ],
+        [
+          2745,
+          30701
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0750",
+      "precision": 0.7898523985239853,
+      "recall": 0.6354460442333383,
+      "f1": 0.7042855967755203,
+      "iou": 0.5435500253936009,
+      "weed_prevalence": 0.018713888888888888,
+      "predicted_coverage": 0.015055555555555556,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          352124,
+          1139
+        ],
+        [
+          2456,
+          4281
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0786",
+      "precision": 0.43316412859560066,
+      "recall": 0.3393725143614671,
+      "f1": 0.38057482656095143,
+      "iou": 0.2350061199510404,
+      "weed_prevalence": 0.006286111111111111,
+      "predicted_coverage": 0.004925,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          356732,
+          1005
+        ],
+        [
+          1495,
+          768
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0670",
+      "precision": 0.8091467277423128,
+      "recall": 0.9279367385715882,
+      "f1": 0.8644800208251985,
+      "iou": 0.7613076270603608,
+      "weed_prevalence": 0.09941111111111112,
+      "predicted_coverage": 0.11400555555555555,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          316379,
+          7833
+        ],
+        [
+          2579,
+          33209
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0649",
+      "precision": 0.741727041315841,
+      "recall": 0.7579031612645059,
+      "f1": 0.749727857496289,
+      "iou": 0.5996517334177616,
+      "weed_prevalence": 0.027766666666666665,
+      "predicted_coverage": 0.028372222222222222,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          347366,
+          2638
+        ],
+        [
+          2420,
+          7576
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0685",
+      "precision": 0.5384150030248034,
+      "recall": 0.38830715532286214,
+      "f1": 0.4512040557667934,
+      "iou": 0.29132569558101473,
+      "weed_prevalence": 0.006366666666666666,
+      "predicted_coverage": 0.004591666666666667,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          356945,
+          763
+        ],
+        [
+          1402,
+          890
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0667",
+      "precision": 0.7527820988392964,
+      "recall": 0.9154762193495186,
+      "f1": 0.8261959222089676,
+      "iou": 0.7038618606299065,
+      "weed_prevalence": 0.11453055555555555,
+      "predicted_coverage": 0.13928333333333334,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          306373,
+          12396
+        ],
+        [
+          3485,
+          37746
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0652",
+      "precision": 0.7658303464755077,
+      "recall": 0.7028508771929824,
+      "f1": 0.7329902801600915,
+      "iou": 0.5785198555956679,
+      "weed_prevalence": 0.012666666666666666,
+      "predicted_coverage": 0.011625,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          354460,
+          980
+        ],
+        [
+          1355,
+          3205
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0681",
+      "precision": 0.6604414261460102,
+      "recall": 0.2364741641337386,
+      "f1": 0.34825425246195163,
+      "iou": 0.210840108401084,
+      "weed_prevalence": 0.0045694444444444446,
+      "predicted_coverage": 0.0016361111111111112,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          358155,
+          200
+        ],
+        [
+          1256,
+          389
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-15_0169",
+      "precision": 0.7339050764395675,
+      "recall": 0.8500074033858152,
+      "f1": 0.787701033108645,
+      "iou": 0.6497580667980871,
+      "weed_prevalence": 0.22512222222222222,
+      "predicted_coverage": 0.2607361111111111,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          253979,
+          24977
+        ],
+        [
+          12156,
+          68888
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0176",
+      "precision": 0.6403195375536911,
+      "recall": 0.8437450409944459,
+      "f1": 0.7280901953624247,
+      "iou": 0.5724385429750584,
+      "weed_prevalence": 0.05251388888888889,
+      "predicted_coverage": 0.06919722222222222,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          332135,
+          8960
+        ],
+        [
+          2954,
+          15951
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0099",
+      "precision": 0.5328042328042328,
+      "recall": 0.57906843013226,
+      "f1": 0.5549738219895288,
+      "iou": 0.38405797101449274,
+      "weed_prevalence": 0.009661111111111112,
+      "predicted_coverage": 0.0105,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          354756,
+          1766
+        ],
+        [
+          1464,
+          2014
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0170",
+      "precision": 0.11341632088520055,
+      "recall": 0.23768115942028986,
+      "f1": 0.15355805243445692,
+      "iou": 0.08316430020283976,
+      "weed_prevalence": 0.0009583333333333333,
+      "predicted_coverage": 0.0020083333333333333,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          359014,
+          641
+        ],
+        [
+          263,
+          82
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0161",
+      "precision": 0.767515165933151,
+      "recall": 0.8007073276664392,
+      "f1": 0.7837599829947466,
+      "iou": 0.6444122640567262,
+      "weed_prevalence": 0.044769444444444445,
+      "predicted_coverage": 0.046705555555555556,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          339974,
+          3909
+        ],
+        [
+          3212,
+          12905
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0044",
+      "precision": 0.5898876404494382,
+      "recall": 0.633245382585752,
+      "f1": 0.6107980367205963,
+      "iou": 0.4396754776236587,
+      "weed_prevalence": 0.007369444444444444,
+      "predicted_coverage": 0.007911111111111112,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          356179,
+          1168
+        ],
+        [
+          973,
+          1680
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0114",
+      "precision": 0.3166904422253923,
+      "recall": 0.32456140350877194,
+      "f1": 0.32057761732851986,
+      "iou": 0.19088564058469476,
+      "weed_prevalence": 0.0019,
+      "predicted_coverage": 0.0019472222222222221,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          358837,
+          479
+        ],
+        [
+          462,
+          222
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0231",
+      "precision": 0.606382250222557,
+      "recall": 0.8360083081570997,
+      "f1": 0.7029172454852153,
+      "iou": 0.541921664626683,
+      "weed_prevalence": 0.02942222222222222,
+      "predicted_coverage": 0.040563888888888885,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          343660,
+          5748
+        ],
+        [
+          1737,
+          8855
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0114",
+      "precision": 0.5122153209109731,
+      "recall": 0.571626617375231,
+      "f1": 0.5402926403144791,
+      "iou": 0.3701376421304608,
+      "weed_prevalence": 0.006011111111111111,
+      "predicted_coverage": 0.0067083333333333335,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          356658,
+          1178
+        ],
+        [
+          927,
+          1237
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0183",
+      "precision": 0.16533333333333333,
+      "recall": 0.30392156862745096,
+      "f1": 0.2141623488773748,
+      "iou": 0.11992263056092843,
+      "weed_prevalence": 0.0005666666666666667,
+      "predicted_coverage": 0.0010416666666666667,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          359483,
+          313
+        ],
+        [
+          142,
+          62
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-06-06_0166",
+      "precision": 0.5442278860569715,
+      "recall": 0.8632133995037221,
+      "f1": 0.667572862111702,
+      "iou": 0.5010201632261162,
+      "weed_prevalence": 0.026866666666666667,
+      "predicted_coverage": 0.04261388888888889,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          343336,
+          6992
+        ],
+        [
+          1323,
+          8349
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-30_0039",
+      "precision": 0.31244239631336407,
+      "recall": 0.31301939058171746,
+      "f1": 0.31273062730627305,
+      "iou": 0.18534718425369054,
+      "weed_prevalence": 0.006016666666666667,
+      "predicted_coverage": 0.006027777777777778,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          356342,
+          1492
+        ],
+        [
+          1488,
+          678
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    },
+    {
+      "scene": "2023-05-25_0109",
+      "precision": 0.1416579223504722,
+      "recall": 0.26627218934911245,
+      "f1": 0.18493150684931506,
+      "iou": 0.1018867924528302,
+      "weed_prevalence": 0.0014083333333333333,
+      "predicted_coverage": 0.0026472222222222223,
+      "valid_pixels": 360000,
+      "confusion_matrix": [
+        [
+          358675,
+          818
+        ],
+        [
+          372,
+          135
+        ]
+      ],
+      "confusion_order": "rows=true [non-weed, weed]; columns=predicted [non-weed, weed]",
+      "undefined_metrics": "null when denominator is zero"
+    }
+  ],
+  "representative_examples": {
+    "most_true_positive_pixels": {
+      "scene": "2023-06-15_0735",
+      "pixels": 160389,
+      "image": "examples/2023-06-15_0735.png"
+    },
+    "most_false_positive_pixels": {
+      "scene": "2023-06-15_0735",
+      "pixels": 33329,
+      "image": "examples/2023-06-15_0735.png"
+    },
+    "most_missed_weed_pixels": {
+      "scene": "2023-06-15_0169",
+      "pixels": 12156,
+      "image": "examples/2023-06-15_0169.png"
+    }
+  },
+  "aggregation": "pixel confusion counts over every valid pixel of every source scene exactly once after overlap blending",
+  "limitations": [
+    "single German maize field; spatial holdout, not independent-field validation",
+    "no PIX4D comparison",
+    "labels on raw scene crops, not orthomosaics"
+  ]
+}

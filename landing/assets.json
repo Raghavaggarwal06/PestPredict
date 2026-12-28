@@ -1,0 +1,42 @@
+[
+  {
+    "file": "field-original.webp",
+    "source": "samples/predictions/2023-06-15_0735/original_preview.png",
+    "source_sha256": "d5e03fdbda76300ada06b2e9e557a895ebdb32d9bdace994ee0e2e1f25eeb46a",
+    "output_sha256": "8e505c524ed043f0068fba663b1d5b4218bc028ff4ca6c2a0bbc13b452ea012e",
+    "transformation": "Lossless WebP conversion;no prediction or image content changed",
+    "bytes": 736658
+  },
+  {
+    "file": "field-overlay.webp",
+    "source": "samples/predictions/2023-06-15_0735/overlay.png",
+    "source_sha256": "1edcd2a2d096d44fc830216a3aafdefe399a82f81e6cc117377da0af6cc23339",
+    "output_sha256": "fc2caf95edd4199b8802ca16f681aa2dd65923b47c01e5138b1ccf44d71d3503",
+    "transformation": "Lossless WebP conversion;no prediction or image content changed",
+    "bytes": 690428
+  },
+  {
+    "file": "app-analysis.webp",
+    "source": "docs/images/landing/mvp-local-analysis.png",
+    "source_sha256": "ca45b657f43ff6162ce10058124e835273b5a03be997d601f647edcb0c92963e",
+    "output_sha256": "7ebaa0ddc18e8caaafd74d8e0bd2aceca91b59916bd8baa9e5539f7f45d35366",
+    "transformation": "Lossless WebP conversion;no prediction or image content changed",
+    "bytes": 884872
+  },
+  {
+    "file": "app-map.webp",
+    "source": "docs/images/landing/mvp-local-map.png",
+    "source_sha256": "d8045caa4999ab2bb0b4ee9768e6cc970310262f697a69802de8ffabb1cfab84",
+    "output_sha256": "91a84a9515d1d163b5b468d054c06502f98f187be3fccc04ab55238881d0c1e3",
+    "transformation": "Lossless WebP conversion;no prediction or image content changed",
+    "bytes": 119164
+  },
+  {
+    "file": "app-savings.webp",
+    "source": "docs/images/landing/mvp-local-savings.png",
+    "source_sha256": "95129c9c82ed448ef68f302c195453c5b2f066c4d0a3c9d38cd79830f44056b2",
+    "output_sha256": "2cf242b42e5af8a5aa874d376a778349620921ab932f67c2a1f8f9925810ed29",
+    "transformation": "Lossless WebP conversion;no prediction or image content changed",
+    "bytes": 61288
+  }
+]

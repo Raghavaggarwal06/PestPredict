@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-06",
+  "scope": "Indiana planning only. Identity verification is not current application approval. No prices, rates or efficacy defaults.",
+  "products": [
+    {
+      "id": "roundup-powermax-3-524-659",
+      "name": "Roundup PowerMAX 3 Herbicide",
+      "verification": "source-verified identity",
+      "active_ingredients": [
+        "Glyphosate potassium salt, 51.2% (source label)"
+      ],
+      "epa_registration": "524-659",
+      "crop_contexts": [
+        "Corn",
+        "Soybeans",
+        "Wheat"
+      ],
+      "crop_registration_note": "Source label contains corn, soybean and cereal-grain contexts. Timing, tolerant traits and use method matter; these are not blanket crop approvals.",
+      "restrictions": [
+        "Avoid contact with susceptible crop foliage except as specifically directed by the label.",
+        "Verify tolerant trait and crop stage for any in-crop use.",
+        "Verify aerial/drone method, drift rules, state registration and current label before use."
+      ],
+      "formulation": "Liquid concentrate; product volume, not active-ingredient mass",
+      "source_url": "https://preview1.assetsadobe.com/is/content/bayer/Roundup_PowerMAX_3_Label1ipdf",
+      "source_date": "2020-11",
+      "source_date_note": "Bayer source label code US30053528C 200317Cv3 11/20; historical label, current legal version not established",
+      "identity_crosscheck_url": "https://apps.cdpr.ca.gov/cgi-bin/label/pir.pl?prodno=74950",
+      "verified_on": "2026-12-06",
+      "current_indiana_label_verified": false,
+      "price": null,
+      "price_source": null,
+      "price_verified_on": null,
+      "price_note": "No transferable public Indiana purchase quote verified. Enter actual invoice price."
+    }
+  ],
+  "sources": [
+    {
+      "title": "EPA Pesticide Product Label System",
+      "url": "https://www.epa.gov/pesticide-labels/pesticide-product-label-system-ppls-more-information",
+      "reviewed_on": "2026-12-06",
+      "role": "Current stamped-label lookup required; no current product approval established in this research"
+    },
+    {
+      "title": "2026 Weed Control Guide, OSU/Purdue/Illinois/Missouri, sample",
+      "url": "https://extensionpubs.osu.edu/content/sample/789.pdf",
+      "date": "2026",
+      "reviewed_on": "2026-12-06",
+      "role": "Agronomic context; incomplete sample; does not replace labels"
+    },
+    {
+      "title": "2025 Purdue Crop Cost & Return Guide",
+      "url": "https://ag.purdue.edu/commercialag/home/wp-content/uploads/2023/11/id166_2025-november-2024.pdf",
+      "date": "2024-11",
+      "reviewed_on": "2026-12-06",
+      "role": "Budget methodology; aggregated pesticide costs are not product prices"
+    },
+    {
+      "title": "USDA NASS Agricultural Chemical Use Program",
+      "url": "https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chemical_Use/index.asp",
+      "reviewed_on": "2026-12-06",
+      "role": "Observed chemical-use statistics, not field prescriptions or purchase quotes"
+    },
+    {
+      "title": "Ohio Farm Custom Rates 2026, OSU, June 26",
+      "url": "https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/9/29991/files/2026/06/Ohio-Farm-Custom-Rate-Summary-2026-June-26.pdf",
+      "date": "2026-06-26",
+      "reviewed_on": "2026-12-06",
+      "role": "Self-propelled spraying survey: mean $10.63/ac, median $10, 105 responses. Ohio context only; not Indiana or drone pricing."
+    },
+    {
+      "title": "FBN Roundup PowerMAX 3 product listing",
+      "url": "https://www.fbn.com/direct/product/roundup-powermax-3",
+      "reviewed_on": "2026-12-06",
+      "role": "Supplier listing investigated; no verified transferable Indiana price retained"
+    }
+  ]
+}

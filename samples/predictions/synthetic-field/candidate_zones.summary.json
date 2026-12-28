@@ -1,0 +1,15 @@
+{
+  "candidate_area_m2": 0.0,
+  "valid_eligible_field_area_m2": 2623.5384109281376,
+  "candidate_share": 0.0,
+  "zone_count": 0,
+  "area_crs": "+proj=laea +lat_0=39.74967685765121 +lon_0=-86.99970118095077 +datum=WGS84 +units=m +no_defs +type=crs",
+  "min_component_area_m2": 0.01,
+  "treatment_buffer_m": 0.0,
+  "merge_distance_m": 0.0,
+  "prediction_threshold": 0.5,
+  "model_identifier": "98a30904d5ce0a00cb0acfec768616707ed200604d758c440c2de63301de88cd",
+  "area_method": "local WGS84 Lambert azimuthal equal-area projection",
+  "denominator": "valid imagery intersect field boundary minus no-treatment zones",
+  "raw_valid_field_area_m2": 2623.5384109281376
+}

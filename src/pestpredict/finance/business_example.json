@@ -1,0 +1,41 @@
+{
+  "status": "PROPOSED pricing and ILLUSTRATIVE costs; not measured benchmarks or confidential company data",
+  "plans": [
+    {"name": "Pilot", "price_per_period": 0, "included_acres": 25, "overage_per_acre": 0, "period_months": 1, "hard_limit": true},
+    {"name": "Starter", "price_per_period": 149, "included_acres": 200, "overage_per_acre": 0.5, "period_months": 1, "hard_limit": false},
+    {"name": "Professional", "price_per_period": 399, "included_acres": 1000, "overage_per_acre": 0.3, "period_months": 1, "hard_limit": false},
+    {"name": "Enterprise", "price_per_period": null, "included_acres": 0, "overage_per_acre": 0, "period_months": 1, "hard_limit": false}
+  ],
+  "cohorts": [
+    {"plan": "Starter", "operators": 10, "mapped_acres_per_active_month": 200, "active_months": 6, "raw_stitching_acres_per_active_month": 0},
+    {"plan": "Professional", "operators": 5, "mapped_acres_per_active_month": 1200, "active_months": 6, "raw_stitching_acres_per_active_month": 0}
+  ],
+  "costs": {
+    "inference_per_acre": 0.05, "orthomosaic_per_acre": 0.02,
+    "storage_per_acre_month": 0.002, "retention_months": 12,
+    "transfer_per_acre": 0.01, "cpu_gpu_extra_per_acre": 0,
+    "repeat_fraction": 0.1, "support_per_operator_active_month": 10,
+    "payment_fraction": 0.03, "payment_per_invoice": 0.3,
+    "stitching_price_per_acre": 0, "stitching_cost_per_acre": 0,
+    "hosting_monthly": 50, "database_monthly": 20, "backup_monthly": 10,
+    "monitoring_monthly": 10, "development_monthly": 500, "fixed_overhead_monthly": 100
+  },
+  "adoption_scenarios": {"Conservative": 0.5, "Base": 1, "Optimistic": 2},
+  "reinvestment": {"cash_adjustments": 0, "data_share": 0.4, "rd_share": 0.3, "contingency_share": 0.2,
+                   "equipment_cost": 5500, "retained_cash": 0, "incremental_monthly_benefit": 0},
+  "collect": {
+    "name": "A — Collect ourselves",
+    "startup": {"drone": 5500, "batteries": 600, "accessories": 300, "insurance": 400, "regulatory_compliance": 200},
+    "campaign_costs": {"maintenance": 200, "pilot_labor": 1000, "transportation": 300, "farmer_compensation": 500,
+                        "agronomist_annotation": 1500, "image_processing": 300, "storage": 100},
+    "purchase_basis": "acre", "purchase_price": 0, "datasets": 10, "flights": 20,
+    "acres": 500, "images": 1000, "independent_fields": 10, "usable_fraction": 0.8, "rights_confirmed": false
+  },
+  "license": {
+    "name": "B — License operator data", "startup": {},
+    "campaign_costs": {"annotation": 1500, "data_cleaning": 500, "contract_licensing": 500,
+                       "expert_verification": 300, "georeferencing_quality_checks": 200},
+    "purchase_basis": "acre", "purchase_price": 5, "datasets": 10, "flights": 20,
+    "acres": 500, "images": 1000, "independent_fields": 10, "usable_fraction": 0.8, "rights_confirmed": false
+  }
+}
