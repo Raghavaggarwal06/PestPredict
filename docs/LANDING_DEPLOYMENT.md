@@ -17,7 +17,7 @@ The MVP patch rebrands its title/sidebar to AgriGuard and adds the visible landi
 
 ## Evidence
 
-- Existing suite: 111 tests passed before adding landing tests; four new landing tests passed (asset provenance/pixel equality, local links and dimensions, content/privacy, actual AppTest backlink).
+- Full final suite: 115 tests passed, including four new landing tests (asset provenance/pixel equality, local links and dimensions, content/privacy, actual AppTest backlink).
 - Local fresh-context Chrome: desktop/mobile navigation, keyboard image slider, tabs, images, local destinations and confirmed mailto links passed; no page or landing-console errors.
 - Local public-mode AppTest: inference, threshold update, four synthetic geographic candidates, GIS area import, farmer calculator ($4,160 default and -$2,880 higher-fee scenario), operator calculator ($9,201 illustrative contribution), cleanup and private-view suppression passed.
 - Production fresh-context Chrome: both public pages load without authentication; real public-sample inference, four-feature synthetic GIS download, calculators, evaluation navigation and private-menu suppression passed; no page errors. Backlink remains pending Render deployment.
@@ -36,3 +36,16 @@ The existing Render service is healthy. Publishing the MVP patch requires its au
 Use the two URLs above in YC's company-website and product-demo fields. The demo is a research prototype; new-field predictions and candidate treatment zones require review. Render can sleep on the free plan, so allow a cold-start delay.
 
 Local commands, source provenance, safe publishing and maintainer instructions: [landing/README.md](../landing/README.md).
+
+Final landing version 2 published successfully from hosting-source commit `e143c16b354a21d5b0d56cabfb0552a2a7366b0f`, deployment `appgdep_6b31e87e5f7c81919f2679210766c2b8`. All five optimized public asset hashes match the final source when fetched from the production URL. GitHub implementation: [PR #10](https://github.com/Raghavaggarwal06/PestPredict/pull/10), branch `feature/agriguard-landing-page`.
+
+## Render release procedure
+
+After PR #10 is integrated and its required checks pass:
+
+1. Open the existing Render web service dashboard: `https://dashboard.render.com/web/srv-dc8e3h6i0phs73ccch1g`.
+2. Confirm the repository branch is `feature/competition-ready-mvp`, the instance remains Free, and no runtime/settings change is requested.
+3. Use **Manual Deploy**, select **Deploy latest commit** (or select the reviewed PR merge commit explicitly), and verify the commit before starting. Do not change the start command or create another service.
+4. Wait for **Live**. Open the public MVP in a fresh session. Its title/sidebar should say AgriGuard and the sidebar's **AgriGuard website** button should open the landing page.
+5. Run `python scripts/landing_browser_smoke.py --production --output /tmp/agriguard-production-qa` and `python scripts/check_public_routes.py --url https://pestpredict-team-demo.onrender.com/`. The standard browser command requires the backlink; `--allow-pending-backlink` is only for documenting an incomplete release.
+6. Replace the production QA report and screenshots with these actual post-release artifacts, record the verified runtime revision, and remove the pending-release note. A failed deployment should leave the previous working service available; inspect logs instead of changing paid plans.

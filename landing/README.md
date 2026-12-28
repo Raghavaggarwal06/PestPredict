@@ -33,7 +33,7 @@ python scripts/landing_browser_smoke.py --production --output /tmp/agriguard-pro
 python scripts/check_public_routes.py --url https://pestpredict-team-demo.onrender.com/
 ```
 
-The production report separately records whether the MVP backlink has actually deployed. Passing inference checks alone does not establish the backlink is present.
+The production check requires the MVP backlink by default. Before the Render release, use `--allow-pending-backlink` only to record an explicitly incomplete deployment; the report still records the missing backlink. Passing inference checks alone does not establish the backlink is present.
 
 ## Content and assets
 

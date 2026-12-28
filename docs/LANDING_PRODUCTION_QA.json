@@ -9,5 +9,6 @@
   "synthetic_gis_export": "passed",
   "calculators": "passed",
   "private_navigation_hidden": true,
-  "javascript_errors": []
+  "javascript_errors": [],
+  "mvp_console_errors": []
 }

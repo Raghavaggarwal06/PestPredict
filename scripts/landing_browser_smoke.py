@@ -18,6 +18,7 @@ MVP = "https://pestpredict-team-demo.onrender.com/"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--production", action="store_true")
+    parser.add_argument("--allow-pending-backlink", action="store_true")
     parser.add_argument("--output", default="/tmp/agriguard-browser-qa")
     args = parser.parse_args()
     output = Path(args.output)
@@ -86,13 +87,15 @@ def main():
         app_context = browser.new_context(viewport={"width": 1440, "height": 1100})
         app = app_context.new_page()
         app.on("pageerror", lambda error: errors.append(str(error)))
+        app_console_errors = []
+        app.on("console", lambda msg: app_console_errors.append(msg.text) if msg.type == "error" else None)
         app.goto(mvp, wait_until="domcontentloaded", timeout=120000)
         expect(app.get_by_text("From field imagery", exact=False)).to_be_visible(timeout=120000)
         backlink = app.get_by_role("link", name="AgriGuard website", exact=True)
         report["mvp_backlink_present"] = backlink.count() == 1
         if backlink.count():
             expect(backlink).to_have_attribute("href", LANDING)
-        if not args.production:
+        if not args.allow_pending_backlink:
             assert report["mvp_backlink_present"]
         assert app.get_by_text("Dhyan Field Demo", exact=True).count() == 0
         assert app.get_by_text("Internal Finance", exact=True).count() == 0
@@ -137,9 +140,11 @@ def main():
                 "calculators": "passed",
                 "private_navigation_hidden": True,
                 "javascript_errors": errors,
+                "mvp_console_errors": app_console_errors,
             }
         )
         assert not errors, errors
+        assert not app_console_errors, app_console_errors
         browser.close()
     (output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))
